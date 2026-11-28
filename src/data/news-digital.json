@@ -1,5 +1,116 @@
 [
   {
+    "id": "banco-de-rusia-propone-bitcoin-ether-usdt-bolsas-limite-minoristas-2026-11-28",
+    "title": "El Banco de Rusia propone permitir bitcoin, ether y USDT en bolsas reguladas con un tope anual para inversionistas minoristas",
+    "summary": "El Banco de Rusia publicó para consulta un proyecto de instrucción que incluye a bitcoin, ether y la stablecoin USDT en la lista de criptomonedas que podrían negociarse públicamente en bolsas. Los inversionistas calificados podrían comprar sin restricciones todos los activos listados, mientras que los no calificados tendrían un límite de 300.000 rublos al año por intermediario (bróker, exchange o gestor). Todos deberán aprobar un test y conocer los riesgos antes de operar.",
+    "date": "2026-11-28",
+    "source": "AK&M",
+    "url": "https://www.akm.ru/eng/news/the-central-bank-proposes-to-allow-the-circulation-of-bitcoin-ethereum-and-tether-usdt-on-russian-ex/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Rusia",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "bancos centrales",
+      "regulación",
+      "exchanges",
+      "stablecoins",
+      "protección al usuario",
+      "Rusia"
+    ]
+  },
+  {
+    "id": "b3-seis-bancos-stablecoin-open-brl-reales-2026-11-27",
+    "title": "La bolsa brasileña B3 y seis instituciones financieras crearán Open BRL, una stablecoin respaldada en reales",
+    "summary": "B3 se alió con Bradesco, BTG Pactual, Itaú Unibanco, Safra, Santander y XP para desarrollar Open BRL, una stablecoin vinculada uno a uno al real y emitida por Banco B3, que custodiará las reservas. La idea es ofrecer una infraestructura compartida y neutral para mover fondos entre instituciones y liquidar operaciones con activos digitales, incluida una futura plataforma de acciones tokenizadas. Prevén lanzarla en el primer trimestre de 2027, abierta a otras entidades; el banco central fue informado y la CVM apoya la iniciativa.",
+    "date": "2026-11-27",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/business/2026/11/27/brazil-s-stock-exchange-teams-up-with-major-banks-to-launch-real-pegged-stablecoin",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Brasil",
+    "lang": "en",
+    "banks": [
+      "Bradesco",
+      "BTG Pactual",
+      "Itaú Unibanco",
+      "Safra",
+      "Santander",
+      "XP"
+    ],
+    "tags": [
+      "banca",
+      "stablecoins",
+      "tokenización",
+      "liquidación",
+      "Brasil"
+    ]
+  },
+  {
+    "id": "banco-de-japon-kamiyama-stablecoins-reservas-unicidad-del-dinero-2026-11-27",
+    "title": "Banco de Japón: las stablecoins necesitan reglas de reservas y enlaces con el dinero del banco central para preservar la «unicidad del dinero»",
+    "summary": "En un discurso en un seminario del FMI en Tokio, el director ejecutivo del Banco de Japón Kazushige Kamiyama sostuvo que stablecoins y depósitos tokenizados probablemente convivirán con otras formas de dinero digital, pero que ello exige regular reservas y estructuras operativas y diseñar vínculos con el dinero del banco central para evitar la fragmentación. Explicó que el banco lanzó un DLT Sandbox con titulares de cuentas corrientes para probar pagos transfronterizos, liquidación interbancaria y la liquidación de bonos públicos tokenizados, y que participa en el Proyecto Agorá del BIS.",
+    "date": "2026-11-27",
+    "source": "Bank of Japan",
+    "url": "https://www.boj.or.jp/en/about/press/koen_2026/data/ko261127a.pdf",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Japón",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "banca",
+      "bancos centrales",
+      "stablecoins",
+      "depósitos tokenizados",
+      "tokenización",
+      "Japón"
+    ]
+  },
+  {
+    "id": "bcra-recomendaria-desalentar-conversiones-usdt-dolar-mep-2026-11-27",
+    "title": "El BCRA habría pedido informalmente a billeteras y plataformas cripto desalentar conversiones entre USDT y dólar MEP",
+    "summary": "Según ejecutivos del sector citados por iProUP y crypto.news, el Banco Central de la República Argentina recomendó de manera informal a algunas billeteras digitales y plataformas cripto desalentar operaciones que conectan la stablecoin USDT con el dólar MEP, con el fin de contener la brecha cambiaria. No se trató de una norma ni de una orden de bloqueo y las operaciones habituales continuaron. El jueves, USDT promedió unos 1.760 pesos frente a 1.663 del MEP, una prima cercana al 5,8 %.",
+    "date": "2026-11-27",
+    "source": "DiarioBitcoin",
+    "url": "https://www.diariobitcoin.com/argentina/banco-central-de-argentina-habria-pedido-desalentar-operaciones-entre-usdt-y-dolar-mep/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Argentina",
+    "lang": "es",
+    "banks": [],
+    "tags": [
+      "banca",
+      "bancos centrales",
+      "stablecoins",
+      "USDT",
+      "regulación",
+      "Argentina"
+    ]
+  },
+  {
+    "id": "cumbre-euro-reafirma-acuerdo-euro-digital-fin-2026-2026-11-26",
+    "title": "La Cumbre del Euro reafirma el objetivo de cerrar la ley del euro digital antes de que termine 2026",
+    "summary": "Los líderes de la zona euro, reunidos el 26 de noviembre en Bruselas, reafirmaron la meta de alcanzar un acuerdo legislativo sobre el euro digital a fines de 2026 y pidieron acelerar los trabajos. El acuerdo no implica su emisión: el BCE prepara un piloto con 36 proveedores de pagos desde el segundo semestre de 2027 y apunta a una posible primera emisión en 2029. Siguen pendientes en las negociaciones aspectos como los límites de tenencia y la remuneración de los proveedores de servicios de pago.",
+    "date": "2026-11-26",
+    "source": "2eu.brussels",
+    "url": "https://2eu.brussels/en/news/eu-leaders-reaffirm-digital-euro-deadline-and-call-on-eurogroup-to-report-regularly-on-strengthening-the-single-currencys-international-role",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Unión Europea",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "banca",
+      "CBDC",
+      "euro digital",
+      "BCE",
+      "regulación",
+      "Unión Europea"
+    ]
+  },
+  {
     "id": "asean-3-grupo-trabajo-pagos-transfronterizos-activos-digitales-2026-11-26",
     "title": "ASEAN+3 crea un grupo de trabajo para conectar pagos transfronterizos y coordinar la regulación de activos digitales",
     "summary": "Altos funcionarios de finanzas y bancos centrales de China, Japón, Corea del Sur y los países de la ASEAN acordaron el 26 de noviembre en Kioto crear el programa AMRO de pagos digitales transfronterizos y un grupo de trabajo bajo esa oficina regional. Analizará la conectividad de pagos minoristas y mayoristas entre bancos y los enfoques regulatorios sobre activos digitales; su primer estudio revisará brechas en pagos persona a persona, comercio electrónico y remesas.",
@@ -419,49 +530,6 @@
       "Panamá",
       "MiCA",
       "regulación"
-    ]
-  },
-  {
-    "id": "itau-primer-banco-brasil-formaliza-corretaje-cripto-2026-10-28",
-    "title": "Itaú Unibanco, primer banco de Brasil en formalizar su corretaje cripto ante el banco central",
-    "summary": "Itaú Unibanco notificó al Banco Central de Brasil sus operaciones de compraventa y custodia de criptoactivos bajo la Resolución 520, antes del plazo del 30 de octubre. Los bancos ya autorizados pueden seguir un proceso de notificación con certificación técnica independiente, mientras que los proveedores dedicados deben pedir autorización. Itaú ofrece 15 criptoactivos, entre ellos bitcoin, ether y USDC.",
-    "date": "2026-10-28",
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/policy/2026/10/28/brazil-s-largest-lender-becomes-first-bank-to-formalize-crypto-brokerage-under-new-rules",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Brasil",
-    "lang": "en",
-    "banks": [
-      "Itaú Unibanco"
-    ],
-    "tags": [
-      "banca",
-      "regulación",
-      "custodia",
-      "Brasil",
-      "banco central"
-    ]
-  },
-  {
-    "id": "rba-consulta-liquidacion-activos-tokenizados-2026-10-28",
-    "title": "El Banco de la Reserva de Australia consulta cómo su liquidación puede apoyar activos y dinero tokenizado",
-    "summary": "En su declaración ante el Comité de Economía del Senado, la gobernadora Michele Bullock indicó que, tras el informe final del Proyecto Acacia, el RBA consulta cómo sus servicios de liquidación podrían respaldar mercados de activos tokenizados y dinero privado tokenizado en Australia, en coordinación con la estrategia de innovación financiera del Gobierno.",
-    "date": "2026-10-28",
-    "source": "Reserve Bank of Australia",
-    "url": "https://www.rba.gov.au/speeches/2026/sp-gov-2026-10-28.html",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Australia",
-    "lang": "en",
-    "banks": [
-      "Reserve Bank of Australia"
-    ],
-    "tags": [
-      "banca",
-      "tokenización",
-      "banco central",
-      "liquidación"
     ]
   }
 ]
