@@ -1,19 +1,19 @@
 {
- "lastRun": "2026-11-28T13:04:56.846Z",
+ "lastRun": "2026-11-29T13:08:54.368Z",
  "sources": {
   "fed": {
    "ok": true,
-   "fetchedAt": "2026-11-28T13:04:56.846Z",
+   "fetchedAt": "2026-11-29T13:08:54.368Z",
    "count": 12
   },
   "ecb": {
    "ok": true,
-   "fetchedAt": "2026-11-28T13:04:56.846Z",
+   "fetchedAt": "2026-11-29T13:08:54.368Z",
    "count": 12
   },
   "bis": {
    "ok": true,
-   "fetchedAt": "2026-11-28T13:04:56.846Z",
+   "fetchedAt": "2026-11-29T13:08:54.368Z",
    "count": 3
   }
  },
@@ -825,6 +825,46 @@
     "WEO",
     "crecimiento",
     "inflación"
+   ],
+   "manual": true
+  },
+  {
+   "id": "consilium-hernandez-de-cos-presidente-bce-2026-11",
+   "title": "El Consejo Europeo propone a Pablo Hernández de Cos como próximo presidente del BCE",
+   "summary": "El Consejo Europeo propuso al exgobernador del Banco de España Pablo Hernández de Cos para suceder a Christine Lagarde al frente del Banco Central Europeo cuando ella deje el cargo el 7 de febrero de 2027, con un mandato no renovable de ocho años. También propuso a Laurence Boone y Markus Brunnermeier para el Comité Ejecutivo, en reemplazo de Isabel Schnabel y Philip Lane. Antes de la decisión formal se consultará al Parlamento Europeo y al Consejo de Gobierno del BCE.",
+   "date": "2026-11-26",
+   "source": "Consejo de la Unión Europea",
+   "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/26/european-council-puts-forward-pablo-hernandez-de-cos-as-next-president-of-the-european-central-bank/",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Unión Europea",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "BCE",
+    "Consejo Europeo",
+    "política monetaria",
+    "nombramientos"
+   ],
+   "manual": true
+  },
+  {
+   "id": "hcdn-reforma-carta-organica-bcra-2026-11",
+   "title": "Argentina: Diputados sanciona la reforma de la Carta Orgánica del Banco Central",
+   "summary": "En sesión especial, la Cámara de Diputados de Argentina sancionó, con las modificaciones introducidas por el Senado, la reforma de la Carta Orgánica del Banco Central de la República Argentina, que limita el financiamiento monetario al Tesoro. En la misma sesión comenzó el debate del Presupuesto 2027, que plantea un resultado financiero equilibrado o superavitario.",
+   "date": "2026-11-26",
+   "source": "Cámara de Diputados de la Nación Argentina",
+   "url": "https://www.hcdn.gob.ar/prensa/noticia/DIPUTADOS-DEBATE-EL-PRESUPUESTO-2027-Y-SANCIONO-LA-REFORMA-DEL-BANCO-CENTRAL/",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Argentina",
+   "lang": "es",
+   "banks": [],
+   "tags": [
+    "BCRA",
+    "banca central",
+    "legislación",
+    "Argentina"
    ],
    "manual": true
   }
