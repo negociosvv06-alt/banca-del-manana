@@ -1,0 +1,59 @@
+{
+  "id": "vix-indice-miedo-backwardation-empleo-fed-2026-11-29",
+  "section": "inversiones",
+  "type": "analisis",
+  "title": "El «índice del miedo» de Wall Street termina la semana cerca de 24 puntos antes de una semana con el informe de empleo y a días de la Fed: qué es el VIX, qué significa que sus futuros estén en «backwardation» y cómo leerlo desde Panamá sin reaccionar de más",
+  "date": "2026-11-29",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "Reuters (vía The Economic Times) – Wall St Week Ahead: Volatile stock market confronts jobs data, rate view as next tests",
+      "url": "https://m.economictimes.com/markets/us-stocks/news/wall-st-week-ahead-volatile-stock-market-confronts-jobs-data-rate-view-as-next-tests/amp_articleshow/136237710.cms",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "Reuters (vía Investing.com) – Take Five: A December to remember",
+      "url": "https://www.investing.com/news/economy-news/take-five-a-december-to-remember-5053153",
+      "date": "2026-11-27"
+    },
+    {
+      "name": "Cboe – Cboe Volatility Index (VIX): datos y metodología",
+      "url": "https://www.cboe.com/tradable_products/vix/",
+      "date": "2026-11-27"
+    },
+    {
+      "name": "Reserva Federal – Comunicado del FOMC del 28 de octubre de 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+      "date": "2026-10-28"
+    }
+  ],
+  "body": [
+    "Wall Street llega a diciembre con los nervios de punta. Según Reuters, desde su máximo histórico del 6 de octubre el S&P 500 acumulaba una caída de alrededor de 7 % y el Nasdaq, más cargado de tecnología, de cerca de 13 %. Y aunque la semana pasada cerró con un rebote, el llamado «índice del miedo» sigue alto: el VIX terminó el viernes 27 de noviembre en 23.81 puntos, según Cboe, la bolsa que lo calcula. Esta semana trae el informe de empleo de Estados Unidos y, el 8 y 9 de diciembre, la reunión de la Reserva Federal (Fed).",
+    "## Qué es el VIX",
+    "El VIX, creado en 1993, mide cuánta volatilidad espera el mercado para los próximos 30 días en el S&P 500. No se calcula con lo que ya pasó, sino con los precios de las opciones sobre ese índice, que funcionan como seguros contra subidas o caídas. Cuando los inversionistas pagan más por protegerse, el VIX sube.",
+    "Una guía práctica para leerlo:",
+    "- Niveles bajos, como los 13.38 puntos que fueron el mínimo de las últimas 52 semanas según Cboe, suelen coincidir con mercados tranquilos.",
+    "- Según Reuters, la mediana de largo plazo del VIX ronda los 17.6 puntos. Un VIX cerca de 24, como el actual, indica más inquietud de lo normal.",
+    "- Picos como los 40.03 puntos, máximo de las últimas 52 semanas, aparecen en momentos de pánico.",
+    "Cboe recuerda que el VIX ha tenido históricamente una relación inversa fuerte con el S&P 500: cuando las acciones caen con fuerza, el VIX tiende a subir. También destaca que la volatilidad tiende a regresar con el tiempo hacia su promedio de largo plazo.",
+    "## Qué es la «backwardation»",
+    "Además del índice, existen contratos de futuros sobre el VIX con distintos vencimientos. Normalmente, los futuros de meses más lejanos cotizan por encima de los cercanos, porque a más plazo hay más incertidumbre; a esa forma se le llama «contango». Cuando ocurre lo contrario, y los contratos cercanos cotizan por encima de los lejanos, se habla de «backwardation».",
+    "Según Reuters, los futuros del VIX seguían en backwardation al cierre de la semana, una señal de que los inversionistas están más preocupados por lo que pueda pasar en el corto plazo que por el panorama más lejano. Es como pagar más por un seguro para la próxima semana que para dentro de seis meses: el mercado siente que el riesgo está cerca.",
+    "## Por qué esta semana importa",
+    "Reuters destaca tres focos:",
+    "- Empleo: el informe del viernes 4 de diciembre se espera con 90,000 nuevos empleos y una tasa de desempleo de 4.1 %, según el sondeo de LSEG citado por Reuters. En octubre se crearon 165,000 empleos, muy por encima de lo esperado.",
+    "- La Fed: el 28 de octubre mantuvo su tasa de referencia entre 3.75 % y 4 %, aunque dos miembros votaron por subirla un cuarto de punto, según su comunicado. Reuters indica que el mercado espera ampliamente un alza de un cuarto de punto en diciembre, y que un dato de empleo muy fuerte podría inclinar a la Fed hacia una postura más dura. Paradójicamente, una cifra débil podría ser leída como alivio por la bolsa.",
+    "- Tecnología e IA: los resultados de Salesforce y Marvell, y la comparecencia del director ejecutivo de Nvidia, Jensen Huang, ante el Comité Bancario del Senado el 3 de diciembre, pueden mover a las acciones ligadas a la IA, que han sido las más volátiles.",
+    "## Cómo leerlo desde Panamá",
+    "Muchos panameños invierten en fondos o acciones de Estados Unidos, directamente o a través de casas de valores locales, y casi todos tienen algo de exposición indirecta mediante fondos de pensión o de inversión. Un VIX alto no es una orden de venta ni de compra; es un termómetro de nerviosismo. Algunas ideas para no reaccionar de más:",
+    "- Un VIX elevado dice que se esperan movimientos amplios, en cualquier dirección. No predice si el mercado subirá o bajará.",
+    "- Las semanas con datos clave, como empleo y Fed, suelen traer saltos bruscos. Si su plan es de largo plazo, revisar el portafolio a diario en estos días puede llevarle a decisiones impulsivas.",
+    "- Revise si su dinero de corto plazo, el que necesitará en los próximos meses, está en instrumentos de bajo riesgo y no expuesto a la bolsa.",
+    "- Desconfíe de quien ofrezca productos «para ganar con la volatilidad» sin explicarle los riesgos. Los productos ligados al VIX son complejos y Cboe advierte que se comportan de forma distinta a otros instrumentos.",
+    "- Si va a invertir, hágalo con intermediarios con licencia de la Superintendencia del Mercado de Valores (SMV).",
+    "## En resumen",
+    "El VIX cerca de 24 y sus futuros en backwardation muestran un mercado que teme sobre todo al corto plazo, con el empleo y la Fed como próximas pruebas. Entender el termómetro ayuda a no confundir el ruido con una señal para cambiar todo el plan.",
+    "Descargo: este artículo es educativo e informativo y no constituye una recomendación de inversión ni una oferta de compra o venta de valores. Toda inversión implica riesgos, incluida la pérdida del capital. Rendimientos pasados no garantizan resultados futuros. Antes de invertir, consulte a un asesor con licencia de la Superintendencia del Mercado de Valores (SMV) y evalúe su perfil de riesgo."
+  ]
+}

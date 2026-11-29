@@ -1,0 +1,53 @@
+{
+  "id": "kakaobank-mistral-bbva-modelo-propio-ia-banca-2026-11-29",
+  "section": "fintech",
+  "type": "analisis",
+  "title": "¿Inteligencia artificial propia o alquilada? KakaoBank se alía con Mistral para crear un modelo de lenguaje financiero y BBVA avanza hacia un modelo fundacional: qué está en juego para la banca y los clientes en Panamá",
+  "date": "2026-11-29",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "Aju Press – KakaoBank Partners with Mistral AI to Develop Financial AI Technology",
+      "url": "https://www.ajupress.com/view/20261125100070465",
+      "date": "2026-11-25"
+    },
+    {
+      "name": "The Financial News (Corea) – KakaoBank Corp Teams Up With Mistral AI to Develop a Finance-Focused LLM",
+      "url": "https://en.fnnews.com/news/202611251050303749",
+      "date": "2026-11-25"
+    },
+    {
+      "name": "BBVA – BBVA aplica la IA para comprender mejor al cliente y avanza en el desarrollo de un modelo fundacional",
+      "url": "https://www.bbva.com/es/innovacion/bbva-aplica-la-ia-para-comprender-mejor-al-cliente-y-avanza-en-el-desarrollo-de-un-modelo-fundacional/",
+      "date": "2026-11-18"
+    },
+    {
+      "name": "ABC (España) – La banca española da todo el crédito a la revolución de los algoritmos",
+      "url": "https://www.abc.es/economia/banca-espanola-credito-revolucion-algoritmos-20261123131310-nt.html",
+      "date": "2026-11-23"
+    }
+  ],
+  "body": [
+    "Durante los últimos meses, la conversación sobre inteligencia artificial (IA) en la banca se concentró en los agentes: programas que actúan, pagan o tramitan en nombre del cliente. Pero debajo de cada agente hay una decisión menos visible y quizás más importante: ¿el banco usa un modelo de IA genérico, alquilado a un gran proveedor tecnológico, o construye uno propio, entrenado para entender las finanzas y a sus clientes? En las últimas dos semanas se conocieron dos movimientos que muestran hacia dónde se inclinan algunos bancos digitales y tradicionales.",
+    "## Qué anunció KakaoBank",
+    "El banco digital surcoreano KakaoBank firmó el 24 de noviembre una alianza con la empresa francesa Mistral AI para desarrollar en conjunto un modelo de lenguaje de gran tamaño (LLM, por sus siglas en inglés) especializado en finanzas, según informaron el 25 de noviembre Aju Press y The Financial News. La idea es combinar la capacidad de Mistral para desarrollar modelos con la experiencia de KakaoBank en la operación de servicios financieros y el uso de datos.",
+    "El detalle más relevante no es la alianza en sí, sino su objetivo declarado: KakaoBank quiere ir más allá de adoptar tecnología externa y quedarse con la capacidad de mejorar, mantener y desarrollar nuevos modelos en su propio entorno. «La competitividad de la IA financiera viene de entender las características de la industria financiera y asegurar tecnología de IA optimizada para ella», dijo Ahn Hyun-cheol, jefe del grupo de IA del banco, según ambas publicaciones. The Financial News añade que el banco acelera su transición hacia un banco «nativo de IA», con usos que van desde los servicios al cliente hasta las operaciones internas.",
+    "## Qué está haciendo BBVA",
+    "En España, BBVA informó el 18 de noviembre que sus investigadores desarrollaron un modelo que interpreta cómo los clientes navegan en la aplicación móvil del banco. Para el estudio se analizaron, de forma anonimizada, unos 1,600 millones de sesiones de ocho millones de clientes durante un año, y se usaron 90 millones para entrenar los modelos. Al incorporar esta información a un modelo que estima la probabilidad de que un cliente contrate un producto, la métrica de acierto (AUC) mejoró 2.7 % en términos relativos, según el banco.",
+    "BBVA explica que este trabajo es un paso hacia un modelo fundacional «multifuente»: una base de IA que aprenda a la vez de la navegación digital, las transacciones, las conversaciones con gestores, las llamadas y las visitas a sucursales, y que sirva para construir distintas aplicaciones y agentes. La solución ya atiende, según la entidad, a unos ocho millones de usuarios activos y procesa cuatro millones de sesiones al día.",
+    "## Por qué importa la diferencia entre propio y alquilado",
+    "Un artículo publicado el 23 de noviembre por el diario español ABC ayuda a entender el dilema. Francisco Monzonis, de Capgemini, advierte que los grandes proveedores tecnológicos permiten desarrollar soluciones con rapidez, pero pueden generar dependencias que dificultan cambiar de proveedor y controlar costos; recomienda combinar proveedores y modelos y mantener mayor control sobre los datos y procesos sensibles. Luis Garvía, del Instituto de Estudios Bursátiles, señala que los grandes bancos parten con ventaja por sus recursos y volumen de datos depurados, pero que las entidades medianas pueden competir con soluciones específicas y alianzas con fintechs.",
+    "El mismo reportaje recoge datos de los bancos: Santander afirma haber obtenido más de 230 millones de euros de valor bruto con sus iniciativas de IA en los primeros nueve meses de 2026, y BBVA asegura que registrar reclamaciones de clientes le toma cerca de 80 % menos tiempo gracias a la IA. Son cifras de las propias entidades, no auditorías independientes, pero muestran por qué la banca invierte.",
+    "## Qué significa para el cliente",
+    "Para quien usa una aplicación bancaria, la diferencia puede parecer técnica, pero tiene consecuencias concretas:",
+    "- Datos: un modelo entrenado con información de clientes debe manejarse con reglas estrictas de anonimización, permisos y finalidad. BBVA subraya que trabajó con datos anonimizados; esa es la vara con la que conviene medir a cualquier banco.",
+    "- Explicaciones: si un modelo influye en qué oferta recibe usted o en cómo se atiende su reclamo, debería existir una persona que pueda explicar la decisión. En el reportaje de ABC, Garvía advierte sobre la opacidad de los algoritmos y los sesgos en el acceso al crédito, y pide auditorías periódicas y supervisión humana activa.",
+    "- Continuidad: un banco que depende de un solo proveedor queda expuesto a sus cambios de precio, de condiciones o a sus fallas. Uno que conserva capacidad propia tiene más margen para corregir.",
+    "## La lectura para Panamá",
+    "La mayoría de los bancos panameños no tiene la escala de BBVA ni de un banco digital coreano con millones de usuarios. Eso no significa que la decisión no les toque. Las alianzas, como la de KakaoBank con un desarrollador de modelos, muestran un camino intermedio: no construir todo desde cero, pero tampoco entregar por completo el conocimiento a un tercero.",
+    "Como cliente, usted puede hacer preguntas simples: ¿mi banco usa IA para atenderme o para ofrecerme productos?, ¿con qué datos?, ¿puedo pedir que una persona revise una decisión que me afecta? Las respuestas dicen mucho de la madurez de una entidad.",
+    "## En resumen",
+    "KakaoBank y BBVA apuestan, por caminos distintos, a tener IA que entienda las finanzas y a sus clientes, en lugar de depender solo de modelos genéricos. La tendencia promete mejores servicios, pero exige reglas claras sobre datos, explicaciones y supervisión humana. Para la banca en Panamá, la pregunta no es si usar IA, sino cuánto control conservar sobre ella."
+  ]
+}

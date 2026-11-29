@@ -1,0 +1,57 @@
+{
+  "id": "opinion-medir-publicar-ia-banca-panama-2026-11-29",
+  "section": "opinion",
+  "type": "opinion",
+  "title": "Opinión: la Superintendencia dominicana ya mide cuánta inteligencia artificial usa su banca; Panamá también debería medirla y publicarla, para que la confianza no dependa solo de los anuncios",
+  "date": "2026-11-29",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "Presidencia de la República Dominicana – La inteligencia artificial gana terreno en la banca dominicana; 79 % de los bancos múltiples ya la utiliza",
+      "url": "https://presidencia.gob.do/noticias/la-inteligencia-artificial-gana-terreno-en-la-banca-dominicana-79-de-los-bancos-multiples",
+      "date": "2026-11-10"
+    },
+    {
+      "name": "Reuters – AI rockets to top of worries about financial system in latest Fed survey",
+      "url": "https://www.reuters.com/5f374b32b07b/business/finance/ai-rockets-top-worries-about-financial-system-latest-fed-survey-2026-11-13/",
+      "date": "2026-11-13"
+    },
+    {
+      "name": "Reuters (vía Investing.com) – Some US banks tighten AI-agent controls on concern about models escaping safeguards",
+      "url": "https://www.investing.com/news/economy-news/exclusivesome-us-banks-tighten-aiagent-controls-on-concern-about-models-escaping-safeguards-5044788",
+      "date": "2026-11-23"
+    },
+    {
+      "name": "ABC (España) – La banca española da todo el crédito a la revolución de los algoritmos",
+      "url": "https://www.abc.es/economia/banca-espanola-credito-revolucion-algoritmos-20261123131310-nt.html",
+      "date": "2026-11-23"
+    },
+    {
+      "name": "Superintendencia de Bancos de Panamá – Noticias (Acuerdos 8-2026 y 9-2026 y Sistema de Trámites de Reclamos)",
+      "url": "https://www.superbancos.gob.pa/noticias",
+      "date": "2026-11-29"
+    }
+  ],
+  "body": [
+    "Cada semana algún banco del mundo anuncia un nuevo uso de la inteligencia artificial (IA): asistentes que responden, agentes que tramitan, modelos que detectan fraudes. Panamá no es la excepción. Lo que casi nunca vemos es una medición independiente y pública de cuánto se usa realmente, para qué y con qué controles. Creo que es hora de tenerla.",
+    "## Lo que hizo un vecino",
+    "El 10 de noviembre, la Superintendencia de Bancos de la República Dominicana publicó su Ranking de Digitalización del Sector Bancario 2026. Según el informe, la IA ya está presente en el 44 % de las entidades de intermediación financiera, 33 puntos porcentuales más que en 2021, y el 79 % de los bancos múltiples utiliza agentes de IA. Su uso se concentra en operaciones internas, ciberseguridad y respuesta a incidentes, y detección de fraudes.",
+    "El estudio no se queda en la oferta. Encuestó a usuarios: el 67 % prefiere hacer sus trámites por canales digitales y la aplicación móvil encabeza la percepción de seguridad. También identificó un reto que conocemos bien: las dificultades de adopción digital entre los mayores de 65 años. Y explicó su metodología, incluida una evaluación externa de la experiencia de usuario.",
+    "Es decir, el supervisor convirtió una conversación hecha de anuncios en una conversación hecha de datos.",
+    "## Por qué medir importa",
+    "Primero, porque los riesgos crecen. En la encuesta del Informe de Estabilidad Financiera de la Reserva Federal publicado el 13 de noviembre, el 87 % de los consultados citó la IA como un riesgo relevante para el sistema financiero, frente a 50 % en mayo, según Reuters. Entre las preocupaciones aparecen los ciberataques y la posibilidad de una corrección de mercado.",
+    "Segundo, porque incluso los bancos más grandes están ajustando sobre la marcha. Reuters informó el 23 de noviembre que varios bancos de Estados Unidos endurecieron los controles sobre sus propios agentes de IA: limitan sus credenciales y permisos, registran qué hizo cada agente y si una persona lo aprobó, y prueban «botones de apagado» y planes de respaldo para funciones como el procesamiento de préstamos y la detección de fraudes.",
+    "Tercero, porque lo que se divulga hoy dice poco de los resultados. Según el índice de Evident de 2026, citado por el diario español ABC, de los casos de uso de IA que divulgan 50 grandes bancos del mundo, solo un 12 % incluye información sobre su efecto en indicadores operativos y alrededor del 1 % ofrece cifras de retorno financiero. Si eso pasa con los gigantes, es razonable suponer que el público panameño sabe todavía menos.",
+    "## Panamá tiene la base para hacerlo",
+    "No partimos de cero. La Superintendencia de Bancos de Panamá (SBP) aprobó este año los Acuerdos 8-2026 y 9-2026 para fortalecer la protección de los clientes, la transparencia y los controles de las operaciones por canales electrónicos, y recientemente puso en marcha su Sistema de Trámites de Reclamos en línea. Ya existe, además, la costumbre de publicar estadísticas de actividad bancaria. Un informe periódico sobre digitalización e IA sería una extensión natural de ese trabajo, no una carga nueva.",
+    "Medir tampoco significa frenar. Al contrario: datos confiables ayudan a los bancos a demostrar que usan la tecnología con responsabilidad, y ayudan al supervisor a enfocar su atención donde hay más riesgo.",
+    "## Lo que propongo",
+    "- Que la SBP publique, al menos una vez al año, un informe sobre digitalización e IA en el sistema bancario: en qué procesos se usa, cuántas entidades tienen agentes que ejecutan acciones y qué controles de supervisión humana aplican.",
+    "- Que el informe incluya la voz del cliente: preferencia por canales, percepción de seguridad, reclamos asociados a canales digitales y barreras de los adultos mayores.",
+    "- Que los bancos informen a sus clientes, en lenguaje sencillo, cuándo una decisión o una atención que los afecta usó IA y cómo pedir revisión de una persona.",
+    "- Que la metodología sea pública, como hizo República Dominicana, para que los resultados puedan compararse año con año.",
+    "La IA puede hacer a la banca más rápida, más segura y más cercana. Pero la confianza no se decreta en un comunicado de prensa; se construye con datos que cualquiera pueda revisar. Panamá tiene la institucionalidad para dar ese paso.",
+    "Opinión editorial de Banca del Mañana. No representa a ninguna institución financiera."
+  ]
+}

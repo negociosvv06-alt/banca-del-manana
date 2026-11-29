@@ -1,0 +1,60 @@
+{
+  "id": "pix-2027-fraude-devolucion-lecciones-panama-2026-11-29",
+  "section": "pagos",
+  "type": "analisis",
+  "title": "Brasil prepara para el Pix un indicador de fraude en tiempo real y una vía más simple para recuperar dinero enviado por error: qué anunció el Banco Central y qué lecciones deja para Yappy y ACH Xpress en Panamá",
+  "date": "2026-11-29",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "Agência Brasil – Pix terá novas regras de segurança e melhorias em 2027",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pix-tera-novas-regras-de-seguranca-e-melhorias-em-2027",
+      "date": "2026-11-26"
+    },
+    {
+      "name": "CNN Brasil – Após seis anos e um bilhão de chaves, Pix terá novas ferramentas em 2027",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/apos-seis-anos-e-um-bilhao-de-chaves-pix-tera-novas-ferramentas-em-2027/",
+      "date": "2026-11-16"
+    },
+    {
+      "name": "Telered – ACH Xpress: envía y recibe dinero de forma inmediata",
+      "url": "https://www.telered.com.pa/achxpress/",
+      "date": "2026-11-29"
+    },
+    {
+      "name": "Banco General – Yappy: preguntas frecuentes y condiciones",
+      "url": "https://www.bgeneral.com/yappy/",
+      "date": "2026-11-29"
+    }
+  ],
+  "body": [
+    "Pocas herramientas de pago han cambiado tanto la vida diaria de un país como el Pix en Brasil. Por eso, lo que su Banco Central decide sobre seguridad suele marcar la conversación en toda la región. El jueves 26 de noviembre, en la 29.ª reunión plenaria del Foro Pix, el Banco Central de Brasil presentó su agenda para 2027, con un énfasis claro: más herramientas contra el fraude y una vía más sencilla para recuperar dinero enviado por error, según Agência Brasil.",
+    "## Un sistema enorme, con riesgos a la misma escala",
+    "El tamaño del Pix explica la urgencia. Según CNN Brasil, en 2025 se registraron casi 80,000 millones de transacciones y, hasta octubre de 2026, ya iban 76,000 millones. El 6 de noviembre el sistema marcó un récord de casi 320 millones de operaciones en un día, y en octubre contaba con 154 millones de usuarios activos, casi nueve de cada diez adultos brasileños. Con ese volumen, cualquier falla de seguridad se multiplica.",
+    "## Qué anunció el Banco Central para 2027",
+    "De acuerdo con Agência Brasil, las principales medidas son:",
+    "- Un indicador de probabilidad de fraude calculado en tiempo real para cada transacción. El resultado se compartirá con bancos e instituciones de pago, que podrán usarlo para decidir si autorizan o rechazan una transferencia antes de que salga el dinero.",
+    "- Criterios mínimos para rechazar operaciones y bloquear recursos de forma cautelar, además de más herramientas de fiscalización sobre las instituciones participantes.",
+    "- Una herramienta para facilitar que quien envió dinero por error pueda recuperarlo. El Banco Central todavía no ha detallado cómo funcionará ni cuándo estará disponible.",
+    "- Reglas y tecnología para enfrentar los mensajes ofensivos o amenazantes que algunas personas escriben junto a sus transferencias, incluida la opción de ocultarlos en las aplicaciones bancarias.",
+    "- Mejoras al Pix Automático, la modalidad para pagos recurrentes como mensualidades y suscripciones.",
+    "El balance de 2026 incluyó, entre otros avances, una versión mejorada del Mecanismo Especial de Devolución (MED 2.0), usado en casos de fraude, y nuevos requisitos para facilitar la impugnación de transacciones. Agência Brasil aclara que las medidas de 2027 dependen de etapas de implementación y no estarán necesariamente disponibles a inicios de año.",
+    "## Cómo se compara con los pagos inmediatos en Panamá",
+    "Panamá, que no tiene banco central, no cuenta con un sistema operado por la autoridad monetaria como el Pix, pero sí con rieles de pago inmediato muy usados. ACH Xpress, de Telered, permite transferencias entre cuentas de distintos bancos las 24 horas, los 365 días del año, con un máximo de 5,000 dólares por transacción que se acreditan al instante; el límite diario lo fija cada banco. Telered lista más de veinte participantes, entre ellos BAC, Banco General, Banco Nacional, Banistmo, Caja de Ahorros y la billetera Zinli.",
+    "Yappy, la plataforma de Banco General, permite enviar dinero con el número de celular y pagar en más de 34,000 comercios, según el banco. Para uso personal es gratuito y tiene un máximo de 5,000 dólares por envío entre personas.",
+    "Lo que comparten todos estos sistemas es su mayor virtud y su mayor riesgo: el dinero llega en segundos. Si usted transfiere a un estafador o se equivoca de número, revertir la operación es mucho más difícil que anular una compra con tarjeta.",
+    "## Tres lecciones que vale la pena mirar",
+    "- Detectar antes de enviar: la apuesta brasileña por un indicador de riesgo por transacción reconoce que, en pagos inmediatos, la prevención debe ocurrir antes de que el dinero salga. Compartir señales de fraude entre entidades, con reglas claras de privacidad, multiplica la eficacia de cada banco por separado.",
+    "- Un camino claro para devolver: un procedimiento estándar para errores y fraudes, con plazos conocidos, le da al cliente algo concreto a qué atenerse en lugar de depender solo de la buena voluntad de la otra parte.",
+    "- Reglas comunes: cuando hay varios rieles y billeteras, como en Panamá, que todos sigan criterios mínimos parecidos de bloqueo preventivo y de atención de reclamos evita que el delincuente busque el eslabón más débil.",
+    "## Qué puede hacer usted hoy",
+    "- Antes de confirmar un Yappy o una transferencia, revise el nombre del destinatario que muestra la aplicación. Si no coincide con quien espera, deténgase.",
+    "- Ajuste en su banca en línea los límites diarios de transferencia a lo que realmente usa.",
+    "- Active las notificaciones de cada movimiento.",
+    "- Si envió dinero por error o fue víctima de un engaño, contacte de inmediato a su banco por sus canales oficiales y pida el número de reclamo. Mientras más rápido actúe, más opciones hay de retener los fondos.",
+    "- Nunca comparta claves, PIN ni códigos de verificación: ningún banco ni comercio legítimo se los pedirá por mensaje o llamada.",
+    "## En resumen",
+    "Brasil confirma que el éxito de los pagos inmediatos obliga a reforzar la seguridad al mismo ritmo. Su agenda para 2027 apunta a frenar el fraude antes de que ocurra y a simplificar la devolución de errores. Son ideas que merecen estar en la discusión sobre el futuro de Yappy, ACH Xpress y las billeteras en Panamá."
+  ]
+}
