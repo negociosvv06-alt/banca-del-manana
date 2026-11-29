@@ -1,5 +1,86 @@
 [
   {
+    "id": "tailandia-comision-parlamento-pide-aplazar-reglas-stablecoins-sec-2026-11-29",
+    "title": "Comisión de finanzas del Parlamento tailandés pide a la SEC aplazar las reglas que limitan transferencias de USDT y USDC",
+    "summary": "La comisión de finanzas de la Cámara de Representantes de Tailandia solicitó a la SEC posponer su borrador de reglas para stablecoins, que limitaría las transferencias de USDT y USDC por plataformas autorizadas a cuentas propias verificadas del cliente y a 5 millones de bahts diarios. La comisión comparte el objetivo contra el lavado de dinero, pero propone límites basados en el riesgo de cada cliente y advierte que la regla podría afectar remesas familiares e ingresos de trabajadores independientes. Funcionarios de la SEC fueron citados al Parlamento el 24 de diciembre.",
+    "date": "2026-11-29",
+    "source": "Asia Fintech",
+    "url": "https://www.asiafintech.com/2026/11/29/thai-house-committee-sec-stablecoin-rules-delay/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Tailandia",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "stablecoins",
+      "regulación",
+      "prevención de lavado",
+      "exchanges",
+      "Tailandia"
+    ]
+  },
+  {
+    "id": "corea-del-sur-tope-20-accionistas-exchanges-cripto-criticas-2026-11-29",
+    "title": "Crecen las críticas en Corea del Sur al tope de 20 % para los accionistas mayoritarios de exchanges cripto",
+    "summary": "El borrador de Ley Básica de Activos Digitales de la Comisión de Servicios Financieros de Corea del Sur limita en principio al 20 % la participación de los accionistas mayoritarios de los exchanges, ampliable hasta 34 % con aprobación. La industria y legisladores de ambos partidos cuestionan la medida por posibles problemas constitucionales y por apartarse de marcos como MiCA en la UE, Japón y EE. UU., que evalúan la idoneidad de los accionistas sin fijar topes de participación.",
+    "date": "2026-11-29",
+    "source": "MoneyToday",
+    "url": "https://www.mt.co.kr/en/stock/2026/11/29/2026112911594039948",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Corea del Sur",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "regulación",
+      "exchanges",
+      "gobierno corporativo",
+      "MiCA",
+      "Corea del Sur"
+    ]
+  },
+  {
+    "id": "bnb-chain-woori-bank-bpn-piloto-pagos-stablecoins-corea-2026-11-28",
+    "title": "BNB Chain anuncia un piloto de pagos transfronterizos con stablecoins hacia Corea junto a Woori Bank y BPN",
+    "summary": "BNB Chain informó que trabaja con Woori Bank, uno de los mayores bancos surcoreanos, y la firma de pagos BPN en un piloto planificado de pagos con stablecoins hacia Corea, con rutas iniciales desde Brasil y Hong Kong. El anuncio no detalla fecha de inicio, montos ni qué stablecoin se usaría, y al cierre de la nota ni Woori Bank ni BPN lo habían confirmado. Corea aún no tiene un régimen vigente para emisores de stablecoins.",
+    "date": "2026-11-28",
+    "source": "Coindaro",
+    "url": "https://www.coindaro.com/bnb-chain-woori-bank-stablecoin-pilot/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Corea del Sur",
+    "lang": "en",
+    "banks": [
+      "Woori Bank"
+    ],
+    "tags": [
+      "banca",
+      "stablecoins",
+      "pagos transfronterizos",
+      "Corea del Sur"
+    ]
+  },
+  {
+    "id": "banco-de-letonia-descarta-reserva-bitcoin-cautela-bonos-tokenizados-2026-11-28",
+    "title": "El Banco de Letonia descarta haber discutido una reserva en bitcoin y modera expectativas sobre bonos tokenizados",
+    "summary": "La subgobernadora de Latvijas Banka, Santa Purgaile, afirmó que una reserva nacional de bitcoin nunca se ha discutido y que cualquier decisión sobre reservas correspondería al conjunto del Eurosistema. Indicó que la emisión de bonos gubernamentales tokenizados en 2027 no está confirmada, aunque el banco participa en un grupo de trabajo sobre el marco legal. La unidad de inteligencia financiera elevó el riesgo de los proveedores de servicios cripto a medio-alto.",
+    "date": "2026-11-28",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/es/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Letonia",
+    "lang": "es",
+    "banks": [],
+    "tags": [
+      "bancos centrales",
+      "tokenización",
+      "bitcoin",
+      "prevención de lavado",
+      "Unión Europea"
+    ]
+  },
+  {
     "id": "banco-de-rusia-propone-bitcoin-ether-usdt-bolsas-limite-minoristas-2026-11-28",
     "title": "El Banco de Rusia propone permitir bitcoin, ether y USDT en bolsas reguladas con un tope anual para inversionistas minoristas",
     "summary": "El Banco de Rusia publicó para consulta un proyecto de instrucción que incluye a bitcoin, ether y la stablecoin USDT en la lista de criptomonedas que podrían negociarse públicamente en bolsas. Los inversionistas calificados podrían comprar sin restricciones todos los activos listados, mientras que los no calificados tendrían un límite de 300.000 rublos al año por intermediario (bróker, exchange o gestor). Todos deberán aprobar un test y conocer los riesgos antes de operar.",
@@ -18,6 +99,57 @@
       "stablecoins",
       "protección al usuario",
       "Rusia"
+    ]
+  },
+  {
+    "id": "emiratos-arabes-unidos-primeros-bonos-soberanos-digitales-dirham-2026-11-27",
+    "title": "Emiratos Árabes Unidos emite sus primeros bonos soberanos digitales en dírhams por unos USD 50 millones",
+    "summary": "El Ministerio de Finanzas de EAU emitió bonos del Tesoro digitales por 180 millones de dírhams (unos USD 50 millones) a dos años, usando la infraestructura digital de Euroclear y con cotización en Nasdaq Dubai. Standard Chartered actuó como agente de liquidación, Citi como agente emisor y pagador y Emirates NBD como estructurador; seis bancos operadores primarios, entre ellos FAB, ADCB, Mashreq y HSBC, recibieron la emisión.",
+    "date": "2026-11-27",
+    "source": "Ministerio de Finanzas de EAU",
+    "url": "https://mof.gov.ae/en/news/ministry-of-finance-issues-first-aed-denominated-digital-sovereign-treasury-bonds/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Emiratos Árabes Unidos",
+    "lang": "en",
+    "banks": [
+      "Standard Chartered",
+      "Citi",
+      "Emirates NBD",
+      "HSBC",
+      "First Abu Dhabi Bank",
+      "Abu Dhabi Commercial Bank",
+      "Mashreq"
+    ],
+    "tags": [
+      "banca",
+      "tokenización",
+      "deuda soberana",
+      "infraestructura de mercado",
+      "Emiratos Árabes Unidos"
+    ]
+  },
+  {
+    "id": "maybank-primera-transaccion-bonos-gobierno-malasia-tokenizados-2026-11-27",
+    "title": "Maybank realiza la primera transacción con bonos del Gobierno de Malasia tokenizados",
+    "summary": "Maybank y su aseguradora Etiqa ejecutaron la primera operación con Malaysian Government Securities tokenizados, dentro del Digital Asset Innovation Hub del Banco Negara Malaysia. El piloto combinó valores tokenizados, depósitos tokenizados y custodia en un flujo programable de entrega contra pago que enlaza infraestructura blockchain y convencional; Maybank custodió el efectivo y los valores subyacentes.",
+    "date": "2026-11-27",
+    "source": "Global Government Finance",
+    "url": "https://www.globalgovernmentfinance.com/malaysia-tokenised-government-securities-transaction-maybank-bgn/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Malasia",
+    "lang": "en",
+    "banks": [
+      "Maybank"
+    ],
+    "tags": [
+      "banca",
+      "tokenización",
+      "depósitos tokenizados",
+      "deuda soberana",
+      "bancos centrales",
+      "Malasia"
     ]
   },
   {
