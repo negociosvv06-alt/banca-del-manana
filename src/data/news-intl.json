@@ -1,23 +1,39 @@
 {
- "lastRun": "2026-11-29T13:08:54.368Z",
+ "lastRun": "2026-11-30T13:00:49.222Z",
  "sources": {
   "fed": {
    "ok": true,
-   "fetchedAt": "2026-11-29T13:08:54.368Z",
+   "fetchedAt": "2026-11-30T13:00:49.222Z",
    "count": 12
   },
   "ecb": {
    "ok": true,
-   "fetchedAt": "2026-11-29T13:08:54.368Z",
+   "fetchedAt": "2026-11-30T13:00:49.222Z",
    "count": 12
   },
   "bis": {
    "ok": true,
-   "fetchedAt": "2026-11-29T13:08:54.368Z",
+   "fetchedAt": "2026-11-30T13:00:49.222Z",
    "count": 3
   }
  },
  "items": [
+  {
+   "id": "ecb-NjNzlmYjEwMWEuZW4uaHRtbA",
+   "title": "Piero Cipollone: Interview with The Asian Banker",
+   "summary": "",
+   "date": "2026-11-30",
+   "source": "Banco Central Europeo (BCE)",
+   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Zona euro",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "ECB"
+   ]
+  },
   {
    "id": "ecb-EwZTExZjc4ZjEuZW4uaHRtbA",
    "title": "Boris Vujčić: Interview with Kurier",
@@ -67,6 +83,26 @@
    ]
   },
   {
+   "id": "consilium-hernandez-de-cos-presidente-bce-2026-11",
+   "title": "El Consejo Europeo propone a Pablo Hernández de Cos como próximo presidente del BCE",
+   "summary": "El Consejo Europeo propuso al exgobernador del Banco de España Pablo Hernández de Cos para suceder a Christine Lagarde al frente del Banco Central Europeo cuando ella deje el cargo el 7 de febrero de 2027, con un mandato no renovable de ocho años. También propuso a Laurence Boone y Markus Brunnermeier para el Comité Ejecutivo, en reemplazo de Isabel Schnabel y Philip Lane. Antes de la decisión formal se consultará al Parlamento Europeo y al Consejo de Gobierno del BCE.",
+   "date": "2026-11-26",
+   "source": "Consejo de la Unión Europea",
+   "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/26/european-council-puts-forward-pablo-hernandez-de-cos-as-next-president-of-the-european-central-bank/",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Unión Europea",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "BCE",
+    "Consejo Europeo",
+    "política monetaria",
+    "nombramientos"
+   ],
+   "manual": true
+  },
+  {
    "id": "ecb-jY2YyOGM4MDcxLmVuLmh0bWw",
    "title": "Meeting of 28-29 October 2026",
    "summary": "",
@@ -81,6 +117,26 @@
    "tags": [
     "ECB"
    ]
+  },
+  {
+   "id": "hcdn-reforma-carta-organica-bcra-2026-11",
+   "title": "Argentina: Diputados sanciona la reforma de la Carta Orgánica del Banco Central",
+   "summary": "En sesión especial, la Cámara de Diputados de Argentina sancionó, con las modificaciones introducidas por el Senado, la reforma de la Carta Orgánica del Banco Central de la República Argentina, que limita el financiamiento monetario al Tesoro. En la misma sesión comenzó el debate del Presupuesto 2027, que plantea un resultado financiero equilibrado o superavitario.",
+   "date": "2026-11-26",
+   "source": "Cámara de Diputados de la Nación Argentina",
+   "url": "https://www.hcdn.gob.ar/prensa/noticia/DIPUTADOS-DEBATE-EL-PRESUPUESTO-2027-Y-SANCIONO-LA-REFORMA-DEL-BANCO-CENTRAL/",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Argentina",
+   "lang": "es",
+   "banks": [],
+   "tags": [
+    "BCRA",
+    "banca central",
+    "legislación",
+    "Argentina"
+   ],
+   "manual": true
   },
   {
    "id": "bis-seS1pbXBvcnRhbnQtYmFua3M",
@@ -313,22 +369,6 @@
    "date": "2026-11-18",
    "source": "Banco Central Europeo (BCE)",
    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261118~86f1e8147e.en.pdf",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Zona euro",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "ECB"
-   ]
-  },
-  {
-   "id": "ecb-gzYzVjNjAxNTguZW4uaHRtbA",
-   "title": "Risks from AI valuations, fiscal imbalances and geoeconomic tensions weigh on financial stability outlook",
-   "summary": "",
-   "date": "2026-11-18",
-   "source": "Banco Central Europeo (BCE)",
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261118~83c5c60158.en.html",
    "category": "internacional",
    "type": "noticia",
    "country": "Zona euro",
@@ -825,46 +865,6 @@
     "WEO",
     "crecimiento",
     "inflación"
-   ],
-   "manual": true
-  },
-  {
-   "id": "consilium-hernandez-de-cos-presidente-bce-2026-11",
-   "title": "El Consejo Europeo propone a Pablo Hernández de Cos como próximo presidente del BCE",
-   "summary": "El Consejo Europeo propuso al exgobernador del Banco de España Pablo Hernández de Cos para suceder a Christine Lagarde al frente del Banco Central Europeo cuando ella deje el cargo el 7 de febrero de 2027, con un mandato no renovable de ocho años. También propuso a Laurence Boone y Markus Brunnermeier para el Comité Ejecutivo, en reemplazo de Isabel Schnabel y Philip Lane. Antes de la decisión formal se consultará al Parlamento Europeo y al Consejo de Gobierno del BCE.",
-   "date": "2026-11-26",
-   "source": "Consejo de la Unión Europea",
-   "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/26/european-council-puts-forward-pablo-hernandez-de-cos-as-next-president-of-the-european-central-bank/",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Unión Europea",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "BCE",
-    "Consejo Europeo",
-    "política monetaria",
-    "nombramientos"
-   ],
-   "manual": true
-  },
-  {
-   "id": "hcdn-reforma-carta-organica-bcra-2026-11",
-   "title": "Argentina: Diputados sanciona la reforma de la Carta Orgánica del Banco Central",
-   "summary": "En sesión especial, la Cámara de Diputados de Argentina sancionó, con las modificaciones introducidas por el Senado, la reforma de la Carta Orgánica del Banco Central de la República Argentina, que limita el financiamiento monetario al Tesoro. En la misma sesión comenzó el debate del Presupuesto 2027, que plantea un resultado financiero equilibrado o superavitario.",
-   "date": "2026-11-26",
-   "source": "Cámara de Diputados de la Nación Argentina",
-   "url": "https://www.hcdn.gob.ar/prensa/noticia/DIPUTADOS-DEBATE-EL-PRESUPUESTO-2027-Y-SANCIONO-LA-REFORMA-DEL-BANCO-CENTRAL/",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Argentina",
-   "lang": "es",
-   "banks": [],
-   "tags": [
-    "BCRA",
-    "banca central",
-    "legislación",
-    "Argentina"
    ],
    "manual": true
   }
