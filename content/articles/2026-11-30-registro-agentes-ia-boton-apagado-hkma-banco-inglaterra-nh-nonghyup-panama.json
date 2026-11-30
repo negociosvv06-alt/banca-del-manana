@@ -1,0 +1,70 @@
+{
+  "id": "registro-agentes-ia-boton-apagado-hkma-boe-panama-2026-11-30",
+  "section": "fintech",
+  "type": "analisis",
+  "title": "Un registro de agentes de IA y un «botón de apagado»: Hong Kong propone cómo vigilarlos en la banca, el Banco de Inglaterra advierte sobre sus riesgos y un banco coreano los pone al centro de su plan 2027; qué deja para Panamá",
+  "date": "2026-11-30",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "Bank of England – Financial Stability Report, November 2026",
+      "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+      "date": "2026-11-26"
+    },
+    {
+      "name": "Hong Kong Monetary Authority – Discussion Paper on Agentic A.I. Governance in the Banking Sector",
+      "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261102e3a1.pdf",
+      "date": "2026-11-02"
+    },
+    {
+      "name": "Hong Kong Monetary Authority – Hong Kong FinTech Week 2026 (comunicado)",
+      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-3/",
+      "date": "2026-11-02"
+    },
+    {
+      "name": "The Asia Business Daily – NH NongHyup Bank Sets 2027 Management Strategy, Speeds Up AI Bank Transformation",
+      "url": "https://view.asiae.co.kr/en/article/2026112917502156051",
+      "date": "2026-11-29"
+    },
+    {
+      "name": "Seoul Economic Daily – NH NongHyup Bank Sets 2027 Vision Around AI-Driven Banking",
+      "url": "https://en.sedaily.com/finance/2026/11/29/nh-nonghyup-bank-sets-2027-vision-around-ai-driven-banking",
+      "date": "2026-11-29"
+    },
+    {
+      "name": "Korea Financial Economic News – El presidente de KB Financial plantea pasar de «banco líder» a «plataforma líder»",
+      "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=668608",
+      "date": "2026-11-23"
+    }
+  ],
+  "body": [
+    "La banca está dejando atrás los asistentes que solo responden preguntas y empieza a usar agentes de inteligencia artificial (IA) capaces de planificar y ejecutar tareas de varios pasos: revisar documentos, preparar un crédito, mover información entre sistemas o atender una solicitud de principio a fin. En los últimos días, tres señales de distintos lugares del mundo muestran que la pregunta ya no es si los bancos usarán agentes, sino cómo se controlan.",
+    "## El Banco de Inglaterra pone a los agentes en su mapa de riesgos",
+    "El 26 de noviembre, el Banco de Inglaterra publicó su Informe de Estabilidad Financiera. Su Comité de Política Financiera señala que las capacidades de la IA más avanzada han seguido creciendo desde julio, en especial la sofisticación de los agentes y de los modelos de «pesos abiertos», que cualquiera puede descargar y ejecutar. Según el informe, incidentes recientes han mostrado lo difícil que es controlar que agentes cada vez más autónomos actúen de acuerdo con lo que quieren sus desarrolladores y usuarios, tanto de forma individual como cuando varios agentes interactúan.",
+    "El banco central británico añade dos preocupaciones. Por un lado, los modelos abiertos, más baratos y con salvaguardas más fáciles de desactivar, pueden quedar al alcance de delincuentes. Por otro, el uso de las mismas tecnologías y proveedores por muchas entidades crea interconexiones: un problema en un proveedor común puede afectar a varias a la vez. Por eso concluye que los riesgos cibernéticos y operativos son una amenaza cada vez más visible para la estabilidad financiera.",
+    "## Hong Kong propone reglas concretas",
+    "Mientras unos advierten, otros proponen. Durante la Semana Fintech de Hong Kong, a inicios de noviembre, la Autoridad Monetaria de Hong Kong (HKMA) publicó un documento de discusión sobre el gobierno de la IA agéntica en la banca. Es parte de su marco «ART» (Responsabilidad, Resiliencia y Confianza, por sus siglas en inglés) y recibe comentarios hasta el 1 de febrero de 2027. No es todavía una norma obligatoria, pero sus ideas son muy concretas:",
+    "- Intención aprobada: antes de activar un agente, el banco debe documentar para qué sirve, qué tareas puede hacer, qué tiene prohibido, qué límites tiene y quiénes son las personas responsables de su negocio, su tecnología y su control. La responsabilidad no se diluye porque el modelo o la nube sean de un tercero.",
+    "- Límites en la infraestructura, no solo en la instrucción: la HKMA pide que los controles no dependan únicamente de lo que se le «dice» al modelo, sino de permisos, topes de velocidad, validaciones automáticas y puntos de aprobación en el entorno donde opera el agente.",
+    "- Botón de apagado: el banco debe poder llevar un agente a un estado seguro con rapidez si se superan los umbrales de riesgo, lo que incluye detener tareas, revocar accesos, cortar conexiones externas, activar un proceso alterno y conservar los registros.",
+    "- Registro de agentes importantes: se plantea que los bancos reporten a un registro centralizado, que podría llevar la HKMA, el propósito de cada agente relevante, sus responsables, sus accesos, sus dependencias y su mecanismo de parada.",
+    "- «Conozca a su agente»: cuando un agente externo actúe en nombre de un cliente, el banco debería poder verificar su identidad, a quién representa y qué autoridad tiene.",
+    "## Los bancos que aceleran también hablan de confianza",
+    "El 29 de noviembre, NH NongHyup Bank, uno de los grandes bancos de Corea del Sur, presentó su estrategia para 2027. Entre sus cinco ejes figura «construir un banco de IA agéntica basado en la confianza»: ampliará el uso de IA en decisiones de gestión y ventas y en el servicio al cliente, y dice que sentará las bases para usarla con fiabilidad y responsabilidad. La misma estrategia pone el control interno y la protección del consumidor en el centro de su gestión.",
+    "Días antes, el 23 de noviembre, el nuevo presidente de KB Financial Group pidió rediseñar los procesos en torno a la IA y, a la vez, reforzar la seguridad de los puntos de contacto externos, con el argumento de que a los ciberataques cada vez más inteligentes, apoyados en IA, hay que responder también con IA.",
+    "## Qué deja para Panamá",
+    "Los bancos panameños también incorporan asistentes virtuales y herramientas de IA, y muchos dependen de proveedores tecnológicos internacionales. Las experiencias de Londres, Hong Kong y Seúl sugieren algunas lecciones útiles:",
+    "- Saber cuántos agentes hay y quién responde por cada uno. Un inventario interno, con responsables con nombre y apellido, es el primer control.",
+    "- Poner los límites en el sistema. Un agente no debería poder mover dinero ni cambiar datos de un cliente por encima de los topes fijados por el banco, aunque alguien se lo pida con habilidad.",
+    "- Probar el apagado antes de necesitarlo, igual que se prueban los planes de continuidad.",
+    "- Preparar la identificación de agentes externos. A medida que los clientes usen sus propios asistentes, los bancos necesitarán canales oficiales para reconocerlos, en lugar de obligar a compartir claves.",
+    "- Vigilar la concentración en pocos proveedores, el punto que más preocupa al Banco de Inglaterra.",
+    "## Lo que usted puede hacer como cliente",
+    "- Pregunte si lo está atendiendo una IA y cómo pasar a una persona cuando el caso lo requiera.",
+    "- No entregue su usuario, clave ni códigos de verificación a aplicaciones o agentes de terceros que prometan manejar su cuenta. Use solo los canales oficiales de su banco.",
+    "- Mantenga activas las notificaciones de cada movimiento y ajuste sus límites de transferencia a lo que realmente usa.",
+    "## En resumen",
+    "Los agentes de IA prometen una banca más rápida, pero los reguladores empiezan a exigir lo básico de cualquier empleado con poder de decisión: un mandato claro, límites, un supervisor y la posibilidad de detenerlo. Hong Kong ya puso esas ideas por escrito. Es una buena guía para que la banca panameña avance con la misma prudencia."
+  ]
+}

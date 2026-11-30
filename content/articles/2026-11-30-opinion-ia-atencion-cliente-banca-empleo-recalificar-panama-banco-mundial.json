@@ -1,0 +1,50 @@
+{
+  "id": "opinion-ia-atencion-cliente-banca-empleo-recalificar-panama-2026-11-30",
+  "section": "opinion",
+  "type": "opinion",
+  "title": "Opinión: la inteligencia artificial llegará primero a los puestos de atención al cliente y de oficina de la banca; Panamá debería preparar a esas personas antes de que la automatización la sorprenda",
+  "date": "2026-11-30",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "La Prensa – Expertos analizan los retos de Panamá para sostener el crecimiento económico (Café con La Prensa)",
+      "url": "https://www.prensa.com/economia/cafe-con-la-prensa-balance-economico-y-perspectivas-ante-un-nuevo-ciclo-global/",
+      "date": "2026-11-26"
+    },
+    {
+      "name": "Banco Mundial – América Latina y el Caribe se mantiene estable mientras las economías con mejor desempeño marcan el camino hacia un mayor crecimiento",
+      "url": "https://www.bancomundial.org/es/news/press-release/2026/10/06/latin-america-caribbean-economic-update",
+      "date": "2026-10-06"
+    },
+    {
+      "name": "Bloomberg Línea – Los países y trabajos más expuestos a IA generativa en Latinoamérica, según el Banco Mundial",
+      "url": "https://www.bloomberglinea.com/economia/los-paises-y-trabajos-mas-expuestos-a-ia-generativa-en-latinoamerica-segun-el-banco-mundial/",
+      "date": "2025-04-27"
+    },
+    {
+      "name": "Bank of England – Financial Stability Report, November 2026",
+      "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+      "date": "2026-11-26"
+    }
+  ],
+  "body": [
+    "La conversación sobre inteligencia artificial (IA) en la banca suele girar en torno al cliente: respuestas más rápidas, menos filas, menos fraudes. Es una conversación necesaria. Pero hay otra que casi no se escucha y que no puede esperar: qué pasará con las personas que hoy atienden llamadas, revisan documentos y procesan solicitudes, que es justo el trabajo que la IA aprende a hacer primero.",
+    "## Lo que dicen los datos",
+    "El jueves 26 de noviembre, en el Café con La Prensa, el economista en jefe del Banco Mundial para América Latina y el Caribe, Carlos Rodríguez-Castelán, señaló que Panamá está cerca, aunque un poco por debajo, del nivel de adopción de IA que correspondería a su ingreso, y que el ingreso por sí solo no basta: hacen falta más acceso a tecnologías digitales y marcos regulatorios. En el mismo foro, el presidente de Corprensa, Jorge Molina, recordó que la economía creció más de lo esperado en 2026, pero que el empleo no avanza al mismo ritmo.",
+    "El informe regional del Banco Mundial de octubre ofrece el contexto. Calcula que cerca del 10 % de la fuerza laboral de la región trabaja en ocupaciones cognitivas rutinarias, cuyas tareas están más expuestas a la automatización; cerca del 8 % ocupa empleos muy calificados que podrían beneficiarse de la IA, y alrededor de una cuarta parte realiza trabajos manuales rutinarios que podrían verse afectados más adelante. También encontró que las principales barreras para un uso productivo no son el costo ni el acceso, sino las capacidades de gestión, las habilidades de los trabajadores y la capacidad de las empresas para reorganizarse.",
+    "Un análisis anterior del mismo organismo, reseñado por Bloomberg Línea, fue más específico: entre los empleos con mayor probabilidad de ser reemplazados por la IA generativa están los de agentes de atención al cliente y de ingreso de datos. Y entre quienes más riesgo corren aparecen trabajadores con empleo formal en la banca, las finanzas, los seguros y el sector público. Ese estudio estimó que 31 % del empleo en Panamá está expuesto de alguna forma a la IA generativa, lo que no significa que vaya a desaparecer, sino que sus tareas cambiarán.",
+    "## Por qué la banca debe moverse primero",
+    "La banca es, probablemente, el sector panameño donde esta transformación llegará antes. Tiene los datos, el presupuesto y los incentivos. Sus centros de contacto, áreas de operaciones y equipos de cumplimiento manejan millones de interacciones que hoy ya se pueden apoyar con IA. Buscar eficiencia es legítimo y, bien hecho, beneficia al cliente.",
+    "El problema no es la tecnología, sino el orden de los pasos. Si primero se instala la herramienta y después se piensa en la gente, la automatización llega como sorpresa y se pierde algo valioso: personas que conocen al cliente, sus problemas y los puntos débiles de cada proceso. Ese conocimiento es justo lo que la IA necesita para funcionar bien.",
+    "## Lo que propongo",
+    "- Recalificar antes de automatizar. Cada proyecto de IA que toque tareas de atención u operaciones debería incluir, desde el inicio, un plan para que esas personas pasen a funciones nuevas: supervisar y corregir a los asistentes, atender casos complejos, prevenir fraudes o asesorar.",
+    "- Alianzas con la formación técnica. El Banco Mundial recomienda ampliar las carreras técnicas y de ciclo corto. La banca, las universidades y los institutos de formación pueden diseñar juntos programas de pocos meses en análisis de datos, gestión de IA y ciberseguridad.",
+    "- Una persona siempre disponible. Que la IA atienda lo simple no debe impedir que el cliente que lo necesite hable con alguien. Esa puerta humana también protege empleos con valor real.",
+    "- Medir el impacto. Así como propusimos medir y publicar el uso de la IA en la banca, también conviene conocer cuántos puestos se transforman, cuántas personas se recalifican y con qué resultados.",
+    "- Cuidar el riesgo operativo. El Banco de Inglaterra advirtió el 26 de noviembre que la creciente autonomía de los agentes de IA vuelve más visibles los riesgos cibernéticos y operativos. Retener a personas expertas que entiendan los procesos es también una forma de control.",
+    "## Una oportunidad, si se prepara",
+    "Panamá tiene a su favor un sector bancario sólido y profesional. La IA puede hacerlo más productivo y cercano, pero la productividad que deja a la gente atrás termina costando confianza. Preparar hoy a quienes atienden y procesan es la mejor forma de que la IA sume en lugar de restar.",
+    "Opinión editorial de Banca del Mañana. No representa a ninguna institución financiera."
+  ]
+}
