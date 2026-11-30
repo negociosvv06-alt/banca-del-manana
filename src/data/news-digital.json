@@ -1,5 +1,47 @@
 [
   {
+    "id": "rusia-banco-central-registra-primeros-depositarios-digitales-y-exchanges-cripto-2026-11-30",
+    "title": "El Banco de Rusia inscribe a Sberbank y VTB entre los primeros depositarios digitales y exchanges cripto autorizados",
+    "summary": "El Banco de Rusia incorporó a sus registros a los primeros depositarios digitales —entre ellos Sberbank, VTB, Voltari, Cloud Infrastructure y Atomize— y a las primeras casas de cambio de criptomonedas, como VTB, Zephyr, Sistema-crypto y T-Invest Lab. Desde su inscripción deben aplicar las reglas para registrar y ejecutar operaciones con activos digitales y adecuarse por completo a la legislación a más tardar el 1 de septiembre de 2027. Los depositarios podrán llevar el registro y la transferencia de monedas y derechos digitales, mientras que los exchanges podrán comprar y vender criptomonedas por cuenta propia fuera de mercados organizados.",
+    "date": "2026-11-30",
+    "source": "AK&M",
+    "url": "https://www.akm.ru/eng/news/the-central-bank-has-included-the-first-digital-depositories-and-crypto-exchanges-in-the-register-of/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Rusia",
+    "lang": "en",
+    "banks": [
+      "Sberbank",
+      "VTB"
+    ],
+    "tags": [
+      "custodia",
+      "exchanges",
+      "regulación",
+      "banca",
+      "Rusia"
+    ]
+  },
+  {
+    "id": "rusia-suspende-compras-cripto-no-residentes-paises-no-amistosos-2026-11-30",
+    "title": "Rusia suspenderá por seis meses las compras de cripto de no residentes de países considerados “no amistosos”",
+    "summary": "Desde el 1 de diciembre, el banco central ruso impedirá a no residentes de países que clasifica como no amistosos comprar criptomonedas e instrumentos financieros digitales extranjeros a través de intermediarios rusos, así como transferir activos financieros digitales al exterior. La medida, de seis meses, busca evitar que se eludan las restricciones vigentes a la salida de fondos. Quienes trabajan en Rusia podrán seguir comprando, pero solo hasta el monto de los salarios depositados en entidades de crédito rusas.",
+    "date": "2026-11-30",
+    "source": "TokenPost",
+    "url": "https://www.tokenpost.com/news/regulation/65125",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Rusia",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "regulación",
+      "control de capitales",
+      "banca",
+      "Rusia"
+    ]
+  },
+  {
     "id": "tailandia-comision-parlamento-pide-aplazar-reglas-stablecoins-sec-2026-11-29",
     "title": "Comisión de finanzas del Parlamento tailandés pide a la SEC aplazar las reglas que limitan transferencias de USDT y USDC",
     "summary": "La comisión de finanzas de la Cámara de Representantes de Tailandia solicitó a la SEC posponer su borrador de reglas para stablecoins, que limitaría las transferencias de USDT y USDC por plataformas autorizadas a cuentas propias verificadas del cliente y a 5 millones de bahts diarios. La comisión comparte el objetivo contra el lavado de dinero, pero propone límites basados en el riesgo de cada cliente y advierte que la regla podría afectar remesas familiares e ingresos de trabajadores independientes. Funcionarios de la SEC fueron citados al Parlamento el 24 de diciembre.",
@@ -37,6 +79,46 @@
       "gobierno corporativo",
       "MiCA",
       "Corea del Sur"
+    ]
+  },
+  {
+    "id": "world-liberty-token-cae-50-por-ciento-cierre-futuros-binance-2026-11-28",
+    "title": "El token de World Liberty Financial, vinculado a la familia Trump, cae cerca de 50 % en una noche",
+    "summary": "Según Reuters, el token de World Liberty Financial pasó de unos USD 0,039 a cerca de USD 0,018 entre el viernes y el sábado, y acumula una caída de más de 90 % desde que empezó a cotizar en septiembre de 2025. El proyecto atribuyó el movimiento a que Binance liquidó y cerró automáticamente contratos de futuros perpetuos sobre el token; el exchange dijo que revisa la actividad de mercado y los datos de ejecución. El episodio ilustra cómo las decisiones de las plataformas y la liquidez pueden provocar oscilaciones extremas en criptoactivos.",
+    "date": "2026-11-28",
+    "source": "Reuters (vía Investing.com)",
+    "url": "https://www.investing.com/news/economy-news/trumpbacked-world-liberty-crypto-token-falls-around-50-overnight-5054356",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "mercado",
+      "exchanges",
+      "derivados",
+      "riesgo",
+      "Estados Unidos"
+    ]
+  },
+  {
+    "id": "binance-aprobacion-preliminar-bhutan-gelephu-2026-11-28",
+    "title": "Binance obtiene una aprobación preliminar del banco central de Gelephu para operar en Bután",
+    "summary": "Binance informó que el Gelephu Central Bank de Bután le otorgó una aprobación de principio para establecer operaciones reguladas con activos digitales, dentro de su plan de expandirse a cinco mercados asiáticos en 2027. La empresa aclaró que no se trata de una licencia completa y que deberá cumplir las condiciones del regulador antes de iniciar actividades. La expansión ocurre tras el robo de USD 6.300 millones vinculado a Corea del Norte que sufrió la plataforma el mes pasado, según Reuters.",
+    "date": "2026-11-28",
+    "source": "Reuters (vía The Hindu BusinessLine)",
+    "url": "https://www.thehindubusinessline.com/money-and-banking/cryptocurrency/binance-gets-preliminary-approval-to-establish-asia-hub-in-bhutan/article71753791.ece",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Bután",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "exchanges",
+      "licencias",
+      "regulación",
+      "banca central",
+      "Asia"
     ]
   },
   {
@@ -99,6 +181,46 @@
       "stablecoins",
       "protección al usuario",
       "Rusia"
+    ]
+  },
+  {
+    "id": "esma-renovara-registro-mica-plataforma-2027-2026-11-27",
+    "title": "ESMA reemplazará en 2027 su registro provisional de MiCA por una plataforma web con libros blancos alojados",
+    "summary": "La Autoridad Europea de Valores y Mercados (ESMA) prepara para mediados de 2027 un nuevo registro público de MiCA que sustituirá el sistema actual basado en hojas de cálculo y envíos por correo de los supervisores nacionales. La plataforma permitirá búsquedas, verificará datos contra el registro global de identificadores de entidades (GLEIF), conservará el historial de versiones de los libros blancos de criptoactivos y los alojará directamente, además de ofrecer descargas en CSV y acceso por API. El registro es la referencia para comprobar si un proveedor cripto está autorizado en la UE.",
+    "date": "2026-11-27",
+    "source": "Cointelegraph",
+    "url": "https://cointelegraph.com/news/esma-overhaul-eu-mica-crypto-register-2027",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Unión Europea",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "MiCA",
+      "ESMA",
+      "regulación",
+      "transparencia",
+      "Unión Europea"
+    ]
+  },
+  {
+    "id": "injective-pide-sec-ampliar-exencion-acciones-tokenizadas-libros-ordenes-2026-11-27",
+    "title": "Injective pide a la SEC que la exención para acciones tokenizadas incluya plataformas con libro de órdenes",
+    "summary": "Injective Labs solicitó a la SEC de EE. UU. que su “Innovation Exemption” de cinco años, que permite negociar acciones estadounidenses tokenizadas en blockchain sin registrarse como bolsa nacional, no se limite a plataformas con creadores de mercado automatizados (AMM). La empresa argumenta que el criterio debería ser tecnológicamente neutral y propone salvaguardas como vigilancia contra manipulación, bloqueo de operaciones consigo mismo, límites de precio y suspensión cuando se detenga la acción subyacente. Proyectos como OKXICE y Formation desarrollan sus plataformas bajo el esquema de AMM.",
+    "date": "2026-11-27",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/markets/2026/11/27/injective-asks-sec-to-allow-order-books-for-tokenized-stock-trading",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "tokenización",
+      "SEC",
+      "valores",
+      "regulación",
+      "Estados Unidos"
     ]
   },
   {
