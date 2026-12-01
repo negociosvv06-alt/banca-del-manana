@@ -1,0 +1,54 @@
+{
+  "id": "up-mcp-conectar-cuenta-bancaria-chatgpt-claude-solo-lectura-datos-panama-2026-12-01",
+  "section": "fintech",
+  "type": "analisis",
+  "title": "Un banco australiano deja que sus clientes conecten la cuenta a ChatGPT o Claude, pero solo para consultar y sin mover dinero; en Argentina, la IA llega al control antilavado: qué deja para la banca y los clientes en Panamá",
+  "date": "2026-12-01",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "Up – Up MCP: Connecting your Up data to AI tools",
+      "url": "https://up.com.au/blog/mcp/",
+      "date": "2026-11-30"
+    },
+    {
+      "name": "Yahoo Finance – Up Bank makes major change as Claude, ChatGPT linked to accounts in Australia-first",
+      "url": "https://nz.finance.yahoo.com/news/up-bank-makes-major-change-as-claude-chatgpt-linked-to-accounts-in-australia-first-050253059.html",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "FinTech Futures – Banco de la Nación Argentina taps ThetaRay for compliance systems upgrade",
+      "url": "https://www.fintechfutures.com/aml-solutions/bna-taps-thetaray-for-compliance-systems-upgrade",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "Asamblea Nacional / Gaceta Oficial – Ley 81 de 26 de marzo de 2019, sobre protección de datos personales (copia publicada por la Contraloría General)",
+      "url": "https://www.contraloria.gob.pa/wp-content/uploads/2026/05/Ley-81-de-26-de-marzo-de-2019.pdf",
+      "date": "2019-03-26"
+    }
+  ],
+  "body": [
+    "Cada vez más personas le preguntan a un asistente de inteligencia artificial (IA) cómo organizar su dinero. El problema es que el asistente no conoce sus gastos reales, salvo que usted le copie estados de cuenta o, peor, le entregue su usuario y contraseña del banco. Esta semana, un banco digital de Australia propuso un camino distinto: una conexión oficial, opcional y de solo lectura.",
+    "## Qué lanzó Up en Australia",
+    "El 30 de noviembre, el banco digital Up presentó Up MCP, una función que permite a sus clientes conectar su historial de gastos y ahorros a herramientas de IA como ChatGPT o Claude. MCP son las siglas de Model Context Protocol, un estándar que permite que las herramientas de IA se conecten con servicios como un banco.",
+    "Según el propio banco, la función está apagada por defecto, el cliente aprueba la conexión desde la app de Up y sus datos de inicio de sesión no se comparten con la herramienta de IA. La conexión es de solo lectura: no puede mover dinero ni cambiar nada en las cuentas, y se puede desconectar en cualquier momento. Yahoo Finance precisó que la IA tampoco puede hacer pagos ni actuar en nombre del cliente.",
+    "Los ejemplos que da el banco son prácticos: comparar el gasto en supermercado con el del año pasado y verlo en un gráfico, identificar en qué restaurantes se gastó más o encontrar todas las suscripciones activas. Su director ejecutivo, Xavier Shay, explicó a Yahoo Finance que la idea surgió porque sus clientes jóvenes ya le preguntaban a la IA sobre dinero, y ahora pueden hacerlo con sus propios datos.",
+    "## La parte que el banco no controla",
+    "Lo más interesante del anuncio no es la tecnología, sino la franqueza. Up advierte que, una vez que usted comparte información con un servicio de IA, lo que ese servicio haga con ella queda fuera del control del banco y se rige por la política de privacidad de esa plataforma. Desconectar la función en la app no borra lo que la IA ya recibió. Por eso recomienda revisar la configuración de privacidad de la herramienta antes de conectarse y comparar siempre las respuestas de la IA con lo que muestra la app, porque la IA puede equivocarse. El banco incluso reconoce que dentro de su propio equipo hay quienes la usan y quienes prefieren no hacerlo.",
+    "El contexto explica la cautela. Yahoo Finance cita una encuesta del Instituto Lowy, de octubre, según la cual solo 36 % de los australianos se siente cómodo con que empresas locales usen IA de Estados Unidos.",
+    "## La IA también trabaja donde el cliente no la ve",
+    "El mismo 1 de diciembre, FinTech Futures informó que el Banco de la Nación Argentina firmó un acuerdo plurianual con la empresa ThetaRay para modernizar sus sistemas de cumplimiento. El banco usará una plataforma de IA para reforzar la prevención del lavado de dinero, del financiamiento del terrorismo y de la proliferación de armas, analizando grandes volúmenes de transacciones locales e internacionales para detectar patrones inusuales. Las partes aseguran que el sistema entregará reportes transparentes y explicables para las auditorías regulatorias, y la integración se hará conforme a la normativa argentina y a los estándares del GAFI.",
+    "Son dos caras de la misma tendencia: la IA frente al cliente, para entender su dinero, y la IA detrás del mostrador, para vigilar riesgos. En ambos casos, lo que marca la diferencia son los límites: qué puede ver, qué puede hacer y quién responde.",
+    "## Qué significa para Panamá",
+    "En Banca del Mañana hemos insistido en que entregarle a un asistente de IA la clave del banco no es buena idea, y que la banca debería ofrecer una puerta oficial y segura. El caso de Up muestra cómo podría ser esa puerta: permiso explícito, solo lectura, sin compartir credenciales y con la opción de cortar el acceso.",
+    "Panamá ya tiene una base legal útil para esta conversación. La Ley 81 de 2019 de protección de datos personales reconoce el derecho de portabilidad: obtener una copia de sus datos de forma estructurada, en un formato de uso común, que pueda ser operado por distintos sistemas o transmitido a otro responsable, en los casos que la ley establece. Lo que falta definir, como en muchos países, es cómo se aplicaría ese derecho a conexiones directas entre bancos y herramientas de IA, y qué controles mínimos deberían exigirse.",
+    "## Antes de conectar su banco a cualquier IA",
+    "- No entregue nunca su usuario, contraseña, PIN ni códigos de un solo uso a un asistente de IA ni a nadie.",
+    "- Use solo conexiones ofrecidas oficialmente por su banco dentro de su app o banca en línea.",
+    "- Prefiera accesos de solo lectura y verifique qué datos se compartirán y por cuánto tiempo.",
+    "- Lea la política de privacidad de la herramienta de IA: ahí se decide qué pasa con su información.",
+    "- Contraste las respuestas de la IA con su estado de cuenta antes de tomar decisiones.",
+    "La IA puede ayudar a entender mejor el dinero propio. Pero la confianza se construye con reglas claras, y el ejemplo australiano deja una lección sencilla: primero los límites, después la comodidad."
+  ]
+}
