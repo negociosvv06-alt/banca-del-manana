@@ -1,5 +1,133 @@
 [
   {
+    "id": "malasia-bnm-documento-discusion-stablecoins-ringgit-2026-12-01",
+    "title": "Bank Negara Malaysia abre consulta sobre cómo regular las stablecoins en ringgit",
+    "summary": "El banco central de Malasia publicó un documento de discusión con su propuesta de enfoque regulatorio para stablecoins denominadas en ringgit, que analiza junto a otras formas de dinero digital como los depósitos tokenizados y una moneda digital de banco central. El texto pide opiniones sobre casos de uso, salvaguardas, aspectos operativos, consideraciones de la ley islámica (Shariah) y el tratamiento de stablecoins en moneda extranjera. Los comentarios del sector público y privado se reciben hasta el 14 de marzo de 2027.",
+    "date": "2026-12-01",
+    "source": "Bank Negara Malaysia",
+    "url": "https://www.bnm.gov.my/news-publications/all-news/discussion-paper-on-regulatory-approach-to-malaysian-ringgit-denominated-stablecoins/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Malasia",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "stablecoins",
+      "regulación",
+      "banco central",
+      "depósitos tokenizados",
+      "CBDC",
+      "banca",
+      "Malasia"
+    ]
+  },
+  {
+    "id": "banco-de-inglaterra-rtgs-sincronizacion-tokenizacion-2028-2026-12-01",
+    "title": "El Banco de Inglaterra apunta a 2028 para un servicio que sincronice su sistema RTGS con libros tokenizados",
+    "summary": "En su actualización anual de RTGS y CHAPS, el Banco de Inglaterra informó que su laboratorio de sincronización reunió a 18 posibles operadores y mostró cómo los movimientos en cuentas de dinero del banco central pueden coordinarse con operaciones en registros externos, como valores tokenizados, divisas y gestión de colateral. Ahora diseña un servicio de sincronización en vivo previsto para 2028 y publicará más detalles en 2027. También confirmó que desde septiembre de 2027 CHAPS empezará a liquidar a la 01:30 y que estudia avanzar hacia una liquidación casi 24/7.",
+    "date": "2026-12-01",
+    "source": "Bank of England",
+    "url": "https://www.bankofengland.co.uk/report/2026/annual-update-2026",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Reino Unido",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "tokenización",
+      "pagos",
+      "banco central",
+      "infraestructura",
+      "banca",
+      "Reino Unido"
+    ]
+  },
+  {
+    "id": "toss-bank-zodia-markets-prueba-transferencias-usdc-entre-instituciones-2026-12-01",
+    "title": "Toss Bank y Zodia Markets prueban transferencias de USDC entre instituciones financieras en Corea del Sur",
+    "summary": "El banco digital surcoreano Toss Bank completó una prueba de concepto con Zodia Markets, plataforma de activos digitales respaldada por Standard Chartered, para enviar USDC directamente entre instituciones. El ensayo se hizo en una red de prueba de Ethereum, sin dinero real, y ambas partes vieron los mismos registros en tiempo real, lo que según el banco podría reducir la conciliación de pagos. Ocurre mientras los bancos coreanos forman consorcios ante un proyecto de ley que, por ahora, reservaría la emisión de stablecoins en wones a grupos liderados por bancos.",
+    "date": "2026-12-01",
+    "source": "Asia Fintech",
+    "url": "https://www.asiafintech.com/2026/12/01/toss-bank-zodia-markets-usdc-transfer-trial/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Corea del Sur",
+    "lang": "en",
+    "banks": [
+      "Toss Bank",
+      "Standard Chartered"
+    ],
+    "tags": [
+      "stablecoins",
+      "pagos transfronterizos",
+      "pilotos",
+      "banca",
+      "Corea del Sur"
+    ]
+  },
+  {
+    "id": "etf-bitcoin-salidas-record-noviembre-rebote-diciembre-2026-12-01",
+    "title": "Los ETF de bitcoin al contado registran en noviembre sus mayores salidas mensuales y el mercado abre diciembre con un rebote",
+    "summary": "Según Investing.com, con material de Reuters, los ETF de bitcoin al contado en EE. UU. acumularon salidas por unos USD 6.200 millones en noviembre, el peor mes de su historia. El bitcoin volvió a superar los USD 60.000 el 1 de diciembre, tras caer por temores, luego matizados, sobre riesgos criptográficos ligados a la IA y la computación cuántica. El activo sigue más de 50 % por debajo de su máximo de octubre de 2025, en un contexto de expectativas de alza de tasas de la Fed. Información de mercado, no recomendación de inversión.",
+    "date": "2026-12-01",
+    "source": "Investing.com (con Reuters)",
+    "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rises-above-60k-after-falling-on-anthropic-cryptography-fears-5057485",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "ETF",
+      "bitcoin",
+      "mercados",
+      "Fed",
+      "Estados Unidos"
+    ]
+  },
+  {
+    "id": "aba-recomendaciones-implementacion-genius-act-fed-2026-11-30",
+    "title": "La ABA pide a la Fed y al comité de certificación endurecer la aplicación de la Ley GENIUS sobre stablecoins",
+    "summary": "La Asociación de Banqueros de EE. UU. (ABA) envió dos cartas sobre la implementación de la Ley GENIUS, que entra en vigor el 18 de enero de 2027. Junto al Bank Policy Institute, pidió al Comité de Revisión de Certificación de Stablecoins publicar sus decisiones, aceptar comentarios públicos, exigir pruebas de supervisión estatal efectiva y recertificaciones anuales. En la segunda carta, sobre la propuesta de la Fed para emisores que supervisa, pidió prohibir expresamente el pago directo o indirecto de intereses o rendimientos y corregir aspectos de custodia, redención, capital y protección al consumidor.",
+    "date": "2026-11-30",
+    "source": "ABA Banking Journal",
+    "url": "https://bankingjournal.aba.com/2026/11/aba-offers-recommendations-for-improving-genius-act-implementation/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "stablecoins",
+      "regulación",
+      "GENIUS Act",
+      "Fed",
+      "banca",
+      "Estados Unidos"
+    ]
+  },
+  {
+    "id": "csbs-pide-flexibilidad-estados-certificacion-stablecoins-2026-11-30",
+    "title": "Los supervisores bancarios estatales de EE. UU. piden flexibilidad para certificar sus regímenes de stablecoins",
+    "summary": "La Conferencia de Supervisores Bancarios Estatales (CSBS) respaldó la regla interina del Comité de Revisión de Certificación de Stablecoins que permite a los estados presentar certificaciones condicionales mientras terminan sus marcos regulatorios. Pidió conservar ese mecanismo, permitir finalizarlo sin un plazo adicional y no exigir calendarios detallados. Recordó además que el Tesoro aún debe finalizar los principios de “similitud sustancial” y una regla de puerto seguro para que los emisores puedan operar desde la entrada en vigor de la Ley GENIUS.",
+    "date": "2026-11-30",
+    "source": "Conference of State Bank Supervisors (CSBS)",
+    "url": "https://www.csbs.org/newsroom/stablecoin-certification-review-process-should-preserve-flexibility-states",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "stablecoins",
+      "regulación",
+      "GENIUS Act",
+      "supervisión",
+      "banca",
+      "Estados Unidos"
+    ]
+  },
+  {
     "id": "rusia-banco-central-registra-primeros-depositarios-digitales-y-exchanges-cripto-2026-11-30",
     "title": "El Banco de Rusia inscribe a Sberbank y VTB entre los primeros depositarios digitales y exchanges cripto autorizados",
     "summary": "El Banco de Rusia incorporó a sus registros a los primeros depositarios digitales —entre ellos Sberbank, VTB, Voltari, Cloud Infrastructure y Atomize— y a las primeras casas de cambio de criptomonedas, como VTB, Zephyr, Sistema-crypto y T-Invest Lab. Desde su inscripción deben aplicar las reglas para registrar y ejecutar operaciones con activos digitales y adecuarse por completo a la legislación a más tardar el 1 de septiembre de 2027. Los depositarios podrán llevar el registro y la transferencia de monedas y derechos digitales, mientras que los exchanges podrán comprar y vender criptomonedas por cuenta propia fuera de mercados organizados.",
