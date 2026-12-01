@@ -1,23 +1,55 @@
 {
- "lastRun": "2026-11-30T13:00:49.222Z",
+ "lastRun": "2026-12-01T13:00:58.294Z",
  "sources": {
   "fed": {
    "ok": true,
-   "fetchedAt": "2026-11-30T13:00:49.222Z",
+   "fetchedAt": "2026-12-01T13:00:58.294Z",
    "count": 12
   },
   "ecb": {
    "ok": true,
-   "fetchedAt": "2026-11-30T13:00:49.222Z",
+   "fetchedAt": "2026-12-01T13:00:58.294Z",
    "count": 12
   },
   "bis": {
    "ok": true,
-   "fetchedAt": "2026-11-30T13:00:49.222Z",
+   "fetchedAt": "2026-12-01T13:00:58.294Z",
    "count": 3
   }
  },
  "items": [
+  {
+   "id": "ecb-hiZWEyZTMxNjQuZW4uaHRtbA",
+   "title": "Piero Cipollone: Interview with The Banker",
+   "summary": "",
+   "date": "2026-12-01",
+   "source": "Banco Central Europeo (BCE)",
+   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Zona euro",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "ECB"
+   ]
+  },
+  {
+   "id": "ecb-kMmVlNTY0Y2ZlLmVuLmh0bWw",
+   "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+   "summary": "",
+   "date": "2026-11-30",
+   "source": "Banco Central Europeo (BCE)",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Zona euro",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "ECB"
+   ]
+  },
   {
    "id": "ecb-NjNzlmYjEwMWEuZW4uaHRtbA",
    "title": "Piero Cipollone: Interview with The Asian Banker",
@@ -283,22 +315,6 @@
    ]
   },
   {
-   "id": "ecb-lNTJiY2M0ZGIyLmVuLmh0bWw",
-   "title": "Christine Lagarde: Acting in time",
-   "summary": "",
-   "date": "2026-11-20",
-   "source": "Banco Central Europeo (BCE)",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261120~e52bcc4db2.en.html",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Zona euro",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "ECB"
-   ]
-  },
-  {
    "id": "fed-vdGhlcjIwMjYxMTIwYi5odG0",
    "title": "Federal Reserve announces College Fed Challenge winners",
    "summary": "Federal Reserve announces College Fed Challenge winners",
@@ -360,22 +376,6 @@
    "banks": [],
    "tags": [
     "BIS"
-   ]
-  },
-  {
-   "id": "ecb-44NmYxZTgxNDdlLmVuLnBkZg",
-   "title": "Boris Vujčić: Financial Stability Review - November 2026",
-   "summary": "",
-   "date": "2026-11-18",
-   "source": "Banco Central Europeo (BCE)",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261118~86f1e8147e.en.pdf",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Zona euro",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "ECB"
    ]
   },
   {
