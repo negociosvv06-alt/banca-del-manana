@@ -1,23 +1,55 @@
 {
- "lastRun": "2026-12-01T13:00:58.294Z",
+ "lastRun": "2026-12-02T13:05:53.449Z",
  "sources": {
   "fed": {
    "ok": true,
-   "fetchedAt": "2026-12-01T13:00:58.294Z",
+   "fetchedAt": "2026-12-02T13:05:53.449Z",
    "count": 12
   },
   "ecb": {
    "ok": true,
-   "fetchedAt": "2026-12-01T13:00:58.294Z",
+   "fetchedAt": "2026-12-02T13:05:53.449Z",
    "count": 12
   },
   "bis": {
    "ok": true,
-   "fetchedAt": "2026-12-01T13:00:58.294Z",
+   "fetchedAt": "2026-12-02T13:05:53.449Z",
    "count": 3
   }
  },
  "items": [
+  {
+   "id": "ecb-hkM2FmZDJhMDUuZW4uaHRtbA",
+   "title": "ECB publishes new digital euro progress report",
+   "summary": "",
+   "date": "2026-12-02",
+   "source": "Banco Central Europeo (BCE)",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Zona euro",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "ECB"
+   ]
+  },
+  {
+   "id": "ecb-zMjVjZjlmNjk1LmVuLmh0bWw",
+   "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
+   "summary": "",
+   "date": "2026-12-02",
+   "source": "Banco Central Europeo (BCE)",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Zona euro",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "ECB"
+   ]
+  },
   {
    "id": "ecb-hiZWEyZTMxNjQuZW4uaHRtbA",
    "title": "Piero Cipollone: Interview with The Banker",
@@ -32,6 +64,22 @@
    "banks": [],
    "tags": [
     "ECB"
+   ]
+  },
+  {
+   "id": "fed-vdGhlcjIwMjYxMjAxYS5odG0",
+   "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+   "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow Service, the Federal Reserve’s instant payments infrastructure",
+   "date": "2026-12-01",
+   "source": "Reserva Federal de EE. UU. (Fed)",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Estados Unidos",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "FED"
    ]
   },
   {
@@ -283,38 +331,6 @@
    ]
   },
   {
-   "id": "ecb-5iNTgxNjgwMWEwLmVuLnBkZg",
-   "title": "Philip R. Lane: Climate change and monetary policy",
-   "summary": "",
-   "date": "2026-11-23",
-   "source": "Banco Central Europeo (BCE)",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261123~b5816801a0.en.pdf",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Zona euro",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "ECB"
-   ]
-  },
-  {
-   "id": "ecb-c2YjZmNTdiNzQuZW4uaHRtbA",
-   "title": "ECB expands acceptance of DLT-based assets as eligible Eurosystem collateral",
-   "summary": "",
-   "date": "2026-11-23",
-   "source": "Banco Central Europeo (BCE)",
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Zona euro",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "ECB"
-   ]
-  },
-  {
    "id": "fed-vdGhlcjIwMjYxMTIwYi5odG0",
    "title": "Federal Reserve announces College Fed Challenge winners",
    "summary": "Federal Reserve announces College Fed Challenge winners",
@@ -472,22 +488,6 @@
    "banks": [],
    "tags": [
     "BIS"
-   ]
-  },
-  {
-   "id": "fed-cmRlcnMyMDI2MTEwOWEuaHRt",
-   "title": "Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.",
-   "summary": "Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.",
-   "date": "2026-11-09",
-   "source": "Reserva Federal de EE. UU. (Fed)",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261109a.htm",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Estados Unidos",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "FED"
    ]
   },
   {
