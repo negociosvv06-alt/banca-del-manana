@@ -1,5 +1,164 @@
 [
   {
+    "id": "bce-informe-avance-euro-digital-piloto-2027-2026-12-02",
+    "title": "El BCE publica su primer informe de avance del euro digital y confirma el piloto para la segunda mitad de 2027",
+    "summary": "El Banco Central Europeo presentó el primer informe de progreso de la fase actual del proyecto del euro digital, que cubre de noviembre de 2025 a octubre de 2026. El piloto arrancará en la segunda mitad de 2027 con personal del Eurosistema como usuarios, en el BCE y 19 bancos centrales nacionales, junto a 36 proveedores de servicios de pago y comercios, usando una versión beta sin curso legal. El BCE también actualizó el reglamento provisional (rulebook) tras evaluar más de 4.000 comentarios del mercado y pidió concluir a tiempo el proceso legislativo para tener certeza jurídica.",
+    "date": "2026-12-02",
+    "source": "European Central Bank (ECB)",
+    "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Unión Europea",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "euro digital",
+      "CBDC",
+      "banco central",
+      "pagos",
+      "banca",
+      "Unión Europea"
+    ]
+  },
+  {
+    "id": "banco-de-corea-aplaza-prueba-publica-tokens-deposito-han-river-2026-12-02",
+    "title": "El Banco de Corea aplaza a 2027 la prueba pública de tokens de depósito del proyecto Han River por riesgos de ciberseguridad",
+    "summary": "La fase 2 del experimento de moneda digital del Banco de Corea, en la que los bancos comerciales emiten tokens de depósito respaldados por una CBDC mayorista, no abrirá al público este año como estaba previsto. Según The Herald Business, la autoridad monetaria y nueve bancos, entre ellos KB Kookmin, Shinhan, Hana y Woori, harán este mes una prueba cerrada con sus empleados y apuntan al primer semestre de 2027 para la prueba abierta, que ampliaría la participación de 100.000 a 500.000 personas. Un funcionario atribuyó la demora a la serie de ataques informáticos en el sector financiero.",
+    "date": "2026-12-02",
+    "source": "The Herald Business",
+    "url": "https://biz.heraldcorp.com/article/10956359",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Corea del Sur",
+    "lang": "en",
+    "banks": [
+      "KB Kookmin Bank",
+      "Shinhan Bank",
+      "Hana Bank",
+      "Woori Bank",
+      "NH NongHyup Bank",
+      "Industrial Bank of Korea",
+      "Busan Bank",
+      "Kyongnam Bank",
+      "iM Bank"
+    ],
+    "tags": [
+      "CBDC",
+      "depósitos tokenizados",
+      "banco central",
+      "ciberseguridad",
+      "banca",
+      "Corea del Sur"
+    ]
+  },
+  {
+    "id": "hong-kong-proyecto-ley-servicios-activos-virtuales-legco-2026-12-02",
+    "title": "Hong Kong lleva al Consejo Legislativo la ley que exigirá licencia a intermediarios, asesores, gestores y custodios cripto",
+    "summary": "El secretario de Servicios Financieros y del Tesoro, Christopher Hui, presentó en segunda lectura el proyecto de enmienda que amplía la regulación de activos virtuales más allá de las plataformas de negociación. La norma añadiría cuatro actividades reguladas (intermediación, asesoría, gestión y custodia), que requerirán licencia o registro ante la SFC. Los bancos y emisores de valor almacenado supervisados por la HKMA deberán registrarse ante la SFC para ofrecer esos servicios y seguirán bajo supervisión directa de la autoridad monetaria.",
+    "date": "2026-12-02",
+    "source": "The Crypto Times",
+    "url": "https://www.cryptotimes.io/2026/12/02/hong-kong-crypto-bill-hits-legco-sfc-to-license-crypto-dealers-and-custodians/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Hong Kong",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "regulación",
+      "custodia",
+      "licencias",
+      "HKMA",
+      "banca",
+      "Hong Kong"
+    ]
+  },
+  {
+    "id": "fdic-hill-fondo-seguro-depositos-emisores-stablecoins-genius-2026-12-02",
+    "title": "El presidente de la FDIC pide que el fondo de seguro de depósitos no cubra la quiebra de bancos no asegurados emisores de stablecoins",
+    "summary": "En su testimonio escrito ante el Comité de Servicios Financieros de la Cámara de Representantes, Travis Hill advirtió que la Ley GENIUS no precisa cómo se resolvería un banco nacional no asegurado que emita stablecoins de pago ni quién asumiría el costo, y pidió al Congreso enmiendas técnicas. Hill sostuvo que el Fondo de Seguro de Depósitos, financiado por las entidades aseguradas, no debería usarse para ese fin. La FDIC, que ya propuso cuatro reglas sobre la materia, espera finalizar sus estándares prudenciales y requisitos de solicitud antes de que la ley entre en vigor en enero de 2027.",
+    "date": "2026-12-02",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/regulation/2026-12-02-fdic-chair-says-insurance-fund-should-not-cover-uninsured-stablecoin-issuing-bank-failures-449003",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "stablecoins",
+      "Ley GENIUS",
+      "FDIC",
+      "seguro de depósitos",
+      "regulación",
+      "banca"
+    ]
+  },
+  {
+    "id": "occ-gould-revisara-desanclaje-usd1-world-liberty-2026-12-02",
+    "title": "La OCC revisará el desanclaje de la stablecoin USD1 de World Liberty Financial, emitida mediante un banco fiduciario que supervisa",
+    "summary": "El contralor de la Moneda, Jonathan Gould, dijo ante la Cámara de Representantes que la OCC examinará lo ocurrido con USD1, que el fin de semana llegó a cotizar cerca de USD 0,94 en algunas plataformas. Gould explicó que el token funciona bajo un esquema de marca blanca con un emisor supervisado por la agencia; según The Block, se trata de BitGo Bank & Trust, banco fiduciario nacional que gestiona emisión, redenciones y reservas. El episodio coincidió con la caída del token WLFI por un préstamo garantizado con WLFI en Dolomite, que World Liberty afirmó haber cancelado.",
+    "date": "2026-12-02",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [
+      "BitGo Bank & Trust"
+    ],
+    "tags": [
+      "stablecoins",
+      "OCC",
+      "supervisión",
+      "reservas",
+      "banca",
+      "Estados Unidos"
+    ]
+  },
+  {
+    "id": "jamaica-ley-stablecoins-conversion-jam-dex-2026-12-01",
+    "title": "Jamaica prepara una ley para que las stablecoins en dólares se conviertan a su moneda digital JAM-DEX antes de usarse",
+    "summary": "El gobernador del Banco de Jamaica, Brian Langrin, dijo a Reuters que el país trabaja en una norma que obligará a quienes tengan stablecoins vinculadas al dólar a convertirlas a JAM-DEX, la CBDC lanzada en 2022, si quieren usar o retirar ese dinero. Langrin considera que estos activos amenazan la política monetaria y la convertibilidad de la moneda y quiere evitar una dolarización silenciosa fuera del sistema financiero local. El anuncio llega después de que el Parlamento aprobara una ley de proveedores de servicios de activos virtuales.",
+    "date": "2026-12-01",
+    "source": "Reuters (vía StreetInsider)",
+    "url": "https://www.streetinsider.com/Reuters/Jamaica+is+preparing+new+stablecoin+%27off-ramp%27+law/27421198.html",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Jamaica",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "stablecoins",
+      "CBDC",
+      "banco central",
+      "política monetaria",
+      "regulación",
+      "banca",
+      "Caribe"
+    ]
+  },
+  {
+    "id": "senado-eeuu-avanza-nominados-sec-johnson-levine-2026-12-01",
+    "title": "El Comité Bancario del Senado de EE. UU. aprueba a Kristin Johnson y Steven Levine para la SEC en plena agenda cripto",
+    "summary": "El comité votó por unanimidad enviar al pleno las nominaciones de la demócrata Kristin Johnson, excomisionada de la CFTC, y del republicano Steven Levine. La SEC funciona hoy solo con dos comisionados, Paul Atkins y Mark Uyeda, mientras avanza en reglas para el sector cripto y la tokenización de valores. En su audiencia, Johnson sugirió que la exención para la tokenización debería convertirse en una regla formal con comentarios públicos. Un día antes, el Comité de Agricultura había avanzado a dos nominados para la CFTC.",
+    "date": "2026-12-01",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "SEC",
+      "CFTC",
+      "tokenización",
+      "regulación",
+      "Estados Unidos"
+    ]
+  },
+  {
     "id": "malasia-bnm-documento-discusion-stablecoins-ringgit-2026-12-01",
     "title": "Bank Negara Malaysia abre consulta sobre cómo regular las stablecoins en ringgit",
     "summary": "El banco central de Malasia publicó un documento de discusión con su propuesta de enfoque regulatorio para stablecoins denominadas en ringgit, que analiza junto a otras formas de dinero digital como los depósitos tokenizados y una moneda digital de banco central. El texto pide opiniones sobre casos de uso, salvaguardas, aspectos operativos, consideraciones de la ley islámica (Shariah) y el tratamiento de stablecoins en moneda extranjera. Los comentarios del sector público y privado se reciben hasta el 14 de marzo de 2027.",
