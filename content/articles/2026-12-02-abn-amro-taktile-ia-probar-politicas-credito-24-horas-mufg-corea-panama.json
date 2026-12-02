@@ -1,0 +1,53 @@
+{
+  "id": "abn-amro-taktile-ia-probar-politicas-credito-mufg-corea-panama-2026-12-02",
+  "section": "fintech",
+  "type": "analisis",
+  "title": "De seis meses a 24 horas: ABN AMRO usa IA para probar cambios en sus reglas de crédito a pymes antes de aplicarlos, MUFG lleva la IA a todo su personal y Corea fija su hoja de ruta; qué deja para la banca en Panamá",
+  "date": "2026-12-02",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "ABN AMRO – ABN AMRO partners with Taktile to optimise and accelerate credit policy changes with AI",
+      "url": "https://www.abnamro.com/en/news/abn-amro-partners-with-taktile-to-optimise-and-accelerate-credit-policy-changes-with-ai",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "Amazon Web Services – MUFG Works with AWS to Drive Transformation Toward an \"AI-Native\" Financial Group",
+      "url": "https://press.aboutamazon.com/aws/2026/12/mufg-works-with-aws-to-drive-transformation-toward-an-ai-native-financial-group-where-all-employees-use-ai-to-accelerate-generative-ai-adoption",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "Comisión de Servicios Financieros de Corea (FSC) – Comunicado sobre el encuentro «IA y finanzas» y el plan de transformación con IA del sector financiero",
+      "url": "https://www.fsc.go.kr/no010101/88286",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "La Prensa – Panamá crece, pero el crédito avanza a menor ritmo: Moody’s advierte cambios en el negocio bancario",
+      "url": "https://www.prensa.com/economia/panama-crece-pero-el-credito-avanza-a-menor-ritmo-moodys-advierte-cambios-en-el-negocio-bancario/",
+      "date": "2026-11-06"
+    }
+  ],
+  "body": [
+    "Cuando se habla de inteligencia artificial (IA) en el crédito, casi siempre se piensa en lo mismo: aprobar o rechazar una solicitud en minutos. Pero hay una pregunta anterior y menos visible que decide quién puede recibir un préstamo: cuáles son las reglas que el banco usa para evaluar. Este 2 de diciembre, el banco neerlandés ABN AMRO publicó los resultados de una prueba que apunta justamente ahí, y su experiencia, junto con otras dos noticias de esta semana en Japón y Corea del Sur, deja pistas útiles para la banca panameña.",
+    "## Qué probó ABN AMRO",
+    "Según el comunicado oficial del banco, ABN AMRO trabajó durante 12 semanas con Taktile, una plataforma de decisiones para bancos y aseguradoras, en su negocio de préstamos para pequeñas y medianas empresas. Los equipos de riesgo y de políticas tradujeron 14 normas de su política de crédito a «flujos de decisión» dentro de la plataforma. Luego usaron la IA para identificar posibles cambios a esas reglas y probarlos contra unas 2,700 solicitudes históricas.",
+    "Ese ejercicio se llama prueba retrospectiva o backtest: se toma una regla nueva y se aplica, de forma simulada, a casos del pasado para ver qué habría pasado. El banco informa que el tiempo para probar un cambio de regla bajó de seis meses a 24 horas y que, en esos datos históricos, el análisis mostró que más solicitantes habrían sido elegibles sin un aumento de los impagos.",
+    "Hay dos matices importantes que el propio banco subraya. Primero, se trata de un piloto: ABN AMRO dice que está evaluando los próximos pasos y que cualquier implementación pasaría por sus procesos habituales de evaluación de riesgos, gobierno y aprobación. Segundo, el resultado se refiere a datos históricos; no garantiza lo que pasará con clientes nuevos en otro ciclo económico. Yorick Naeff, jefe de innovación del banco, lo resumió así: el objetivo no es usar más IA por sí misma, sino usarla donde mejore la banca para clientes y colaboradores, y «la experiencia, el juicio y la responsabilidad humanos siguen siendo centrales», sobre todo antes de cualquier cambio que afecte decisiones de crédito.",
+    "## MUFG: la IA para todos los empleados",
+    "Un día antes, Amazon Web Services anunció que Mitsubishi UFJ Financial Group (MUFG), el mayor grupo financiero de Japón, amplía su colaboración para convertirse en una empresa «nativa de IA», donde todos los empleados usen esta tecnología de forma natural.",
+    "Su división de operaciones globales construyó una arquitectura de agentes de IA que crea un mapa de conocimiento de la operativa bancaria a partir de miles de páginas de documentación. Según el comunicado, en cada caso se reducirá el 90 % de las tareas que antes hacía el personal en esos procesos administrativos de banca transaccional. Es una cifra de la empresa, no una medición independiente, y conviene leerla como tal.",
+    "## Corea: primero las reglas del juego",
+    "También el 1 de diciembre, la Comisión de Servicios Financieros de Corea del Sur presentó un plan para la transformación con IA del sector financiero. Entre sus puntos: probar los servicios de agentes de IA en un entorno controlado (sandbox) antes de abrirlos al público, crear estándares comunes para la identidad de los agentes, los permisos que el cliente les delega y el historial de sus transacciones, definir reglas de conducta frente al consumidor y establecer quién responde cuando algo sale mal. También anunció ajustes a reglas de datos y de separación de redes que hoy limitan el uso de IA, combinados con una supervisión basada en el nivel de riesgo.",
+    "## Por qué esto importa en Panamá",
+    "El caso de ABN AMRO toca un tema sensible para el país. La Prensa reportó, con base en un informe de Moody’s, que la economía panameña crece cerca de 4 %, pero el crédito no la acompaña: con datos de la SBP a septiembre, el saldo de la cartera crediticia privada aumentó apenas 1.04 % interanual. Para muchas pymes, que no siempre encajan en reglas pensadas para empresas grandes o para asalariados, esa brecha se nota. Una herramienta que permita a los equipos de riesgo probar rápidamente si una regla es demasiado estricta, sin aumentar la morosidad, podría ayudar a ampliar el acceso al crédito de forma prudente.",
+    "Pero la lección más importante no es tecnológica, sino de gobierno. De los tres casos se desprenden condiciones comunes:",
+    "- Personas responsables de cada decisión. La IA propone y prueba; los especialistas de riesgo deciden y responden.",
+    "- Pruebas antes de producción. Ningún cambio de regla debería llegar a los clientes sin validación y aprobación formal.",
+    "- Trazabilidad. Debe quedar registro de qué regla se cambió, por qué y con qué evidencia, para poder explicarlo a un supervisor o a un cliente.",
+    "- Atención a los sesgos. Que más personas sean elegibles en promedio no garantiza que el cambio sea justo para todos los grupos; esa revisión debe hacerse de forma explícita.",
+    "## Qué puede preguntar usted como cliente",
+    "Si tiene una pyme y su solicitud de crédito fue rechazada, tiene derecho a preguntar a su banco qué criterios pesaron en la decisión y qué podría mejorar para una próxima solicitud: historial de pagos, flujo de caja documentado, garantías o tiempo de operación. Si un banco usa herramientas automatizadas en la evaluación, también es razonable preguntar si hay una persona que revise su caso. Si siente que no recibió una respuesta adecuada, puede acudir al Servicio de Atención al Cliente Bancario de la Superintendencia de Bancos de Panamá.",
+    "La IA puede hacer que los bancos aprendan más rápido de sus propios datos. Lo que el cliente necesita, a cambio, es que esa velocidad venga acompañada de reglas claras, revisión humana y explicaciones comprensibles."
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "fednow-intermediarios-pagos-transfronterizos-corea-agentes-interoperabilidad-panama-2026-12-02",
+  "section": "pagos",
+  "type": "analisis",
+  "title": "La Fed abre su sistema de pagos instantáneos FedNow a bancos intermediarios para facilitar envíos al exterior y Corea firma un acuerdo para probar pagos con agentes de IA: qué significa y qué sigue pendiente en Panamá",
+  "date": "2026-12-02",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "Reserva Federal – Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow Service",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "Comisión de Servicios Financieros de Corea (FSC) – Comunicado sobre el plan de transformación con IA del sector financiero y el protocolo K-Agent",
+      "url": "https://www.fsc.go.kr/no010101/88286",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "Telered – ACH Xpress, Xpress y Tarjeta Clave",
+      "url": "https://www.telered.com.pa/",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "Nexo – Yappy, ACH y Kuara: el puente ya tiene fecha",
+      "url": "https://nexo.la/interoperabilidad-pagos-riel-banco-nacional/",
+      "date": "2026-08-19"
+    }
+  ],
+  "body": [
+    "Dos anuncios del 1 de diciembre, uno en Washington y otro en Seúl, muestran hacia dónde se mueven los pagos digitales: transferencias inmediatas que puedan cruzar fronteras y reglas comunes para pagos iniciados por inteligencia artificial (IA). Ninguno cambia de inmediato cómo paga usted en Panamá, pero ambos ayudan a entender qué piezas le faltan todavía a nuestro sistema.",
+    "## Qué decidió la Reserva Federal",
+    "La Junta de la Reserva Federal de Estados Unidos aprobó una regla final que permite a bancos y cooperativas de ahorro y crédito de ese país usar intermediarios para transferir fondos a través de FedNow, su infraestructura de pagos instantáneos. Según el comunicado oficial, hasta ahora una transferencia por FedNow solo podía involucrar a dos bancos estadounidenses: el que envía y el que recibe.",
+    "Con el cambio, un participante podrá usar FedNow para operar con un banco corresponsal y facilitar así la parte internacional de un pago transfronterizo. La Fed explica que la regla es coherente con la propuesta que publicó en abril de 2026 y que entrará en vigor 30 días después de su publicación en el Registro Federal.",
+    "¿Qué es un banco corresponsal? Es un banco que presta servicios a otro, por ejemplo, para recibir y enviar dólares en nombre de un banco de otro país. Panamá conoce bien esta figura: los bancos locales dependen de corresponsales en Estados Unidos para mover dólares hacia y desde el exterior.",
+    "## Corea: un protocolo común para pagos con agentes de IA",
+    "Ese mismo día, la Comisión de Servicios Financieros de Corea del Sur presentó su plan de transformación con IA para el sector financiero. El Instituto de Pagos y Liquidaciones de Corea (KFTC) explicó que, para introducir de forma segura los pagos hechos por agentes de IA, se necesita un protocolo estándar que asegure la protección del consumidor y transacciones seguras, y que está desarrollando y validando uno llamado K-Agent. El regulador informó que, tras el encuentro, se firmaría un memorando de entendimiento entre ese instituto y la industria financiera para el primer proyecto piloto: pagos con agentes de IA.",
+    "El plan también menciona estándares comunes para la identidad del agente, los permisos delegados por el cliente, la verificación de las condiciones de cada transacción y el registro del historial. Es decir, antes de que una IA pague en nombre de una persona, se quiere saber quién es ese agente, qué está autorizado a hacer y cómo se revisa después lo que hizo.",
+    "## La lección común: interoperabilidad con reglas",
+    "Ambas noticias apuntan a lo mismo. Un sistema de pagos instantáneos es más útil cuanto más participantes puede conectar, pero esa apertura necesita reglas claras: quién participa, quién responde ante un error o un fraude y cómo se verifica cada operación.",
+    "## ¿Y en Panamá?",
+    "Panamá tiene varios rieles de pago inmediato, pero todavía no están plenamente conectados entre sí. Según Telered, ACH Xpress permite transferencias que llegan en segundos, a cualquier hora y cualquier día, entre las entidades participantes, y su servicio Xpress permite enviar dinero con el número de celular. Yappy, por su parte, funciona dentro de su propia red de bancos asociados.",
+    "El medio Nexo reportó en agosto que el superintendente de Bancos, Milton Ayón, explicó ante la Asamblea que el Banco Nacional trabaja en un riel para que los distintos sistemas de pago puedan «hablarse» y transferir dinero en tiempo real, con meta de cierre en 2026 y, en el peor de los casos, en 2027. Según el mismo reporte, cuando el destinatario está fuera de la red de la billetera, la transferencia cae al ACH tradicional y puede acreditarse al día hábil siguiente.",
+    "La regla de la Fed también es relevante por otra razón: las remesas y los pagos internacionales siguen siendo caros y lentos para muchas personas en la región. Cuanto más rápido funcionen los rieles locales y su conexión con corresponsales, más fácil será que esas mejoras lleguen a los usuarios. Por ahora, no hay un anuncio de que FedNow vaya a conectarse con sistemas panameños; lo que existe es una nueva posibilidad que bancos y proveedores podrían aprovechar en el futuro.",
+    "## Qué puede hacer usted hoy",
+    "- Antes de transferir, confirme si su banco y el del destinatario están en la misma red (ACH Xpress, Yappy u otra). Eso define si el dinero llega en segundos o al día hábil siguiente.",
+    "- Revise los límites por operación y por día, y las comisiones, en el tarifario de su banco.",
+    "- Verifique siempre el nombre del beneficiario que muestra la aplicación antes de confirmar.",
+    "- Para envíos al exterior, compare el costo total: comisión, tipo de cambio si aplica y tiempo de llegada.",
+    "- Desconfíe de cualquier mensaje que le pida su clave, PIN o código de verificación para «agilizar» una transferencia. Ningún banco ni billetera legítima lo solicita.",
+    "Los pagos instantáneos se están volviendo la norma en el mundo. Para el usuario panameño, la meta no es tener más aplicaciones, sino que el dinero llegue rápido y seguro sin importar en qué banco o billetera esté la otra persona."
+  ]
+}
