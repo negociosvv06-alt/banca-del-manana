@@ -1,5 +1,110 @@
 [
   {
+    "id": "eba-factsheet-innovacion-2026-tokenizacion-banca-2026-12-03",
+    "title": "La EBA constata que casi todos los bancos de la UE usan IA y que la tokenización de depósitos y tokens de dinero electrónico gana impulso",
+    "summary": "La Autoridad Bancaria Europea publicó su Innovation Trends Factsheet 2026 sobre la banca y los pagos de la UE/EEE. Según el documento, el 99 % de los bancos ya usa inteligencia artificial, 26 puntos más que en 2023, lo que crea riesgos de concentración por depender de pocos proveedores, en su mayoría no europeos. La EBA señala además un impulso creciente de los activos de liquidación tokenizados, como los depósitos tokenizados y los tokens de dinero electrónico (EMT), y una mayor participación en finanzas descentralizadas, incluido el préstamo de criptoactivos. También pide a los bancos prepararse desde ya para la criptografía poscuántica.",
+    "date": "2026-12-03",
+    "source": "European Banking Authority (EBA)",
+    "url": "https://www.eba.europa.eu/publications-and-media/press-releases/nearly-all-eu-banks-use-ai-tokenisation-gaining-momentum-and-preparations-quantum-related-security",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Unión Europea",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "tokenización",
+      "depósitos tokenizados",
+      "EMT",
+      "DeFi",
+      "inteligencia artificial",
+      "banca",
+      "Unión Europea"
+    ]
+  },
+  {
+    "id": "bancos-corea-piden-excluir-tokens-deposito-ley-activos-digitales-2026-12-03",
+    "title": "Los bancos surcoreanos piden excluir los tokens de depósito de la futura ley de activos digitales",
+    "summary": "La Federación de Bancos de Corea recopiló la opinión de sus miembros para una audiencia pública de la Comisión de Política Nacional de la Asamblea Nacional sobre la ley marco de activos digitales. Los bancos sostienen que los tokens de depósito, emitidos sobre depósitos bancarios y reconvertibles en ellos, ya están sujetos a la normativa bancaria y no deberían recibir las mismas reglas que las stablecoins, que en el proyecto del Gobierno requieren autorización de la FSC y reservas de al menos 100 %. También pidieron flexibilizar el límite de 15 % de participación accionaria que la Ley Bancaria impone a los bancos que quieran integrarse en consorcios emisores de stablecoins en wones.",
+    "date": "2026-12-03",
+    "source": "Seoul Economic Daily",
+    "url": "https://en.sedaily.com/finance/2026/12/03/korean-banks-seek-deposit-tokens-exclusion-from-digital",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Corea del Sur",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "tokens de depósito",
+      "stablecoins",
+      "regulación",
+      "banca",
+      "Corea del Sur"
+    ]
+  },
+  {
+    "id": "comision-europea-revision-mica-2027-stablecoins-defi-2026-12-03",
+    "title": "La Comisión Europea anticipa que en 2027 presentará ajustes a MiCA sobre stablecoins, tokenización y DeFi",
+    "summary": "En la Blockchain Summit de Bruselas, la directora general de Políticas Horizontales de la DG FISMA, Astrid Cousin, dijo que la Comisión mantendrá el marco de MiCA, pero corregirá lo que no funciona y dará a conocer los detalles el próximo año. Tras recibir unos 300 comentarios en su consulta, la revisión se centrará en simplificar procedimientos, asegurar la aplicación del régimen de stablecoins, promover la tokenización (incluidos vacíos sobre depósitos tokenizados), aplicar un enfoque basado en riesgo a las DeFi y aclarar dudas legales sobre custodia y contratos inteligentes. La directora ejecutiva de ESMA, Natasha Cazenave, insistió en la necesidad de reglas previsibles.",
+    "date": "2026-12-03",
+    "source": "EDAILY",
+    "url": "https://en.edaily.co.kr/news/eda202612035052/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Unión Europea",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "MiCA",
+      "stablecoins",
+      "tokenización",
+      "DeFi",
+      "regulación",
+      "Unión Europea"
+    ]
+  },
+  {
+    "id": "eba-dos-tercios-stablecoins-mica-sin-actividad-2026-12-02",
+    "title": "Casi dos tercios de las stablecoins autorizadas bajo MiCA no muestran actividad visible, según la EBA",
+    "summary": "Un informe de la Autoridad Bancaria Europea indica que, al 30 de septiembre, 21 entidades de dinero electrónico y cuatro bancos habían emitido 45 tokens de dinero electrónico bajo MiCA, de los cuales 29 no tenían capitalización ni actividad observable. USDC de Circle concentra alrededor del 95 % del valor de mercado observable en la UE, mientras que los tokens en euros, más de la mitad del total, apenas suman cerca del 1 %. Entre los emitidos directamente por bancos destaca EURI de Banking Circle. La EBA sugiere revisar si los tokens inactivos cumplen MiCA y reitera su pedido de reglas más estrictas para la multiemisión entre la UE y terceros países.",
+    "date": "2026-12-02",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Unión Europea",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "stablecoins",
+      "MiCA",
+      "EMT",
+      "USDC",
+      "supervisión",
+      "banca",
+      "Unión Europea"
+    ]
+  },
+  {
+    "id": "amc-pide-sec-consentimiento-previo-acciones-tokenizadas-2026-12-02",
+    "title": "AMC pide a la SEC que las acciones tokenizadas requieran el consentimiento previo de la empresa emisora",
+    "summary": "En una carta a la SEC, el CEO de AMC, Adam Aron, propuso cambios a la exención de innovación que desde septiembre permite a ciertas plataformas basadas en blockchain negociar versiones tokenizadas de acciones estadounidenses sin registrarse como bolsas. Hoy basta con notificar a la empresa con 30 días de antelación para que pueda objetar; AMC pide que la participación sea voluntaria y con consentimiento escrito, que se impida eludir las reglas mediante plataformas en el extranjero y que los tokens tengan respaldo 1:1, custodio calificado y los mismos derechos que la acción. La carta llega tras su disputa con Robinhood por tokens que replican acciones de AMC.",
+    "date": "2026-12-02",
+    "source": "Fortune",
+    "url": "https://fortune.com/2026/12/02/tokenized-stocks-fight-amc-sec-opt-in-process/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "tokenización",
+      "acciones tokenizadas",
+      "SEC",
+      "regulación",
+      "Estados Unidos"
+    ]
+  },
+  {
     "id": "bce-informe-avance-euro-digital-piloto-2027-2026-12-02",
     "title": "El BCE publica su primer informe de avance del euro digital y confirma el piloto para la segunda mitad de 2027",
     "summary": "El Banco Central Europeo presentó el primer informe de progreso de la fase actual del proyecto del euro digital, que cubre de noviembre de 2025 a octubre de 2026. El piloto arrancará en la segunda mitad de 2027 con personal del Eurosistema como usuarios, en el BCE y 19 bancos centrales nacionales, junto a 36 proveedores de servicios de pago y comercios, usando una versión beta sin curso legal. El BCE también actualizó el reglamento provisional (rulebook) tras evaluar más de 4.000 comentarios del mercado y pidió concluir a tiempo el proceso legislativo para tener certeza jurídica.",
@@ -114,6 +219,73 @@
       "reservas",
       "banca",
       "Estados Unidos"
+    ]
+  },
+  {
+    "id": "bowman-fed-reglas-stablecoins-genius-act-plazo-2026-12-01",
+    "title": "Bowman advierte que la Fed difícilmente tendrá listas sus reglas de stablecoins antes de que entre en vigor la Ley GENIUS",
+    "summary": "En una audiencia del Comité de Servicios Financieros de la Cámara de Representantes, la vicepresidenta de Supervisión de la Reserva Federal, Michelle Bowman, dijo que a la Fed le costará finalizar sus dos propuestas sobre emisores de stablecoins supervisados por ella antes del 18 de enero de 2027, ya que el periodo de comentarios acababa de cerrar. En la misma sesión, la FDIC y la NCUA se mostraron optimistas sobre cumplir el plazo y el contralor de la Moneda, Jonathan Gould, indicó que la OCC ya finalizó su regla principal de implementación.",
+    "date": "2026-12-01",
+    "source": "Cointelegraph",
+    "url": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "stablecoins",
+      "Ley GENIUS",
+      "Reserva Federal",
+      "OCC",
+      "FDIC",
+      "regulación",
+      "banca",
+      "Estados Unidos"
+    ]
+  },
+  {
+    "id": "azerbaiyan-se-une-plataforma-jisr-cbdc-emiratos-2026-12-01",
+    "title": "El Banco Central de Azerbaiyán se une a Jisr, la plataforma de pagos transfronterizos con CBDC de Emiratos Árabes Unidos",
+    "summary": "El Banco Central de Azerbaiyán firmó en Abu Dabi un acuerdo para incorporarse como participante principal a Jisr, la plataforma multimoneda de monedas digitales de banco central creada por el Banco Central de los EAU. La participación no implica emitir un manat digital: los bancos comerciales azerbaiyanos podrán mantener en sus billeteras CBDC de otros bancos centrales, como el dírham digital, y usarlas para liquidar pagos con otros participantes. Como primer caso, Azer-Türk Bank y Abu Dhabi Islamic Bank completaron un pago transfronterizo real a través de la plataforma.",
+    "date": "2026-12-01",
+    "source": "Banco Central de la República de Azerbaiyán",
+    "url": "https://www.cbar.az/press-release-5634/central-bank-of-azerbaijan-joins-cbuaes-jisr-platform-as-a-lead-participant",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Azerbaiyán / Emiratos Árabes Unidos",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "CBDC",
+      "pagos transfronterizos",
+      "banco central",
+      "dírham digital",
+      "banca",
+      "Azerbaiyán",
+      "Emiratos Árabes Unidos"
+    ]
+  },
+  {
+    "id": "aci-worldwide-circle-piloto-stablecoins-colombia-2026-12-01",
+    "title": "ACI Worldwide y Circle probarán en Colombia la liquidación con USDC dentro de la infraestructura bancaria existente",
+    "summary": "ACI Worldwide y Circle anunciaron una colaboración para explorar cómo integrar la liquidación con stablecoins como USDC en los sistemas bancarios y de pagos actuales, empezando con un piloto en Colombia. El proyecto usará la plataforma de orquestación ACI Connetic junto con la infraestructura de USDC para evaluar cómo las monedas estables pueden complementar los canales existentes sin sustituirlos, manteniendo el control operativo y el cumplimiento normativo de las instituciones financieras de América Latina. Las empresas lo plantean como una demostración, no como un lanzamiento comercial.",
+    "date": "2026-12-01",
+    "source": "La República",
+    "url": "https://www.larepublica.co/finanzas/aci-worldwide-y-circle-prueban-en-colombia-la-integracion-de-pagos-con-stablecoins-4538196",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Colombia",
+    "lang": "es",
+    "banks": [],
+    "tags": [
+      "stablecoins",
+      "USDC",
+      "pagos",
+      "fintech",
+      "banca",
+      "Colombia",
+      "América Latina"
     ]
   },
   {
