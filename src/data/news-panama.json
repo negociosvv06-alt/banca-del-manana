@@ -1,5 +1,100 @@
 [
   {
+    "id": "panamaamerica-apc-morosidad-financieras-2026-12",
+    "title": "APC Experian: la morosidad de las financieras llega a 16.73 %, casi cuatro veces la de los bancos (4.64 %)",
+    "summary": "Con datos de APC Experian a octubre de 2026, el saldo de crédito a personas reportado sumó USD 42,559 millones (+3.7 % interanual), de los cuales la banca concentra USD 37,880 millones. Las financieras crecieron 11.37 % hasta USD 1,970 millones, pero con mora mayor a 61 días de 16.73 %, frente a 4.64 % en bancos y 7.57 % en cooperativas. En la banca, los préstamos de autos lideraron el crecimiento (+10.49 %) y la mora de tarjetas de crédito bajó a 5.98 % desde 8.79 % un año antes.",
+    "date": "2026-12-02",
+    "source": "Panamá América",
+    "url": "https://www.panamaamerica.com.pa/economia/financieras-enfrentan-niveles-de-morosidad-superiores-los-bancos-1282876",
+    "category": "credito",
+    "type": "noticia",
+    "country": "Panamá",
+    "lang": "es",
+    "banks": [],
+    "tags": [
+      "APC Experian",
+      "morosidad",
+      "financieras",
+      "consumo"
+    ]
+  },
+  {
+    "id": "smv-capacitacion-prevencion-ft-fpadm-2026-12",
+    "title": "La SMV realiza su capacitación anual sobre prevención del financiamiento del terrorismo y de la proliferación",
+    "summary": "La Superintendencia del Mercado de Valores organizó, a través de su Dirección de Prevención y Control de Operaciones Ilícitas, la jornada anual sobre prevención del financiamiento del terrorismo y de la proliferación de armas de destrucción masiva. Participaron la UAF, el MEF, el CICTE de la OEA y la OFAC del Tesoro de EE. UU.; se abordaron las prioridades del sector de valores ante la Quinta Ronda de evaluación, las sanciones financieras dirigidas, el monitoreo y el uso de inteligencia artificial para gestionar alertas.",
+    "date": "2026-12-02",
+    "source": "Superintendencia del Mercado de Valores",
+    "url": "https://supervalores.gob.pa/fortaleciendo-la-prevencion-del-ft-y-fpadm/",
+    "category": "regulacion",
+    "type": "noticia",
+    "country": "Panamá",
+    "lang": "es",
+    "banks": [],
+    "tags": [
+      "SMV",
+      "prevención de blanqueo",
+      "cumplimiento",
+      "mercado de valores"
+    ]
+  },
+  {
+    "id": "sbp-hackaton-utp-2026-12",
+    "title": "La SBP y la UTP realizan el Hackaton SBP 2026 para automatizar estadísticas bancarias con apoyo de IA",
+    "summary": "La Superintendencia de Bancos, con la Universidad Tecnológica de Panamá, reunió a estudiantes para desarrollar aplicaciones que automaticen seis informes mensuales de crédito local, con comparaciones por actividad económica y una prueba en tiempo real en la que podían usar herramientas de inteligencia artificial. El equipo ganador podrá hacer pasantías en la SBP en 2027; la iniciativa busca nuevas formas de consultar y visualizar las estadísticas del Centro Bancario Internacional.",
+    "date": "2026-12-01",
+    "source": "Superintendencia de Bancos de Panamá",
+    "url": "https://www.superbancos.gob.pa/node/1837",
+    "category": "tecnologia",
+    "type": "noticia",
+    "country": "Panamá",
+    "lang": "es",
+    "banks": [],
+    "tags": [
+      "SBP",
+      "innovación",
+      "IA",
+      "estadísticas"
+    ]
+  },
+  {
+    "id": "sbp-keb-hana-nueva-junta-directiva-2026-12",
+    "title": "KEB Hana Bank comunica a la SBP la nueva composición de su junta directiva",
+    "summary": "La Superintendencia de Bancos de Panamá publicó el 1 de diciembre, en su sección de cambios relevantes, la nueva junta directiva de KEB Hana Bank: nueve miembros, de los cuales siete son directores externos, uno es director interno y representante (Lee Ho Sung) y uno es director no ejecutivo (Park Jon Moo).",
+    "date": "2026-12-01",
+    "source": "Superintendencia de Bancos de Panamá",
+    "url": "https://www.superbancos.gob.pa/node/1836",
+    "category": "bancos",
+    "type": "noticia",
+    "country": "Panamá",
+    "lang": "es",
+    "banks": [],
+    "tags": [
+      "SBP",
+      "KEB Hana Bank",
+      "gobierno corporativo",
+      "cambios relevantes"
+    ]
+  },
+  {
+    "id": "estrella-ciberataques-banca-2026-12",
+    "title": "Los ciberataques en Panamá suben 145 % y el sector financiero es el más golpeado",
+    "summary": "Según telemetría de Check Point Research presentada por Soluciones Seguras, cada organización en Panamá recibió en promedio 2,454 ciberataques semanales entre abril y septiembre de 2026, 145 % más que en 2023 y por encima del promedio de las Américas. El sector financiero sumó 3,718 ataques semanales por organización, 52 % sobre el promedio nacional; el 2.6 % de las organizaciones enfrentó troyanos bancarios y el 7.4 % ransomware.",
+    "date": "2026-12-01",
+    "source": "La Estrella de Panamá",
+    "url": "https://www.laestrella.com.pa/economia/ciberataques-en-panama-se-disparan-145-y-golpean-mas-a-la-banca-CG27740288",
+    "category": "ciberseguridad",
+    "type": "noticia",
+    "country": "Panamá",
+    "lang": "es",
+    "banks": [],
+    "tags": [
+      "ciberseguridad",
+      "Check Point",
+      "sector financiero",
+      "ransomware"
+    ]
+  },
+  {
     "id": "estrella-ley-64-descuentos-diciembre-2026-12",
     "title": "Ley 64 de 1961: la SBP aclara qué préstamos dejan de descontarse en diciembre y qué se debe pagar normal",
     "summary": "La Superintendencia de Bancos explicó a La Estrella de Panamá que la suspensión del descuento directo en diciembre, prevista por la Ley 64 de 1961, no elimina la cuota: esta se traslada al final del calendario del préstamo y no debe generar cargos por mora. La medida no aplica a las tarjetas de crédito ni a los pagos por ventanilla, que deben cubrirse con normalidad. Quien tenga liquidez puede pagar voluntariamente la cuota de diciembre para reducir el costo financiero del crédito, y la SBP verifica en su supervisión que los bancos apliquen correctamente estas reglas.",

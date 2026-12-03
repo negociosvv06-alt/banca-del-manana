@@ -1,23 +1,39 @@
 {
- "lastRun": "2026-12-02T13:05:53.449Z",
+ "lastRun": "2026-12-03T13:09:48.382Z",
  "sources": {
   "fed": {
    "ok": true,
-   "fetchedAt": "2026-12-02T13:05:53.449Z",
+   "fetchedAt": "2026-12-03T13:09:48.382Z",
    "count": 12
   },
   "ecb": {
    "ok": true,
-   "fetchedAt": "2026-12-02T13:05:53.449Z",
+   "fetchedAt": "2026-12-03T13:09:48.382Z",
    "count": 12
   },
   "bis": {
    "ok": true,
-   "fetchedAt": "2026-12-02T13:05:53.449Z",
+   "fetchedAt": "2026-12-03T13:09:48.382Z",
    "count": 3
   }
  },
  "items": [
+  {
+   "id": "ecb-BlYjI0YjY0MjkuZW4uaHRtbA",
+   "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
+   "summary": "",
+   "date": "2026-12-02",
+   "source": "Banco Central Europeo (BCE)",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Zona euro",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "ECB"
+   ]
+  },
   {
    "id": "ecb-hkM2FmZDJhMDUuZW4uaHRtbA",
    "title": "ECB publishes new digital euro progress report",
@@ -25,6 +41,38 @@
    "date": "2026-12-02",
    "source": "Banco Central Europeo (BCE)",
    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Zona euro",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "ECB"
+   ]
+  },
+  {
+   "id": "ecb-I5OTM2ZDA3NTQuZW4uaHRtbA",
+   "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
+   "summary": "",
+   "date": "2026-12-02",
+   "source": "Banco Central Europeo (BCE)",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Zona euro",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "ECB"
+   ]
+  },
+  {
+   "id": "ecb-UxNWNkNjhjYWYuZW4uaHRtbA",
+   "title": "Philip R. Lane: Interview with Die Zeit",
+   "summary": "",
+   "date": "2026-12-02",
+   "source": "Banco Central Europeo (BCE)",
+   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
    "category": "internacional",
    "type": "noticia",
    "country": "Zona euro",
@@ -235,38 +283,6 @@
    ]
   },
   {
-   "id": "ecb-I2ZDFhZGUyMjguZW4uaHRtbA",
-   "title": "Card payments edge past cash in shops; euro area consumers want both",
-   "summary": "",
-   "date": "2026-11-25",
-   "source": "Banco Central Europeo (BCE)",
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125~26d1ade228.en.html",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Zona euro",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "ECB"
-   ]
-  },
-  {
-   "id": "ecb-NjMzM2E5MGYzYS5lbi5odG1s",
-   "title": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
-   "summary": "",
-   "date": "2026-11-25",
-   "source": "Banco Central Europeo (BCE)",
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Zona euro",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "ECB"
-   ]
-  },
-  {
    "id": "fed-iY3JlZzIwMjYxMTI1Yi5odG0",
    "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
    "summary": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
@@ -296,22 +312,6 @@
    "banks": [],
    "tags": [
     "FED"
-   ]
-  },
-  {
-   "id": "ecb-xNzkyOGU1NDU2LmVuLmh0bWw",
-   "title": "Boris Vujčić: Resilience in an age of shocks: lessons from central and eastern Europe",
-   "summary": "",
-   "date": "2026-11-24",
-   "source": "Banco Central Europeo (BCE)",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261124~17928e5456.en.html",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Zona euro",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "ECB"
    ]
   },
   {
