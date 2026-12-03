@@ -1,0 +1,55 @@
+{
+  "id": "psr-visa-mastercard-cuentas-comisiones-cobrar-tarjeta-yappy-panama-2026-12-03",
+  "section": "pagos",
+  "type": "analisis",
+  "title": "Reino Unido obliga por primera vez a Visa y Mastercard a abrir sus cuentas tras concluir que sus comisiones subieron sin competencia efectiva: quién paga cuando usted paga con tarjeta y cuánto le cuesta a un comercio cobrar con tarjeta o con Yappy en Panamá",
+  "date": "2026-12-03",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "Payment Systems Regulator (PSR) – PSR requires greater transparency from Mastercard and Visa",
+      "url": "https://www.psr.org.uk/news-and-updates/latest-news/news/psr-requires-greater-transparency-from-mastercard-and-visa/",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "Reuters (vía Investing.com) – UK regulator to require Mastercard and Visa to provide detailed financial reports",
+      "url": "https://www.investing.com/news/stock-market-news/uk-regulator-to-require-mastercard-and-visa-to-provide-detailed-financial-reports-5059034",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "Payment Expert – Visa and Mastercard face new UK financial reporting rules",
+      "url": "https://paymentexpert.com/2026/12/02/visa-mastercard-new-reporting-rules/",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "Nexo – Yappy ya funciona con 7 bancos en Panamá: revisa si está el tuyo",
+      "url": "https://nexo.la/yappy-bancos-conectados-comisiones/",
+      "date": "2026-10-08"
+    }
+  ],
+  "body": [
+    "Cada vez que usted paga con tarjeta, el comercio recibe un poco menos de lo que usted pagó. Esa diferencia se reparte entre varias partes y casi nunca la ve el consumidor. Esta semana, el regulador de sistemas de pago del Reino Unido dio un paso inédito para entender cuánto de esa diferencia se quedan las dos grandes redes de tarjetas.",
+    "## Qué decidió el regulador británico",
+    "El 1 de diciembre, el Payment Systems Regulator (PSR) confirmó que Mastercard y Visa deberán, por primera vez, preparar y entregar información financiera detallada sobre sus operaciones de tarjetas en el Reino Unido. El PSR afirma ser el primer regulador que exige este nivel de detalle a las dos redes. Los primeros estados financieros regulatorios deberán entregarse a más tardar el 1 de diciembre de 2027, con información de 2024 a 2026, y luego cada año.",
+    "La decisión sigue a una revisión de mercado del propio PSR que concluyó que Mastercard y Visa no enfrentan competencia efectiva en los servicios que prestan a los negocios que aceptan tarjetas, y que es poco probable que eso cambie a corto o mediano plazo. También encontró que sus comisiones han subido de forma sustancial en los últimos años, sin evidencia clara de que el alza responda a costos, competencia o innovación. El PSR halló indicios de que sus márgenes en el Reino Unido podrían ser más altos de lo esperable en un mercado competitivo, pero, por limitaciones de los datos, no pudo llegar a conclusiones firmes. Para eso servirá la nueva información.",
+    "Según Payment Expert, las redes deberán presentar estados de ganancias y pérdidas con ingresos y costos directos separados por tipo de cliente, como bancos emisores y adquirentes, y por productos y servicios; explicar cómo reparten costos compartidos, como infraestructura tecnológica global y mercadeo de marca; reconciliar las cifras con las cuentas auditadas de sus casas matrices en Estados Unidos, y someterlas a auditoría externa.",
+    "Las empresas defendieron su posición. Según Reuters, un portavoz de Visa dijo que sus comisiones reflejan el valor que aporta a instituciones financieras, comercios y consumidores, y Mastercard afirmó que trabajará con transparencia con el PSR y que confía en que la información demostrará que el mercado británico de pagos es competitivo. El PSR no ha anunciado sanciones ni topes: dice que la información servirá para decidir si hace falta actuar más adelante.",
+    "## Quién cobra cuando usted paga con tarjeta",
+    "Para entender la noticia, conviene distinguir tres piezas que suelen confundirse:",
+    "- La tasa de descuento: es lo que el banco adquirente (el que le da el datáfono o la pasarela de pago al comercio) le cobra al negocio por cada venta con tarjeta. Es la cifra que el comerciante ve en su estado de cuenta.",
+    "- La comisión de intercambio: es la parte de esa tasa que termina en el banco que emitió la tarjeta del cliente.",
+    "- Las comisiones de esquema y procesamiento: son las que cobran las redes, como Visa y Mastercard, por usar su marca, sus reglas y su infraestructura. Son justamente las que el PSR quiere examinar ahora.",
+    "Al final, todas forman parte del costo de aceptar tarjetas, y ese costo, de una u otra forma, puede terminar reflejado en los precios.",
+    "## ¿Y en Panamá?",
+    "En Panamá no existe una revisión pública comparable sobre las comisiones de las redes de tarjetas, pero sí hay datos sobre lo que paga un comercio. Según una revisión de tarifarios publicada por Nexo en octubre, Banco General y Banistmo publicaban una tasa de 3.00 % por cobrar con Visa o Mastercard en datáfono: 3 dólares por cada 100. Cobrar con Yappy Comercial cuesta 1 % más ITBMS (1.07 %), con un mínimo de 0.02 dólares, y lo paga el negocio. El mismo medio señaló que, con la tarjeta Clave, la tasa en el datáfono de Banco General baja a 1.00 % en supermercados, combustible y farmacias. Son tarifas publicadas a esa fecha y pueden cambiar; cada comercio debe revisar su propio contrato.",
+    "Esa diferencia ayuda a explicar por qué algunos negocios prefieren que usted les pague con Yappy o por transferencia, sobre todo en montos pequeños. También explica por qué la discusión sobre comisiones no es un tema lejano: cuando aceptar un medio de pago cuesta el triple que otro, los comercios ajustan precios, montos mínimos o preferencias.",
+    "## Qué significa para usted como consumidor",
+    "- Pagar con tarjeta tiene ventajas reales para usted: protección ante cargos no reconocidos, posibilidad de disputar compras y, en el caso de las tarjetas de crédito, plazo para pagar. Esas protecciones también tienen un costo en el sistema.",
+    "- Los pagos de cuenta a cuenta, como Yappy o las transferencias inmediatas, suelen ser más baratos para el comercio, pero un pago enviado por error o a un estafador puede ser mucho más difícil de recuperar. Verifique siempre a quién le paga.",
+    "- Si un comercio le aplica un recargo o un monto mínimo por pagar con tarjeta, pregunte la razón y revise las reglas vigentes de protección al consumidor antes de aceptar.",
+    "- Para el comerciante, vale la pena comparar: pedir a su banco el desglose de la tasa de descuento y evaluar ofrecer varios medios de pago puede reducir costos sin perder ventas.",
+    "## Lo que sigue",
+    "El Reino Unido busca, con esta información, saber si el mercado funciona bien antes de decidir si interviene. Panamá avanza en la interoperabilidad de sus sistemas de pago inmediato, y en ese camino la transparencia sobre cuánto cuesta cada medio de pago, para el comercio y para el cliente, será tan importante como la velocidad. Saber quién cobra qué es el primer paso para que haya competencia real."
+  ]
+}

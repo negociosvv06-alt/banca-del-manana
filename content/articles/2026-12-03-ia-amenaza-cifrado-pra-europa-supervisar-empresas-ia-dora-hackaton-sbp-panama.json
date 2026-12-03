@@ -1,0 +1,50 @@
+{
+  "id": "ia-cifrado-pra-dora-empresas-ia-hackaton-sbp-panama-2026-12-03",
+  "section": "fintech",
+  "type": "analisis",
+  "title": "La IA entra al radar de los supervisores: Reino Unido pide a los bancos planes para proteger el cifrado, Europa prevé vigilar a las empresas de IA como proveedores críticos y la SBP prueba la IA en sus estadísticas; qué significa para usted en Panamá",
+  "date": "2026-12-03",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "Reuters (vía Investing.com) – UK watchdog urges banks to prepare for AI-driven cryptography risks",
+      "url": "https://www.investing.com/news/stock-market-news/uk-watchdog-urges-banks-to-prepare-for-aidriven-cryptography-risks-5058601",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "Reuters (vía Investing.com) – AI companies will likely come under EU financial supervision, regulators say",
+      "url": "https://www.investing.com/news/stock-market-news/ai-companies-will-likely-come-under-eu-financial-supervision-regulators-say-5062179",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "Economía Panamá – SBP y UTP impulsan la automatización de las estadísticas bancarias utilizando la IA, en el Hackaton 2026",
+      "url": "https://economiapanama.com/sbp-y-utp-impulsan-la-automatizacion-de-las-estadisticas-bancarias-utilizando-la-ia-en-el-hackaton-2026/",
+      "date": "2026-12-02"
+    }
+  ],
+  "body": [
+    "Durante años, la conversación sobre inteligencia artificial (IA) en la banca giró alrededor de chatbots, créditos más rápidos y detección de fraude. Esta semana, los supervisores financieros de Europa pusieron el foco en otra cara del tema: la IA como posible fuente de riesgo para la seguridad del sistema. Y en Panamá, la Superintendencia de Bancos (SBP) mostró el lado opuesto: cómo la IA puede ayudar al propio supervisor a trabajar mejor.",
+    "## Reino Unido: «pensábamos que el riesgo venía de la computación cuántica»",
+    "El 1 de diciembre, según Reuters, la directora ejecutiva de la Autoridad de Regulación Prudencial (PRA) del Reino Unido, Katharine Braddick, pidió a bancos y aseguradoras preparar planes de contingencia para proteger sus sistemas de cifrado frente a los rápidos avances de la IA. Ante el Comité del Tesoro del Parlamento británico dijo estar «muy preocupada» por posibles vulnerabilidades de la criptografía, la tecnología que protege desde la banca en línea hasta las firmas electrónicas. «Pensábamos que el descifrado era un riesgo derivado de la computación cuántica. Ahora parece que es un riesgo derivado de la IA de frontera», declaró.",
+    "El contexto importa. Durante el fin de semana circularon rumores de que un laboratorio de IA de Estados Unidos había roto RSA-2048, un algoritmo de cifrado muy utilizado en sistemas bancarios. Reuters señala que esos rumores parecen infundados, y el director ejecutivo de Lloyds Bank, Charlie Nunn, dijo que su banco no había visto problemas de seguridad inmediatos. Aun así, la agencia recoge que la empresa de IA Anthropic dijo que un algoritmo desarrollado por ella redujo su confianza en dos de los principales estándares de criptografía poscuántica, es decir, los métodos diseñados para resistir a los futuros computadores cuánticos. El Banco de Inglaterra, en su último Informe de Estabilidad Financiera, ya había calificado la transición a la criptografía poscuántica como una «prioridad inmediata de estabilidad financiera».",
+    "## Europa: las empresas de IA podrían quedar bajo supervisión financiera",
+    "Un día después, en un evento en París, reguladores y banqueros centrales europeos anticiparon que las empresas de IA podrían terminar bajo supervisión financiera. Según Reuters, la Ley de Resiliencia Operativa Digital de la Unión Europea (DORA) permite designar a ciertos proveedores tecnológicos como «críticos» para el sector financiero y someterlos a vigilancia directa. El año pasado se designaron 19, entre ellos Amazon Web Services, Google Cloud y Microsoft. La lista todavía no incluye a empresas dedicadas solo a la IA, como Anthropic u OpenAI, pero el director de supervisión conjunta de DORA, Marc Andries, dijo a Reuters que probablemente cumplirán los criterios en el futuro, sin dar un calendario. Patricia Dunne, del Banco Central de Irlanda, fue más directa: espera ver una empresa de IA en esa lista «más temprano que tarde».",
+    "Francesco Mazzaferro, jefe de la Secretaría de la Junta Europea de Riesgo Sistémico, describió el riesgo cibernético sistémico como «el riesgo sistémico número uno» para todo el sistema financiero, y advirtió que crece a una velocidad «increíble». Reuters recuerda además las caídas recientes de servicios en la nube que afectaron a entidades financieras europeas y casos de robos informáticos de gran tamaño. El subgobernador del Banco de Francia, Denis Beau, planteó que los reguladores podrían llegar a fijar plazos para que las empresas instalen parches de seguridad, porque la IA acelera el descubrimiento de vulnerabilidades.",
+    "## Panamá: la SBP usa la IA a su favor",
+    "Mientras tanto, en Panamá, la SBP realizó con la Universidad Tecnológica de Panamá (UTP) el Hackaton SBP 2026. Según Economía Panamá, estudiantes universitarios desarrollaron propuestas de aplicaciones para automatizar seis informes mensuales de crédito local, con funciones para comparar los saldos de 15 bancos ficticios por actividad económica, consultar el detalle de los préstamos y descargar resultados. El reto incluyó una prueba en tiempo real: procesar información nueva, generar los informes y explicar las variaciones frente al mes anterior, con la posibilidad de usar herramientas de IA. El equipo ganador podrá hacer pasantías en la SBP durante 2027.",
+    "La iniciativa surgió de la Gerencia de Análisis y Estadística Financiera de la SBP, con la idea de explorar nuevas formas de consultar y visualizar las estadísticas del Centro Bancario Internacional mediante gráficos interactivos y filtros. Es un ejemplo útil de IA aplicada con datos ficticios, en un entorno controlado y con personas que deben explicar los resultados, no solo producirlos.",
+    "## Qué une estas tres noticias",
+    "- La IA ya no es solo una herramienta de los bancos: también es un factor que los supervisores deben vigilar, tanto por los ataques que facilita como por la dependencia de pocos proveedores tecnológicos.",
+    "- La respuesta que proponen los reguladores europeos es la resiliencia: planes de contingencia, capacidad de cambiar de tecnología cuando un método de cifrado deja de ser seguro y vigilancia sobre los proveedores de los que dependen muchos bancos a la vez.",
+    "- Los supervisores que entienden la IA por dentro, como intenta la SBP con ejercicios prácticos, están mejor preparados para evaluar cómo la usan los bancos.",
+    "## Qué puede hacer usted",
+    "Nada de esto significa que su banca en línea sea insegura hoy. Reuters subraya que los rumores sobre RSA-2048 parecen infundados. Pero sí conviene reforzar los hábitos que dependen de usted, porque son la primera línea de defensa:",
+    "- Mantenga actualizada la aplicación de su banco y el sistema operativo de su teléfono; muchas mejoras de seguridad llegan en esas actualizaciones.",
+    "- Active la autenticación de dos factores y las alertas de transacciones.",
+    "- Nunca comparta claves, PIN ni códigos de verificación, aunque el mensaje parezca venir de su banco. Ningún banco legítimo se los pedirá.",
+    "- Entre a la banca en línea solo desde la aplicación oficial o escribiendo usted mismo la dirección, no desde enlaces recibidos por mensaje.",
+    "- Si un cargo no le cuadra, llame a su banco por los números oficiales y, si no recibe respuesta satisfactoria, puede presentar su reclamo ante la SBP.",
+    "La lección de esta semana es que la seguridad digital de la banca se mueve rápido. Para el cliente, la mejor respuesta no es el miedo, sino hábitos sencillos y bancos que expliquen con claridad cómo protegen su información."
+  ]
+}
