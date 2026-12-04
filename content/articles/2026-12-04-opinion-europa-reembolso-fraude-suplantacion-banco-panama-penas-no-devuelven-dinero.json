@@ -1,0 +1,55 @@
+{
+  "id": "opinion-europa-reembolso-fraude-suplantacion-panama-penas-2026-12-04",
+  "section": "opinion",
+  "type": "opinion",
+  "title": "Opinión: Europa está a un voto de obligar a los bancos a devolver el dinero cuando un estafador se hace pasar por ellos; Panamá ya endureció las penas por estafa, pero las penas no le devuelven el dinero a la víctima",
+  "date": "2026-12-04",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "FinTech Weekly – Europe's New Payment Rulebook Is One Vote Away. Its Fraud Rules Will Not Apply Before Late 2028.",
+      "url": "https://www.fintechweekly.com/magazine/articles/psd3-psr-final-vote-fraud-liability-timeline-2026",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "The Paypers – EU Parliament committee backs PSD3 and PSR ahead of plenary vote",
+      "url": "https://thepaypers.com/regulations/news/eu-parliament-committee-backs-psd3-and-psr-ahead-of-plenary-vote",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "Infobae – Capturan a siete personas en Panamá por presuntas estafas telefónicas",
+      "url": "https://www.infobae.com/panama/2026/12/01/capturan-a-siete-personas-en-panama-por-presuntas-estafas-telefonicas-asi-funcionan-los-enganos-para-obtener-dinero-de-las-victimas/",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "Panamá América – Ofertas demasiado buenas y pagos a terceros: las alertas de la DIJ para evitar estafas durante compras de fin de año",
+      "url": "https://www.panamaamerica.com.pa/judicial/ofertas-demasiado-buenas-y-pagos-terceros-las-alertas-de-la-dij-para-evitar-estafas-durante-compras-de-fin-de-ano-1282205",
+      "date": "2026-11-17"
+    }
+  ],
+  "body": [
+    "El 1 de diciembre, la comisión de asuntos económicos del Parlamento Europeo aprobó por amplia mayoría el nuevo paquete de servicios de pago: el Reglamento de Servicios de Pago (PSR), por 45 votos contra 2, y la tercera Directiva de Servicios de Pago (PSD3), por 43 contra 2. La votación final en el pleno está prevista, de forma indicativa, para el 14 de diciembre. Si se aprueba, Europa tendrá antes de Navidad una regla que cambia quién paga cuando un estafador vacía la cuenta de un cliente.",
+    "Mientras tanto, en Panamá la conversación sobre fraude sigue centrada, con razón, en perseguir a los delincuentes. Pero la experiencia europea invita a hacerse una pregunta adicional: además de castigar al estafador, ¿quién responde ante la víctima?",
+    "## Lo que decidió Europa",
+    "Según el análisis de FinTech Weekly y The Paypers, el nuevo reglamento obliga al banco o proveedor de pagos del cliente a reembolsar las operaciones no autorizadas a más tardar al final del siguiente día hábil, salvo que tenga motivos objetivamente justificados para sospechar fraude o negligencia grave del propio cliente.",
+    "El cambio más llamativo es otro: cuando un estafador se hace pasar por el propio banco del cliente, usando canales atribuibles a ese banco, y logra que la persona haga el pago, el banco debe devolver el monto completo, siempre que el cliente lo haya notificado con prontitud y haya denunciado ante la policía. El banco tiene 15 días hábiles para reembolsar o justificar su negativa, y es el banco el que debe probar el fraude o la negligencia grave del cliente.",
+    "La regla también reparte responsabilidades: el banco del beneficiario puede tener que compensar si no aplicó la verificación del nombre del destinatario; las plataformas digitales que ignoren contenido fraudulento notificado pueden terminar pagando; y las telefónicas tendrán obligaciones de combatir la suplantación de números y correos, aunque sin responsabilidad económica.",
+    "Conviene ser preciso con los límites. El reembolso obligatorio no cubre estafas de inversión, románticas o de falsos policías. Y no es inmediato: según los cálculos de FinTech Weekly, las reglas de reembolso se aplicarían entre noviembre de 2028 y enero de 2029. Aun así, el mensaje es inequívoco: quien está en mejor posición de prevenir una pérdida debe asumir parte de ella.",
+    "## Lo que vemos en Panamá",
+    "Las cifras locales justifican la discusión. Según Infobae, entre enero y octubre de 2026 Panamá registró 5,567 noticias criminales por estafas y otros fraudes, 9 % más que un año antes. Los casos por manipulación de programas informáticos saltaron de 70 a 293. Y el jefe de Ciberdelitos de la DIJ dijo en noviembre, según Panamá América, que hasta octubre ya había más de 2,600 casos de ciberdelitos, por encima de todo 2025.",
+    "El Estado ha respondido en el frente penal. Infobae recuerda que la Ley 524 de mayo de 2026 fijó penas de tres a seis años de prisión por estafa, agravables cuando se usan medios informáticos o se suplanta identidad. Esta semana, además, la Policía y el Ministerio Público aprehendieron a siete personas en Chiriquí por presuntas estafas telefónicas con falsos premios.",
+    "Todo eso es necesario. Pero una condena, que puede tardar años, rara vez devuelve el dinero. Para la jubilada que transfirió sus ahorros tras una llamada que parecía venir de su banco, la pregunta urgente no es cuántos años irá preso el estafador, sino si recuperará lo perdido.",
+    "## Lo que Panamá podría considerar",
+    "No se trata de copiar a Europa ni de convertir a los bancos en aseguradores universales de cualquier error. Un reembolso automático sin condiciones podría incentivar descuidos o incluso fraudes simulados, y por eso el modelo europeo exige notificación rápida, denuncia y deja fuera la negligencia grave. Pero hay ideas que merecen un debate serio entre la Superintendencia de Bancos, la banca, las telefónicas y los consumidores:",
+    "- Reglas claras sobre suplantación del banco. Cuando el engaño usa la identidad y los canales del propio banco, la carga de la prueba no debería recaer solo en la víctima.",
+    "- Plazos de respuesta cortos y conocidos. Saber en cuántos días el banco debe decidir y por qué rechaza un caso da certeza al cliente.",
+    "- Verificación del nombre del beneficiario. Mostrar a quién pertenece la cuenta antes de confirmar una transferencia ayuda a detectar la cuenta de un tercero, una señal clásica de estafa que la propia DIJ menciona.",
+    "- Corresponsabilidad de plataformas y telefónicas. Gran parte del fraude empieza con un perfil falso o una llamada que suplanta un número. Ellos también deben ser parte de la solución.",
+    "- Estadísticas públicas. Publicar cuántos casos se reclaman, cuántos se reembolsan y en qué tiempo permitiría medir si las medidas funcionan.",
+    "## Prevenir sigue siendo lo primero",
+    "Ninguna regla reemplaza la prudencia del usuario. Ningún banco le pedirá por teléfono, mensaje o correo su PIN, sus claves ni los códigos que le llegan por SMS. Si recibe una llamada urgente, cuelgue y llame usted al número oficial de su banco. Y si cae en un engaño, avise de inmediato al banco, guarde los comprobantes y denuncie ante el Ministerio Público.",
+    "Panamá ha hecho bien en endurecer las penas. El siguiente paso es pensar también en la víctima. Europa demuestra que repartir la responsabilidad del fraude es posible; nuestro reto es diseñar una versión equilibrada, adaptada a nuestra realidad, antes de que las cifras sigan creciendo.",
+    "Opinión editorial de Banca del Mañana. No representa a ninguna institución financiera ni constituye asesoría legal."
+  ]
+}

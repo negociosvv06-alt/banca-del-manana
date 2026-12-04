@@ -1,0 +1,57 @@
+{
+  "id": "sp500-per-adelantado-rendimiento-ganancias-bono-10-anos-prima-riesgo-panama-2026-12-04",
+  "section": "avanzadas",
+  "type": "analisis",
+  "title": "El S&P 500 cotiza a unas 17 veces sus ganancias esperadas, su valoración más baja desde 2023, mientras el bono a 10 años supera 5 %: qué es el PER adelantado, cómo convertirlo en «rendimiento de las ganancias», cómo compararlo con los bonos y qué límites tiene esa comparación",
+  "date": "2026-12-04",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "Reuters (vía Investing.com) – Wall Street ends mixed after US senators grill Nvidia CEO",
+      "url": "https://www.investing.com/news/economy-news/wall-st-futures-fall-as-investors-await-huangs-senate-hearing-5063926",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "FactSet Insight – Lowest Forward 12-Month P/E Ratio For the S&P 500 in More Than 3 Years",
+      "url": "https://insight.factset.com/lowest-forward-12-month-p/e-ratio-for-the-sp-500-in-more-than-3-years",
+      "date": "2026-11-09"
+    },
+    {
+      "name": "CNBC – Treasury yields steady as traders look ahead to jobs data, Fed’s rates decision",
+      "url": "https://www.cnbc.com/2026/12/03/treasury-yields-bonds-fed.html",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "Globicus – Markets on December 3, 2026: Stocks flat, oil drops 3.0%",
+      "url": "https://globicus.com/daily-markets-2026-12-03/",
+      "date": "2026-12-03"
+    }
+  ],
+  "body": [
+    "Después de las caídas de noviembre, un dato empezó a repetirse en los reportes de mercado: el S&P 500 «está más barato». Según Reuters, al cierre del jueves 3 de diciembre el índice cotizaba a unas 17 veces las ganancias esperadas, su valoración más baja desde 2023, y acumulaba una subida de 8 % en el año. Al mismo tiempo, según CNBC, el rendimiento del bono del Tesoro de EE. UU. a 10 años seguía por encima de 5 %, en 5.089 %.",
+    "¿Qué significa «17 veces las ganancias», cómo se compara con lo que paga un bono y qué tan útil es esa comparación? Este artículo lo explica paso a paso.",
+    "## Qué es el PER adelantado",
+    "El PER (relación precio/ganancias, o P/E en inglés) divide el precio de una acción, o el nivel de un índice, entre las ganancias por acción. Responde a una pregunta simple: ¿cuántos dólares paga el mercado por cada dólar de ganancia?",
+    "Hay dos versiones. El PER histórico usa las ganancias de los últimos 12 meses. El PER adelantado usa las ganancias que los analistas esperan para los próximos 12 meses. Es el que se cita con más frecuencia para el S&P 500.",
+    "FactSet, una de las firmas de referencia en estos datos, mostró el cálculo el 5 de noviembre: el índice cerró en 7,353.73 puntos y la estimación de ganancias por acción para los 12 meses siguientes era de 415.82 dólares. Al dividir 7,353.73 entre 415.82 se obtiene un PER adelantado de 17.7.",
+    "## Por qué bajó: el denominador creció",
+    "Un PER puede bajar porque caen los precios o porque suben las ganancias esperadas. FactSet explica que este año fue sobre todo lo segundo: al 31 de diciembre de 2025 el PER adelantado era 22.0; desde entonces, hasta su corte de noviembre, el precio del índice subió 7.4 %, pero la estimación de ganancias aumentó 33.6 %. Es decir, el índice no se abarató porque se desplomara, sino porque los analistas esperan ganancias mucho mayores.",
+    "El contexto histórico también matiza el titular. Según FactSet, el 17.7 de noviembre estaba por debajo de los promedios de 5 años (19.8) y 10 años (19.1), pero por encima de los de 15 años (17.6), 20 años (16.5) y 25 años (16.4). «Barato» depende de contra qué periodo se compare.",
+    "## De PER a «rendimiento de las ganancias»",
+    "Si se invierte el PER (1 dividido entre el PER) se obtiene el llamado rendimiento de las ganancias (earnings yield): las ganancias esperadas por cada dólar invertido, expresadas como porcentaje. Con un PER de 17, el rendimiento de las ganancias es 1/17, o alrededor de 5.9 %. Con 17.7, sería cerca de 5.6 %. Con el 22 de inicios de año, era de aproximadamente 4.5 %.",
+    "Este formato permite compararlo con el rendimiento de un bono. Con el bono a 10 años en torno a 5.08 %, el rendimiento de las ganancias del S&P 500 (unos 5.9 %) lo supera por apenas 0.8 puntos porcentuales. Esa diferencia se usa a veces como una medida aproximada de la prima de riesgo de las acciones: la compensación adicional que recibe quien asume el riesgo de la bolsa frente a un bono del Tesoro.",
+    "Para dimensionar el cambio: según Globicus, el rendimiento a 10 años ha subido 91 puntos básicos en el año, lo que lo ubicaba cerca de 4.2 % al inicio de 2026. En ese momento, con un PER de 22, la diferencia era de apenas unos 0.3 puntos. Las acciones se han abaratado frente a sus ganancias, pero los bonos también pagan bastante más que hace un año.",
+    "## Los límites de esta comparación",
+    "Esta cuenta es útil para ordenar ideas, pero tiene varias trampas:",
+    "- Las ganancias son estimaciones. Si los analistas son demasiado optimistas y las ganancias reales salen menores, el PER «verdadero» será más alto de lo que parece hoy.",
+    "- No compara lo mismo. El bono paga un cupón fijo en dólares y devuelve el capital al vencimiento si el emisor cumple; las ganancias de una empresa pueden crecer o caer, y no se reparten completas a los accionistas.",
+    "- Ignora la inflación y el crecimiento. Muchos analistas comparan el rendimiento de las ganancias con el rendimiento real de los bonos, descontando inflación, lo que puede cambiar la conclusión.",
+    "- El promedio esconde diferencias. FactSet destaca que solo dos sectores, tecnología y energía, estaban por debajo de sus promedios de 25 años; el resto no luce tan barato.",
+    "- No predice el corto plazo. Un PER bajo puede seguir bajando; las valoraciones sirven más para pensar en expectativas de largo plazo que para adivinar el próximo mes.",
+    "## Por qué importa desde Panamá",
+    "Muchos inversionistas panameños acceden al S&P 500 por medio de fondos o ETF, y muchas carteras combinan acciones con bonos del Tesoro o bonos de Panamá. Entender que el bono a 10 años de EE. UU. paga hoy alrededor de 5 % ayuda a evaluar si el rendimiento esperado de la bolsa compensa su mayor riesgo para su propio perfil.",
+    "Los próximos días pondrán a prueba estas cuentas. Este viernes se publica el informe de empleo de noviembre en EE. UU., para el que CNBC citó una expectativa de 86,000 empleos nuevos, y el 9 de diciembre la Fed decide sus tasas, con el mercado descontando casi con certeza un aumento de un cuarto de punto. Un dato muy fuerte podría empujar más arriba los rendimientos de los bonos y, con ellos, presionar las valoraciones.",
+    "Descargo: este artículo es educativo e informativo y no constituye una recomendación de inversión ni una oferta de compra o venta de valores. Los cálculos son ilustrativos y simplificados. Los rendimientos pasados no garantizan resultados futuros. Antes de invertir, consulte a un asesor autorizado por la Superintendencia del Mercado de Valores (SMV)."
+  ]
+}

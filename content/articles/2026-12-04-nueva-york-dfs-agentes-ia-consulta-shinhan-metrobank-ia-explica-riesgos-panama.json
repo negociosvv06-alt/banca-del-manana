@@ -1,0 +1,55 @@
+{
+  "id": "nueva-york-dfs-agentes-ia-consulta-shinhan-metrobank-panama-2026-12-04",
+  "section": "fintech",
+  "type": "analisis",
+  "title": "Nueva York pregunta a bancos y fintech cómo usan agentes de IA frente al cliente, mientras Shinhan usa IA para explicar los riesgos de las inversiones y Metrobank lanza un chatbot de educación financiera: qué preguntas conviene hacerse en Panamá",
+  "date": "2026-12-04",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "New York State Department of Financial Services – DFS Acting Superintendent Asrow Seeks Information on the Use and Oversight of Agentic AI in Financial Services",
+      "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20261203",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "Bloomberg Law – Agentic AI Use by Banks, Fintechs Draws NY Regulator’s Scrutiny",
+      "url": "https://news.bloomberglaw.com/banking-law/agentic-ai-use-by-banks-fintechs-draws-ny-regulators-scrutiny",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "Newspim – Shinhan Bank Introduces Generative AI-Based Investment Advisory System 'AI Safe Investment Mate'",
+      "url": "https://global.newspim.com/news/view/20261204001069",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "Philstar.com – Metrobank introduces Ask Earnest, an AI chatbot for everyday money questions",
+      "url": "https://www.philstar.com/business/banking/2026/12/02/2574151/metrobank-introduces-ask-earnest-ai-chatbot-everyday-money-questions/amp",
+      "date": "2026-12-02"
+    }
+  ],
+  "body": [
+    "El jueves 3 de diciembre, el Departamento de Servicios Financieros del estado de Nueva York (DFS), uno de los supervisores financieros más influyentes de Estados Unidos, abrió una consulta pública sobre la llamada «IA agéntica» dirigida al consumidor: programas de inteligencia artificial que no solo responden preguntas, sino que pueden actuar en nombre de una persona, por ejemplo comparando productos, haciendo compras o gestionando tareas financieras.",
+    "En la misma semana, dos bancos de Asia mostraron usos más acotados de la IA frente al cliente. Shinhan Bank, de Corea del Sur, presentó una herramienta para que sus empleados expliquen mejor los riesgos de los productos de inversión, y Metrobank, de Filipinas, lanzó un chatbot para resolver dudas cotidianas sobre dinero. Juntas, las tres noticias dibujan la pregunta de fondo para cualquier banco, también en Panamá: ¿cómo aprovechar la IA de cara al cliente sin perder control ni transparencia?",
+    "## Qué quiere saber el regulador de Nueva York",
+    "Según el comunicado del DFS, la solicitud de información está dirigida a proveedores de servicios financieros, desarrolladores de IA y otras empresas fintech, y pide describir los posibles beneficios y riesgos de la IA agéntica para los consumidores y los mercados, además de las salvaguardas que las instituciones pueden aplicar. Las respuestas servirán para definir su política futura.",
+    "La superintendente interina, Kaitlin Asrow, lo resumió así: la IA agéntica está cambiando la forma en que los consumidores interactúan con las instituciones financieras, y reunir información sobre esos cambios es esencial para fijar expectativas claras y proteger a los neoyorquinos.",
+    "El DFS detalla lo que ya ha visto en su investigación. Del lado del consumidor, las personas usan agentes de IA para descubrir productos y comparar precios, delegar tareas como compras o cancelación de suscripciones y administrar sus finanzas. Del lado de las instituciones, se usan o habilitan agentes para dar asesoría financiera personalizada, automatizar funciones de banca y seguros, y apoyar el servicio al cliente.",
+    "La consulta se organiza en cuatro bloques: casos de uso, beneficios y riesgos; uso de datos y entrenamiento de los modelos; acciones y controles de los agentes; y riesgos de ciberseguridad que plantean. Bloomberg Law describió el paso como la base para posibles reglas y acciones de supervisión. Es una consulta, no una norma: todavía no impone obligaciones nuevas.",
+    "## Shinhan: IA para explicar mejor, no para vender más rápido",
+    "De acuerdo con la agencia Newspim, Shinhan Bank presentó el 4 de diciembre «AI Safe Investment Mate», un sistema de IA generativa que prepara guiones de conversación para los asesores de sus sucursales a partir de las leyes y reglamentos aplicables, las guías de venta estándar y el prospecto de cada producto de inversión.",
+    "El empleado puede verificar los puntos que la ley obliga a explicar y usar un glosario para traducir términos técnicos a lenguaje sencillo. Tras contratar el producto, el cliente recibe en su celular un resumen con la información clave, y las orientaciones más importantes para proteger sus derechos también están disponibles por voz, pensando en adultos mayores. El banco probó primero la herramienta en capacitaciones de nuevos empleados, y alrededor del 95 % de los participantes encuestados dijo que les ayudó a mejorar sus asesorías.",
+    "Lo interesante del caso es el enfoque: la IA no decide por el cliente ni reemplaza al asesor; ayuda a que la explicación obligatoria sea completa y comprensible, y deja un resumen para revisar después.",
+    "## Metrobank: un chatbot para preguntar antes de decidir",
+    "Según Philstar.com, Metrobank lanzó «Ask Earnest», un chatbot de IA dentro de su programa de educación financiera. Permite preguntar, por ejemplo, cuánto ahorrar del salario, si alcanza para una compra, cómo armar un fondo de emergencia o qué considerar antes de pagar deudas o empezar a invertir. El banco lo presenta como un complemento a sus artículos y videos educativos, con la idea de que las personas pregunten y entiendan antes de tomar una decisión de dinero.",
+    "## Qué conviene preguntarse en Panamá",
+    "Ninguna de estas iniciativas aplica directamente en Panamá, pero las preguntas del regulador neoyorquino sirven como lista de revisión para cualquier usuario que hoy interactúa con asistentes virtuales de su banco, o que usa herramientas de IA para organizar sus finanzas:",
+    "- ¿El asistente solo informa o también puede ejecutar operaciones? No es lo mismo un chatbot que explica un producto que un agente con permiso para mover dinero.",
+    "- ¿Qué datos usa y con quién los comparte? Pregunte a su banco cómo trata la información de sus conversaciones y si se usa para entrenar modelos.",
+    "- ¿Qué límites y confirmaciones existen? Una buena práctica es que toda operación relevante requiera su aprobación expresa y tenga montos máximos.",
+    "- ¿Cómo hablo con una persona? Si la respuesta del asistente no le convence, debe existir un canal humano claro y la posibilidad de presentar un reclamo ante su banco y, si no queda conforme, ante la Superintendencia de Bancos de Panamá.",
+    "- ¿Le explican los riesgos? Si un asistente o asesor le ofrece un producto de inversión, pida que le muestren el prospecto y los riesgos en lenguaje sencillo, como pretende hacer Shinhan.",
+    "Una regla de oro no cambia con la tecnología: ningún asistente legítimo de su banco le pedirá por chat, correo o mensaje su clave, PIN o códigos de verificación. Si alguien lo hace, es señal de fraude.",
+    "La lección de esta semana es que la discusión ya no es si la banca usará IA frente al cliente, sino con qué controles. Nueva York empieza preguntando antes de regular; Shinhan y Metrobank muestran usos centrados en explicar y educar. Para Panamá, observar este debate a tiempo puede ayudar a que la adopción llegue con reglas claras y con el cliente en el centro."
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "bitcoin-cae-minimo-dos-anos-alerta-cifrado-volatilidad-panama-2026-12-04",
+  "section": "inversiones",
+  "type": "analisis",
+  "title": "Bitcoin se desploma a su nivel más bajo en dos años tras la alerta de las grandes tecnológicas sobre el cifrado y el mercado cripto cae por debajo de 2 billones de dólares: qué pasó, qué son las liquidaciones y qué lecciones de riesgo deja para quien invierte desde Panamá",
+  "date": "2026-12-04",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "Reuters (vía Investing.com) – Crypto market value plunges below $2 trillion after big tech encryption warning",
+      "url": "https://www.investing.com/news/stock-market-news/crypto-prices-sink-as-us-tech-companies-sound-quantumsecurity-alarm-5063609",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "Reuters – NSA and Big Tech sound alarm over AI threat to encryption",
+      "url": "https://www.reuters.com/5f374b32b07b/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "Reuters (vía Investing.com) – Wall Street ends mixed after US senators grill Nvidia CEO",
+      "url": "https://www.investing.com/news/economy-news/wall-st-futures-fall-as-investors-await-huangs-senate-hearing-5063926",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "Al Jazeera – Bitcoin plunges on encryption warnings",
+      "url": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "The Guardian – Bitcoin dips to lowest level in two years after encryption warnings stoke fear",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/bitcoin-market-value-drops-lowest-level-two-years-encryption-warnings",
+      "date": "2026-12-03"
+    }
+  ],
+  "body": [
+    "El jueves 3 de diciembre fue uno de los días más duros del año para las criptomonedas. Según Reuters, bitcoin llegó a caer cerca de 14 % y tocó 50,861 dólares, su nivel más bajo en unos dos años, mientras el valor total del mercado cripto bajó de 2 billones de dólares por primera vez desde septiembre de 2024, de acuerdo con datos de CoinGecko. Al Jazeera reportó que la víspera bitcoin cotizaba en 59,543 dólares.",
+    "El detonante no fue un dato económico ni una quiebra, sino una advertencia sobre seguridad digital. Vale la pena entender qué pasó, porque ilustra muy bien los riesgos particulares de este tipo de activos.",
+    "## La alerta que movió el mercado",
+    "Reuters informó que un grupo de grandes empresas tecnológicas de EE. UU., entre ellas OpenAI, Anthropic, Apple, Google, Microsoft, Oracle y Cloudflare, hizo un llamado inusual a las organizaciones para adoptar «lo antes posible» la criptografía poscuántica, un estándar de cifrado diseñado para resistir ataques de computadoras cuánticas avanzadas. La Agencia de Seguridad Nacional de EE. UU. (NSA) también señaló que hallazgos no especificados de empresas de IA representan una amenaza para los sistemas criptográficos.",
+    "Al mismo tiempo, las autoridades estadounidenses aclararon, según Reuters, que los avances recientes no representan una amenaza inmediata y generalizada para esa criptografía. Es decir, el mensaje fue «prepárense ya», no «el cifrado está roto».",
+    "## Por qué golpea más a las criptomonedas",
+    "Reuters explica que la mayoría de las cadenas de bloques usan criptografía de curva elíptica para generar las claves públicas y privadas y las firmas digitales que prueban quién es dueño de un criptoactivo. Una computadora cuántica suficientemente potente podría, en teoría, deducir la clave privada a partir de la pública y falsificar firmas para autorizar transacciones fraudulentas.",
+    "Ese riesgo es mayor en las redes públicas de blockchain porque, a diferencia de los pagos tradicionales, las transacciones no se pueden revertir. Además, la migración es más difícil: Reuters recuerda que la Organización Internacional de Comisiones de Valores (IOSCO) advirtió el mes pasado que actualizar estas redes exige coordinación en sistemas descentralizados, y que en el caso de bitcoin hay división sobre qué solución adoptar y cuándo.",
+    "Las opiniones de expertos citadas por Reuters fueron cautas. James Butterfill, de CoinShares, dijo que lo que cambió es la urgencia de prepararse, no que la amenaza ya exista. Otro ejecutivo del sector afirmó que no hay evidencia pública de que la IA o las computadoras cuánticas actuales amenacen el cifrado de las criptomonedas y que la amenaza real parece estar todavía a años de distancia.",
+    "## Qué son las liquidaciones y por qué aceleran las caídas",
+    "Un dato ayuda a entender la velocidad del desplome: según CoinGlass, citado por Reuters, se liquidaron posiciones por 1,860 millones de dólares en 24 horas, casi todas apuestas al alza.",
+    "Una liquidación ocurre cuando alguien opera con apalancamiento, es decir, con dinero prestado. Si el precio se mueve en su contra y su garantía ya no alcanza, la plataforma cierra la posición de forma automática y vende. Esas ventas forzadas presionan el precio a la baja, lo que provoca nuevas liquidaciones. Por eso, en mercados muy apalancados, una noticia puede convertirse en una caída en cascada en cuestión de horas.",
+    "El golpe se extendió a la bolsa. Reuters reportó que la acción de Strategy, empresa con grandes reservas de bitcoin, perdió más de 15 % y Coinbase cayó casi 10 %, mientras las empresas de ciberseguridad subieron con fuerza. Ether, la segunda criptomoneda, bajó 4.44 %, hasta 1,583 dólares. Hacia el cierre de la jornada parte de la caída se moderó: The Guardian indicó que la pérdida de bitcoin se redujo a cerca de 8 %.",
+    "## Lecciones de riesgo para quien invierte desde Panamá",
+    "Este episodio no dice si bitcoin subirá o bajará mañana; nadie puede saberlo. Pero sí deja lecciones útiles:",
+    "- La volatilidad es parte del activo. Una caída de dos dígitos en un día, por un tema tecnológico y no financiero, muestra que el precio puede moverse con fuerza por factores difíciles de anticipar. Solo exponga dinero que pueda permitirse perder.",
+    "- El apalancamiento multiplica el daño. Operar con préstamos o derivados puede borrar su inversión completa en minutos. Si no entiende cómo funciona una liquidación, no opere con apalancamiento.",
+    "- La seguridad también es un riesgo de inversión. Con criptoactivos, la protección de las claves es responsabilidad directa del dueño y las transacciones no se revierten. Nunca comparta sus claves privadas ni frases de recuperación.",
+    "- Diversifique. Concentrar los ahorros en un solo activo, sea cripto o una acción, aumenta el impacto de un mal día.",
+    "- Verifique con quién opera. En Panamá, si contrata a un intermediario de valores o asesor de inversiones, confirme que esté autorizado por la Superintendencia del Mercado de Valores (SMV). Desconfíe de plataformas o «gestores» que prometen recuperar pérdidas o ganancias garantizadas.",
+    "Este viernes se publica además el informe de empleo de noviembre en Estados Unidos, y la Reserva Federal decide sus tasas la próxima semana. Reuters señaló que los operadores ya descuentan en gran medida un aumento de un cuarto de punto, algo que también puede influir en los activos de mayor riesgo. Mantener la calma y revisar su plan, en lugar de reaccionar a cada titular, suele ser la mejor respuesta.",
+    "Descargo: este artículo es educativo e informativo y no constituye una recomendación de inversión ni una oferta de compra o venta de valores o criptoactivos. Las empresas y activos mencionados se usan solo como ejemplo. Los rendimientos pasados no garantizan resultados futuros. Antes de invertir, evalúe su perfil de riesgo y consulte a un asesor autorizado por la Superintendencia del Mercado de Valores (SMV)."
+  ]
+}
