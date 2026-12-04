@@ -1,5 +1,147 @@
 [
   {
+    "id": "cbn-nigeria-reglas-activos-virtuales-stablecoins-2026-12-04",
+    "title": "El Banco Central de Nigeria emite reglas de licencia para proveedores de activos virtuales y prohíbe las stablecoins algorítmicas",
+    "summary": "El Banco Central de Nigeria (CBN) publicó su reglamento para las operaciones con activos virtuales que no son valores, con vigencia inmediata y un plazo de 180 días para que las empresas existentes soliciten licencia. Los emisores de stablecoins deberán respaldar por completo sus tokens y mantener un colchón adicional de al menos 2 %, con un mínimo de 40 % de las reservas en efectivo o activos muy líquidos. Se prohíben las stablecoins algorítmicas y las que no ofrezcan derecho exigible de reembolso, y se fijan capitales mínimos más altos para las respaldadas en moneda extranjera que para las respaldadas en nairas. Exchanges, custodios y proveedores de pagos con cripto también tendrán requisitos de capital.",
+    "date": "2026-12-04",
+    "source": "Coinsinsight (Crypto Breaking)",
+    "url": "https://coinsinsight.com/1111926448/Nigeria-Introduces-New-Crypto-Licensing-Rules-Prohibits-Algo-Stablecoins",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Nigeria",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "stablecoins",
+      "regulación",
+      "banco central",
+      "licencias",
+      "custodia"
+    ]
+  },
+  {
+    "id": "bis-basilea-revision-norma-criptoactivos-bancos-2026-12-03",
+    "title": "El Comité de Basilea sigue revisando su norma prudencial sobre exposiciones de los bancos a criptoactivos y dará novedades en el primer trimestre de 2027",
+    "summary": "El Comité de Supervisión Bancaria de Basilea informó que continúa la revisión de elementos puntuales de su estándar prudencial para las exposiciones de los bancos a criptoactivos. La actualización sobre este trabajo se presentará en el primer trimestre de 2027. El Comité es el principal emisor de estándares prudenciales para la banca a nivel mundial, aunque sus decisiones dependen de que cada jurisdicción las adopte.",
+    "date": "2026-12-03",
+    "source": "Bank for International Settlements (BIS)",
+    "url": "https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Internacional",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "Basilea",
+      "BIS",
+      "regulación prudencial",
+      "criptoactivos",
+      "banca"
+    ]
+  },
+  {
+    "id": "sec-atkins-reglamentacion-valores-tokenizados-2026-12-03",
+    "title": "El presidente de la SEC anticipa una reglamentación más amplia para valores tokenizados en los próximos meses",
+    "summary": "Durante la reunión del Comité Asesor de Inversionistas de la SEC, Paul Atkins dijo que la regulación de las finanzas en cadena es su máxima prioridad y que espera que el personal de la agencia avance pronto en un proceso formal de reglamentación con consulta pública. La idea es ir más allá de la exención de innovación lanzada en septiembre, un entorno de prueba de cinco años que permite negociar acciones tokenizadas de empresas cotizadas en EE. UU. con límites. Según The Block, decenas de emisores ya han ejercido su derecho a excluirse de ese esquema.",
+    "date": "2026-12-03",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "SEC",
+      "tokenización",
+      "acciones tokenizadas",
+      "regulación"
+    ]
+  },
+  {
+    "id": "bce-epc-estandares-pago-euro-digital-2026-12-03",
+    "title": "El BCE reutilizará estándares del Consejo Europeo de Pagos, como los pagos con QR y la verificación del beneficiario, para el euro digital",
+    "summary": "El Banco Central Europeo y el Consejo Europeo de Pagos (EPC) firmaron un memorando de entendimiento para reutilizar estándares ya conocidos por los proveedores de pagos en las transacciones en línea con euro digital. Entre ellos están los pagos mediante código QR y el servicio de verificación del beneficiario, que confirma que el nombre del receptor coincide con el titular de la cuenta antes de pagar. El BCE también evalúa si puede aprovechar el estándar SEPA Request to Pay. El objetivo es reducir costos y complejidad de implementación para bancos y proveedores si se emite el euro digital.",
+    "date": "2026-12-03",
+    "source": "European Central Bank (ECB)",
+    "url": "https://www.ecb.europa.eu/press/intro/news/html/ecb.mipnews261203.en.html",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Unión Europea",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "CBDC",
+      "euro digital",
+      "BCE",
+      "pagos",
+      "banca",
+      "Unión Europea"
+    ]
+  },
+  {
+    "id": "banco-central-chile-regulacion-stablecoins-pix-chileno-2026-12-03",
+    "title": "El Banco Central de Chile prepara normas para pagos inmediatos y una regulación por etapas de las stablecoins",
+    "summary": "La presidenta del Banco Central de Chile, Rossana Costa, anunció en el seminario ChilePay Conecta 2026 que el instituto emisor someterá a consulta pública nuevas reglas para masificar los pagos inmediatos, conocidas como el “Pix chileno”. En paralelo, avanza una regulación de stablecoins por etapas: primero las condiciones para emitirlas en Chile y luego otros usos, incluidos los cambiarios. El banco convocará mesas de trabajo con la industria y potenciales emisores. Según cifras citadas, casi cuatro de cada cinco empresas chilenas descartan aceptar criptoactivos como medio de pago.",
+    "date": "2026-12-03",
+    "source": "EbankingNews (con DF)",
+    "url": "https://www.ebankingnews.com/2026/12/03/banco-central-de-chile-alista-regulacion-para-impulsar-el-pix-chileno-y-las-stablecoins/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Chile",
+    "lang": "es",
+    "banks": [],
+    "tags": [
+      "stablecoins",
+      "banco central",
+      "pagos inmediatos",
+      "regulación",
+      "América Latina"
+    ]
+  },
+  {
+    "id": "aba-icba-fed-emisor-compartido-stablecoins-2026-12-03",
+    "title": "Bancos estadounidenses piden a la Fed permitir un emisor de stablecoins compartido entre varias entidades",
+    "summary": "La Asociación de Banqueros Estadounidenses (ABA) y la de bancos comunitarios independientes (ICBA) enviaron cartas a la Reserva Federal a finales de noviembre para solicitar una norma interagencial que permita a varios bancos compartir un mismo emisor de stablecoins. Proponen una solicitud central única que cubra propiedad, gobierno, reservas, política de reembolso y tecnología, con detalles operativos aportados por cada banco, y una supervisión coordinada entre la OCC, la Fed y la FDIC. Esto permitiría a bancos nacionales y estatales ofrecer servicios de stablecoins con un tratamiento regulatorio uniforme.",
+    "date": "2026-12-03",
+    "source": "Payments30 (con PYMNTS)",
+    "url": "https://payments30.com/news/banks-ask-fed-shared-stablecoin-issuer",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "stablecoins",
+      "Fed",
+      "GENIUS Act",
+      "bancos comunitarios",
+      "banca"
+    ]
+  },
+  {
+    "id": "blockchain-com-singapore-gulf-bank-liquidacion-usd-24-7-2026-12-03",
+    "title": "Blockchain.com y Singapore Gulf Bank habilitan liquidación instantánea en dólares 24/7 para instituciones cripto en Asia-Pacífico",
+    "summary": "Blockchain.com anunció una alianza con Singapore Gulf Bank (SGB) para que sus clientes institucionales compartidos liquiden operaciones en dólares de forma instantánea las 24 horas, incluidos los fines de semana, a través de la red de compensación multimoneda SGB Net. El acuerdo también convierte a Blockchain.com en proveedor de liquidez para la mesa OTC y los productos de stablecoins del banco. La iniciativa busca cerrar la brecha entre los mercados cripto, que operan sin pausa, y los horarios de la banca tradicional.",
+    "date": "2026-12-03",
+    "source": "The Crypto Basic",
+    "url": "https://thecryptobasic.com/2026/12/03/blockchain-com-partners-with-singapore-gulf-bank-to-enable-24-7-instant-us-dollar-settlement-for-crypto-institutions/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Asia-Pacífico",
+    "lang": "en",
+    "banks": [
+      "Singapore Gulf Bank"
+    ],
+    "tags": [
+      "liquidación",
+      "stablecoins",
+      "OTC",
+      "exchanges",
+      "banca"
+    ]
+  },
+  {
     "id": "eba-factsheet-innovacion-2026-tokenizacion-banca-2026-12-03",
     "title": "La EBA constata que casi todos los bancos de la UE usan IA y que la tokenización de depósitos y tokens de dinero electrónico gana impulso",
     "summary": "La Autoridad Bancaria Europea publicó su Innovation Trends Factsheet 2026 sobre la banca y los pagos de la UE/EEE. Según el documento, el 99 % de los bancos ya usa inteligencia artificial, 26 puntos más que en 2023, lo que crea riesgos de concentración por depender de pocos proveedores, en su mayoría no europeos. La EBA señala además un impulso creciente de los activos de liquidación tokenizados, como los depósitos tokenizados y los tokens de dinero electrónico (EMT), y una mayor participación en finanzas descentralizadas, incluido el préstamo de criptoactivos. También pide a los bancos prepararse desde ya para la criptografía poscuántica.",
