@@ -1,23 +1,94 @@
 {
- "lastRun": "2026-12-03T13:09:48.382Z",
+ "lastRun": "2026-12-04T13:10:02.553Z",
  "sources": {
   "fed": {
-   "ok": true,
+   "ok": false,
+   "error": "HTTP 404",
    "fetchedAt": "2026-12-03T13:09:48.382Z",
-   "count": 12
+   "count": 0
   },
   "ecb": {
    "ok": true,
-   "fetchedAt": "2026-12-03T13:09:48.382Z",
+   "fetchedAt": "2026-12-04T13:10:02.553Z",
    "count": 12
   },
   "bis": {
-   "ok": true,
+   "ok": false,
+   "error": "HTTP 502",
    "fetchedAt": "2026-12-03T13:09:48.382Z",
-   "count": 3
+   "count": 0
   }
  },
  "items": [
+  {
+   "id": "ecb-fjAyYTVjZmM4OTQuZW4ucGRm",
+   "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+   "summary": "",
+   "date": "2026-12-04",
+   "source": "Banco Central Europeo (BCE)",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Zona euro",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "ECB"
+   ]
+  },
+  {
+   "id": "ecb-iN2NjMTI4OTc5LmVuLmh0bWw",
+   "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+   "summary": "",
+   "date": "2026-12-04",
+   "source": "Banco Central Europeo (BCE)",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Zona euro",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "ECB"
+   ]
+  },
+  {
+   "id": "fed-open-board-meeting-capital-2026-12",
+   "title": "La Fed convoca una reunión abierta el 10 de diciembre para discutir las reglas finales de capital bancario",
+   "summary": "La Junta de Gobernadores de la Reserva Federal anunció una reunión abierta para el 10 de diciembre de 2026 en la que discutirá reglas finales que revisan los requerimientos de capital basados en riesgo para las mayores organizaciones bancarias con actividad internacional y para otras entidades sujetas a la regla de capital, además de ajustes al recargo de los bancos de importancia sistémica global (G-SIB) de EE. UU.",
+   "date": "2026-12-03",
+   "source": "Reserva Federal (Fed)",
+   "url": "https://www.federalreserve.gov/aboutthefed/boardmeetings/20261210open.htm",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Estados Unidos",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "Fed",
+    "capital bancario",
+    "Basilea",
+    "G-SIB"
+   ]
+  },
+  {
+   "id": "economynext-fmi-sri-lanka-septima-revision-2026-12",
+   "title": "FMI completa la séptima revisión del programa de Sri Lanka y libera unos USD 340 millones",
+   "summary": "El Directorio del FMI aprobó el 2 de diciembre la séptima revisión del Servicio Ampliado de Sri Lanka, con un desembolso de DEG 254 millones (unos USD 340 millones). Calificó el desempeño como ampliamente satisfactorio, aunque concedió dispensas por el incumplimiento de la meta de reservas internacionales netas, y respaldó mantener un sesgo monetario restrictivo ante una inflación que subió a 8,3 % en octubre.",
+   "date": "2026-12-03",
+   "source": "EconomyNext",
+   "url": "https://economynext.com/imf-approves-340mn-for-sri-lanka-despite-reserve-target-miss-291830/",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Sri Lanka",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "FMI",
+    "Sri Lanka",
+    "política monetaria"
+   ]
+  },
   {
    "id": "ecb-BlYjI0YjY0MjkuZW4uaHRtbA",
    "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
@@ -115,22 +186,6 @@
    ]
   },
   {
-   "id": "fed-vdGhlcjIwMjYxMjAxYS5odG0",
-   "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-   "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow Service, the Federal Reserve’s instant payments infrastructure",
-   "date": "2026-12-01",
-   "source": "Reserva Federal de EE. UU. (Fed)",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Estados Unidos",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "FED"
-   ]
-  },
-  {
    "id": "ecb-kMmVlNTY0Y2ZlLmVuLmh0bWw",
    "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
    "summary": "",
@@ -195,22 +250,6 @@
    ]
   },
   {
-   "id": "ecb-JlNTNhZjY5NWUuZW4uaHRtbA",
-   "title": "ECB Consumer Expectations Survey results – October 2026",
-   "summary": "",
-   "date": "2026-11-27",
-   "source": "Banco Central Europeo (BCE)",
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Zona euro",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "ECB"
-   ]
-  },
-  {
    "id": "consilium-hernandez-de-cos-presidente-bce-2026-11",
    "title": "El Consejo Europeo propone a Pablo Hernández de Cos como próximo presidente del BCE",
    "summary": "El Consejo Europeo propuso al exgobernador del Banco de España Pablo Hernández de Cos para suceder a Christine Lagarde al frente del Banco Central Europeo cuando ella deje el cargo el 7 de febrero de 2027, con un mandato no renovable de ocho años. También propuso a Laurence Boone y Markus Brunnermeier para el Comité Ejecutivo, en reemplazo de Isabel Schnabel y Philip Lane. Antes de la decisión formal se consultará al Parlamento Europeo y al Consejo de Gobierno del BCE.",
@@ -231,22 +270,6 @@
    "manual": true
   },
   {
-   "id": "ecb-jY2YyOGM4MDcxLmVuLmh0bWw",
-   "title": "Meeting of 28-29 October 2026",
-   "summary": "",
-   "date": "2026-11-26",
-   "source": "Banco Central Europeo (BCE)",
-   "url": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Zona euro",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "ECB"
-   ]
-  },
-  {
    "id": "hcdn-reforma-carta-organica-bcra-2026-11",
    "title": "Argentina: Diputados sanciona la reforma de la Carta Orgánica del Banco Central",
    "summary": "En sesión especial, la Cámara de Diputados de Argentina sancionó, con las modificaciones introducidas por el Senado, la reforma de la Carta Orgánica del Banco Central de la República Argentina, que limita el financiamiento monetario al Tesoro. En la misma sesión comenzó el debate del Presupuesto 2027, que plantea un resultado financiero equilibrado o superavitario.",
@@ -265,230 +288,6 @@
     "Argentina"
    ],
    "manual": true
-  },
-  {
-   "id": "bis-seS1pbXBvcnRhbnQtYmFua3M",
-   "title": "Basel Committee publishes more details on the 2026 assessment of global systemically important banks",
-   "summary": "Basel Committee provides additional information regarding the 2026 G-SIB assessment. Further details include global denominators and individual bank indicators. The release accompanies the Financial Stability Board's updated G-SIB list.",
-   "date": "2026-11-25",
-   "source": "Banco de Pagos Internacionales (BIS)",
-   "url": "https://www.bis.org/media-releases/20261125-basel-committee-publishes-more-details-2026-assessment-global-systemically-important-banks",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Internacional",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "BIS"
-   ]
-  },
-  {
-   "id": "fed-iY3JlZzIwMjYxMTI1Yi5odG0",
-   "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-   "summary": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-   "date": "2026-11-25",
-   "source": "Reserva Federal de EE. UU. (Fed)",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Estados Unidos",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "id": "fed-iY3JlZzIwMjYxMTI1YS5odG0",
-   "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-   "summary": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-   "date": "2026-11-25",
-   "source": "Reserva Federal de EE. UU. (Fed)",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Estados Unidos",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "id": "fed-ldGFyeTIwMjYxMTI0YS5odG0",
-   "title": "Minutes of the Board s discount rate meetings on October 19 and October 28, 2026",
-   "summary": "Minutes of the Board s discount rate meetings on October 19 and October 28, 2026",
-   "date": "2026-11-24",
-   "source": "Reserva Federal de EE. UU. (Fed)",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Estados Unidos",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "id": "fed-vdGhlcjIwMjYxMTIwYi5odG0",
-   "title": "Federal Reserve announces College Fed Challenge winners",
-   "summary": "Federal Reserve announces College Fed Challenge winners",
-   "date": "2026-11-20",
-   "source": "Reserva Federal de EE. UU. (Fed)",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Estados Unidos",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "id": "fed-vdGhlcjIwMjYxMTIwYS5odG0",
-   "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
-   "summary": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
-   "date": "2026-11-20",
-   "source": "Reserva Federal de EE. UU. (Fed)",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Estados Unidos",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "id": "fed-lbWVudDIwMjYxMTE5YS5odG0",
-   "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
-   "summary": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
-   "date": "2026-11-19",
-   "source": "Reserva Federal de EE. UU. (Fed)",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Estados Unidos",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "id": "bis-YmFsLWJhbmtpbmctc3lzdGVt",
-   "title": "Basel Committee discusses risks and vulnerabilities faced by global banking system",
-   "summary": "The Basel Committee on Banking Supervision met in Basel on 18 November 2026 to discuss a range of analytical, supervisory and regulatory initiatives.",
-   "date": "2026-11-18",
-   "source": "Banco de Pagos Internacionales (BIS)",
-   "url": "https://www.bis.org/media-releases/20261118-basel-committee-discusses-risks-and-vulnerabilities-faced-global-banking-system",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Internacional",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "BIS"
-   ]
-  },
-  {
-   "id": "fed-ldGFyeTIwMjYxMTE4YS5odG0",
-   "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-   "summary": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-   "date": "2026-11-18",
-   "source": "Reserva Federal de EE. UU. (Fed)",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Estados Unidos",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "id": "fed-iY3JlZzIwMjYxMTEzYS5odG0",
-   "title": "Agencies extend comment period for proposed third-party risk management guidance",
-   "summary": "Agencies extend comment period for proposed third-party risk management guidance",
-   "date": "2026-11-13",
-   "source": "Reserva Federal de EE. UU. (Fed)",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Estados Unidos",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "id": "fed-lbWVudDIwMjYxMTEyYS5odG0",
-   "title": "Federal Reserve Board issues enforcement action with former employee of United Community Bank",
-   "summary": "Federal Reserve Board issues enforcement action with former employee of United Community Bank",
-   "date": "2026-11-12",
-   "source": "Reserva Federal de EE. UU. (Fed)",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Estados Unidos",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "id": "fed-ldGFyeTIwMjYxMTEyYS5odG0",
-   "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
-   "summary": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
-   "date": "2026-11-12",
-   "source": "Reserva Federal de EE. UU. (Fed)",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Estados Unidos",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "id": "fed-vdGhlcjIwMjYxMTEyYS5odG0",
-   "title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
-   "summary": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
-   "date": "2026-11-12",
-   "source": "Reserva Federal de EE. UU. (Fed)",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Estados Unidos",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "id": "bis-ZS1jb3VuY2lsLWFtZXJpY2Fz",
-   "title": "Appointments to BIS global payments standard-setting body and Consultative Council for the Americas",
-   "summary": "Bank of Korea Governor Hyun Song Shin appointed Chair of the Bank for International Settlements (BIS) Committee on Payments and Market Infrastructures (CPMI) for a three-year term from 1 November. In addition, the Board of Directors has extended the term of Tiff Macklem, Governor of the Bank of Cana",
-   "date": "2026-11-10",
-   "source": "Banco de Pagos Internacionales (BIS)",
-   "url": "https://www.bis.org/media-releases/20261110-appointments-bis-global-payments-standard-setting-body-and-consultative-council-americas",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Internacional",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "BIS"
-   ]
   },
   {
    "id": "bot-tasa-1-00-octubre-2026",
