@@ -1,5 +1,142 @@
 [
   {
+    "id": "fitch-panama-bb-mas-estable-2026-12",
+    "title": "Fitch ratifica la calificación soberana de Panamá en 'BB+' con perspectiva estable, aún fuera del grado de inversión",
+    "summary": "Fitch Ratings afirmó el 4 de diciembre la calificación de largo plazo de Panamá en 'BB+' con perspectiva estable y mantuvo el techo país en 'A+'. La agencia destaca el alto PIB per cápita, la estabilidad que aporta la dolarización y el peso del Canal y la logística, y proyecta un crecimiento de 5.2 % en 2026, pero señala como debilidades la estrecha base de ingresos fiscales, la alta carga de intereses y la rigidez del gasto. La evaluación fue emitida sin solicitud del Gobierno, que no renovó su contrato con la calificadora.",
+    "date": "2026-12-04",
+    "source": "La Estrella de Panamá",
+    "url": "https://www.laestrella.com.pa/economia/que-implica-para-panama-que-fitch-ratifique-su-calificacion-en-bb-con-perspectiva-estable-fuera-del-grado-de-inversion-HO27832647",
+    "category": "economia",
+    "type": "noticia",
+    "country": "Panamá",
+    "lang": "es",
+    "banks": [],
+    "tags": [
+      "Fitch",
+      "calificación soberana",
+      "grado de inversión",
+      "finanzas públicas"
+    ]
+  },
+  {
+    "id": "mef-gafilat-liv-plenaria-panama-2026-12",
+    "title": "Panamá cierra la LIV Plenaria del GAFILAT: Estados Unidos ingresará como miembro en 2027",
+    "summary": "El MEF informó que concluyó en Panamá la LIV Plenaria de Representantes del GAFILAT, tras cinco días de trabajo. Se aprobó la incorporación de Estados Unidos como miembro a partir del 1 de enero de 2027 y el informe de evaluación mutua de Cuba; Argentina asumirá la Presidencia Pro Témpore y Honduras la Vicepresidencia en 2027. Panamá, a través del Ministerio Público, ganó el concurso «Mejor Caso del GAFILAT», y se firmaron convenios de cooperación con universidades, gremios y Latinex.",
+    "date": "2026-12-04",
+    "source": "Ministerio de Economía y Finanzas",
+    "url": "https://www.mef.gob.pa/2026/12/culmina-la-liv-plenaria-de-representantes-del-gafilat-panama-2026/",
+    "category": "regulacion",
+    "type": "noticia",
+    "country": "Panamá",
+    "lang": "es",
+    "banks": [],
+    "tags": [
+      "GAFILAT",
+      "MEF",
+      "prevención de blanqueo",
+      "cumplimiento"
+    ]
+  },
+  {
+    "id": "infobae-gafilat-activos-digitales-panama-2026-12",
+    "title": "Gafilat advierte que Panamá debe acelerar la regulación de los activos virtuales antes de su evaluación de 2027",
+    "summary": "Según Infobae, el secretario ejecutivo de Gafilat, Esteban Fullin, alertó durante las reuniones del organismo en Panamá que la falta de regulación de los activos virtuales aumenta la vulnerabilidad del centro financiero y de los países vecinos. También mencionó como amenazas el uso delictivo de la inteligencia artificial en fraudes y suplantación de identidad, y los flujos ligados al fentanilo. Panamá iniciará en agosto de 2027 una nueva evaluación internacional de sus controles contra el lavado de dinero.",
+    "date": "2026-12-04",
+    "source": "Infobae",
+    "url": "https://www.infobae.com/panama/2026/12/04/gafilat-advierte-que-panama-debe-acelerar-la-regulacion-de-los-activos-digitales-para-evitar-riesgos-financieros/",
+    "category": "regulacion",
+    "type": "noticia",
+    "country": "Panamá",
+    "lang": "es",
+    "banks": [],
+    "tags": [
+      "Gafilat",
+      "activos virtuales",
+      "inteligencia artificial",
+      "lavado de dinero"
+    ]
+  },
+  {
+    "id": "smv-latinex-reunion-periodistas-2026",
+    "title": "SMV y Latinex presentan a periodistas los avances de la transformación del mercado de valores en 2026",
+    "summary": "En su reunión anual con periodistas, la Superintendencia del Mercado de Valores y la Bolsa Latinoamericana de Valores (Latinex) repasaron los proyectos del año: el proyecto de nueva Ley del Mercado de Valores, mejoras al Sistema Electrónico de Remisión de Información (SERI), la renovación del portal de trámites, el rediseño del sitio web y la implementación de pagos electrónicos. También se abordaron las normas NIIF S1 y S2 sobre divulgación de sostenibilidad y riesgos.",
+    "date": "2026-12-04",
+    "source": "Superintendencia del Mercado de Valores",
+    "url": "https://supervalores.gob.pa/smv-y-latinex-comparten-con-periodistas-los-avances-de-transformacion-del-mercado-de-valores-2026/",
+    "category": "regulacion",
+    "type": "noticia",
+    "country": "Panamá",
+    "lang": "es",
+    "banks": [],
+    "tags": [
+      "SMV",
+      "Latinex",
+      "mercado de valores",
+      "NIIF S1 y S2"
+    ]
+  },
+  {
+    "id": "deloitte-encuentro-bancario-innovacion-2026-12",
+    "title": "Deloitte: la banca panameña debe convertir su solidez en innovación, con más de 145 fintechs en el país",
+    "summary": "En su Tercer Encuentro Bancario «Finanzas, Transformación y Tecnología», Deloitte planteó que el reto del sector ya no es solo adoptar tecnología sino traducirla en productividad y valor, midiendo el retorno de la inversión y con gobernanza adecuada. Se analizaron la inteligencia artificial en conocimiento del cliente y gestión de riesgos, Open Banking e interoperabilidad, activos digitales y ciberseguridad, en un mercado con más de 145 fintechs operando.",
+    "date": "2026-12-04",
+    "source": "Vida Digital",
+    "url": "https://vidadigital.com.pa/deloitte-futuro-banca-panamena-tecnologia-innovacion/",
+    "category": "tecnologia",
+    "type": "noticia",
+    "country": "Panamá",
+    "lang": "es",
+    "banks": [],
+    "tags": [
+      "Deloitte",
+      "fintech",
+      "inteligencia artificial",
+      "Open Banking"
+    ]
+  },
+  {
+    "id": "global-bank-bid-invest-175-millones-2026-12",
+    "title": "BID Invest y BBVA financian a Global Bank con hasta USD 175 millones para mipymes y vivienda de interés preferencial",
+    "summary": "BID Invest otorgó a Global Bank un paquete de hasta 175 millones de dólares: un préstamo A propio de hasta 75 millones y un préstamo B de hasta 100 millones movilizado con BBVA, a cinco años con uno de gracia. Los fondos ampliarán el crédito a micro, pequeñas y medianas empresas, incluidas las lideradas por mujeres, y a hipotecas bajo el Régimen de Interés Preferencial. Incluye asistencia técnica en finanzas sostenibles y, con Visa, apoyo a la propuesta de valor para mipymes de mujeres.",
+    "date": "2026-12-03",
+    "source": "Economía Panamá",
+    "url": "https://economiapanama.com/global-bank-asegura-hasta-175-millones-de-bid-invest-para-financiar-a-mipymes-y-la-compra-de-vivienda-en-panama/",
+    "category": "credito",
+    "type": "noticia",
+    "country": "Panamá",
+    "lang": "es",
+    "banks": [
+      "global-bank"
+    ],
+    "tags": [
+      "Global Bank",
+      "BID Invest",
+      "mipymes",
+      "vivienda"
+    ]
+  },
+  {
+    "id": "banconal-fondos-sostenibles-2026",
+    "title": "Banco Nacional duplica a B/.120,000 sus Fondos Sostenibles 2026 y premia diez proyectos en zonas afectadas por el sismo",
+    "summary": "Banco Nacional de Panamá reconoció diez iniciativas ambientales y sociales en la segunda edición de Fondos Sostenibles Banconal, que duplicó su presupuesto de 60,000 a 120,000 balboas. Bajo el enfoque «Comunidades que Renacen», los proyectos apoyarán la recuperación de Coclé, Herrera, Los Santos y Veraguas tras el sismo del 9 de octubre; la convocatoria sumó una categoría social y pasó de seis a diez ganadores.",
+    "date": "2026-12-03",
+    "source": "Panorama Económico Panamá",
+    "url": "https://panoramaeconomicopma.com/2026/12/fondos-sostenibles-banconal-2026-premia-diez-proyectos-que-contribuiran-a-la-recuperacion-y-el-desarrollo-de-comunidades/",
+    "category": "bancos",
+    "type": "noticia",
+    "country": "Panamá",
+    "lang": "es",
+    "banks": [
+      "banco-nacional"
+    ],
+    "tags": [
+      "Banconal",
+      "sostenibilidad",
+      "responsabilidad social",
+      "sismo"
+    ]
+  },
+  {
     "id": "economiapanama-sbp-vicepresidencia-asba-2026-12",
     "title": "Panamá asume la vicepresidencia de ASBA: el superintendente Milton Ayón Wong, elegido por unanimidad",
     "summary": "La Asociación de Supervisores Bancarios de las Américas (ASBA) eligió por unanimidad al superintendente de Bancos de Panamá, Milton Ayón Wong, como vicepresidente, y a Jorge Mogrovejo (SBS del Perú) como presidente. En la Reunión de Alto Nivel ASBA-BCBS-FSI celebrada en Brasilia, Ayón Wong participó en un panel sobre riesgo digital y resiliencia bancaria y presentó la agenda regulatoria panameña de cuatro acuerdos sobre gobierno del riesgo digital, ciberseguridad, arquitectura digital y gestión de terceros y canales digitales.",
