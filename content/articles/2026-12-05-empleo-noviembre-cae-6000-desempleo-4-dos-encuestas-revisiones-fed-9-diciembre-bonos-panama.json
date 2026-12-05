@@ -1,0 +1,56 @@
+{
+  "id": "empleo-noviembre-cae-6000-desempleo-4-revisiones-fed-bonos-panama-2026-12-05",
+  "section": "inversiones",
+  "type": "analisis",
+  "title": "Sorpresa en el empleo de EE. UU.: se pierden 6,000 puestos en noviembre, pero el desempleo baja a 4 %; por qué las dos encuestas dicen cosas distintas, qué pesan las revisiones y cómo leerlo desde Panamá a cuatro días de la decisión de la Fed",
+  "date": "2026-12-05",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "CNBC – Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "Haver Analytics – U.S. Nonfarm Payrolls Unexpectedly Fell in November",
+      "url": "https://www.haver.com/articles/u-s-nonfarm-payrolls-unexpectedly-fell-in-november",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "CNBC – 10-year Treasury yield slides after unexpected November decline in jobs",
+      "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "BBC News – Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+      "url": "https://www.bbc.com/news/articles/c5y4jgzp8n3mo",
+      "date": "2026-12-04"
+    }
+  ],
+  "body": [
+    "El informe de empleo de noviembre en Estados Unidos, publicado el viernes 4 de diciembre por la Oficina de Estadísticas Laborales (BLS), trajo una sorpresa. La economía perdió 6,000 puestos de trabajo en las nóminas no agrícolas, cuando el consenso recogido por Dow Jones esperaba una ganancia de 86,000. Economistas consultados por Bloomberg y Reuters, según la BBC, esperaban unos 90,000.",
+    "Al mismo tiempo, la tasa de desempleo bajó de 4.1 % a 4.0 %, su nivel más bajo desde enero de 2025, de acuerdo con Haver Analytics. ¿Cómo puede bajar el desempleo en un mes en que se pierden empleos? La respuesta está en cómo se arma el informe, y entenderla ayuda a no sacar conclusiones apresuradas.",
+    "## Dos encuestas, dos fotografías",
+    "El informe combina dos encuestas distintas. La primera se hace a empresas y entidades públicas y mide cuántos puestos hay en las nóminas: de ahí sale la cifra de -6,000. La segunda se hace a hogares y mide cuántas personas trabajan, cuántas buscan empleo y cuántas están fuera de la fuerza laboral: de ahí sale la tasa de desempleo.",
+    "En noviembre, según Haver, la encuesta de hogares mostró que el empleo apenas subió 22,000, pero la fuerza laboral se redujo en 178,000 personas y el número de desempleados cayó en 200,000. La tasa de participación bajó de 61.9 % a 61.8 %. En otras palabras, el desempleo bajó en buena parte porque menos personas estaban buscando trabajo, no porque se crearan muchos empleos.",
+    "Hubo, eso sí, un dato favorable: la medida amplia de subempleo, conocida como U-6, que incluye a personas desalentadas y a quienes trabajan a tiempo parcial porque no consiguen jornada completa, bajó de 7.9 % a 7.5 %. En sentido contrario, CNBC destacó que la duración promedio del desempleo subió a 27.4 semanas, la más alta desde diciembre de 2021.",
+    "## Las revisiones también cuentan",
+    "Cada mes, la BLS corrige las cifras de los dos meses anteriores a medida que recibe más información. Esta vez, las correcciones pesaron tanto como el dato nuevo: septiembre pasó de una ganancia de 60,000 a apenas 3,000, y octubre, de 165,000 a 144,000. En total, 78,000 empleos menos de lo que se había informado.",
+    "Con esas correcciones, el promedio de los últimos tres meses quedó en 47,000 empleos, menos de la mitad de lo que se calculaba antes del informe, según CNBC. Por eso los analistas recomiendan mirar promedios y tendencias, y no solo la cifra de un mes. Heather Long, economista jefe de Navy Federal Credit Union, calificó el informe de «impactante» porque pinta un mercado laboral bastante más débil en los últimos meses.",
+    "Los salarios también se moderaron. El ingreso promedio por hora subió 0.2 % en el mes, por debajo del 0.3 % esperado, y 3.0 % en un año, el ritmo anual más lento desde mayo de 2021, según Haver.",
+    "## La Fed, entre la inflación y el empleo",
+    "El dato llega a cuatro días de la última reunión de la Reserva Federal (Fed) de 2026, el miércoles 9 de diciembre, en la que el mercado esperaba un aumento de tasas. Según CNBC, la inflación lleva unos cinco años y medio por encima de la meta de 2 % de la Fed, y el rango de su tasa de referencia está hoy entre 3.75 % y 4 %.",
+    "Tras el informe, los operadores todavía asignaban más de 94 % de probabilidad a un aumento de un cuarto de punto, y la posibilidad de un alza de medio punto se redujo a cerca de 6 %, según la herramienta FedWatch de CME citada por CNBC. Las opiniones, sin embargo, se dividieron. Lindsay Rosner, de Goldman Sachs Asset Management, dijo que con una inflación por encima de la meta y un crecimiento sólido la Fed tiene poco margen para dejar de endurecer su política. Torsten Slok, economista jefe de Apollo, advirtió que el doble mandato de la Fed «apunta ahora en direcciones opuestas»: la inflación alta pide subir tasas y el mercado laboral débil, bajarlas.",
+    "Los mercados reaccionaron con cautela. El rendimiento del bono del Tesoro a 10 años bajó unos 6 puntos básicos, a 5.016 %, y el del bono a 2 años, el más sensible a las expectativas sobre la Fed, cayó a 4.804 %. Según CNBC, el S&P 500 y el Nasdaq cotizaban en baja tras la publicación del informe.",
+    "## Cómo leerlo desde Panamá",
+    "Panamá usa el dólar y no tiene banco central que fije tasas, por lo que las decisiones de la Fed y los rendimientos del Tesoro influyen, con rezago, en el costo del dinero local. Algunas ideas para leer este momento sin reaccionar de más:",
+    "- Un mal dato de empleo no cambia por sí solo el rumbo de la Fed. Lo que cuenta es la combinación de inflación, empleo y crecimiento, y la Fed publicará el miércoles sus nuevas proyecciones.",
+    "- Si tiene bonos o fondos de renta fija, recuerde que su precio sube cuando los rendimientos bajan y viceversa. Los movimientos de un día pueden revertirse; lo importante es si el plazo y el riesgo de lo que tiene encajan con sus objetivos.",
+    "- Si tiene préstamos con tasa variable, revise su contrato: un ciclo de alzas de la Fed puede terminar reflejándose en su tasa.",
+    "- Si ahorra, compare las tasas de los depósitos a plazo. En un entorno de tasas altas, vale la pena revisar que su dinero esté bien remunerado y que su fondo de emergencia esté disponible.",
+    "- Desconfíe de quien le prometa ganancias rápidas «aprovechando la volatilidad». Antes de comprar cualquier producto de inversión, verifique que quien lo ofrece tenga licencia de la Superintendencia del Mercado de Valores (SMV).",
+    "El informe de noviembre no confirma una recesión ni descarta la fortaleza de la economía estadounidense; confirma, sobre todo, que los datos de un solo mes pueden engañar. El miércoles 9 se sabrá cómo lo interpreta la Fed.",
+    "Descargo: este artículo es educativo e informativo y no constituye una recomendación de inversión ni una oferta de compra o venta de valores. Los rendimientos pasados no garantizan resultados futuros. Antes de invertir, evalúe su perfil de riesgo y consulte a un asesor autorizado por la Superintendencia del Mercado de Valores (SMV)."
+  ]
+}

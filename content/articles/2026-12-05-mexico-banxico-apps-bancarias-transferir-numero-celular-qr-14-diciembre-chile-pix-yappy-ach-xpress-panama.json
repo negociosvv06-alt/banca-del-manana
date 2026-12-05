@@ -1,0 +1,63 @@
+{
+  "id": "banxico-apps-transferir-celular-qr-chile-pix-yappy-ach-xpress-panama-2026-12-05",
+  "section": "pagos",
+  "type": "analisis",
+  "title": "México obliga a todas las apps bancarias a permitir transferencias con solo el número de celular o un código QR desde el 14 de diciembre, y Chile prepara su propio «Pix»: qué es una experiencia de pago homologada y qué deja para Yappy y ACH Xpress en Panamá",
+  "date": "2026-12-05",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "Diario Oficial de la Federación – Circular 9/2026 del Banco de México, modificaciones a la Circular 14/2017 (homologación de la experiencia de usuario en transferencias por dispositivos móviles)",
+      "url": "https://dof.gob.mx/nota_detalle_popup.php?codigo=5790862",
+      "date": "2026-06-08"
+    },
+    {
+      "name": "Banco de México – Guías para la homologación de la experiencia de usuario en transferencias electrónicas de fondos a través de dispositivos móviles",
+      "url": "https://www.banxico.org.mx/marco-normativo/normativa-emitida-por-el-banco-de-mexico/circular-14-2017/%7BFBF220A3-C5B8-268A-C57B-A00CD109BA63%7D.pdf",
+      "date": "2026-12-05"
+    },
+    {
+      "name": "EbankingNews – Banco Central de Chile alista regulación para impulsar el «Pix chileno» y las stablecoins",
+      "url": "https://www.ebankingnews.com/2026/12/03/banco-central-de-chile-alista-regulacion-para-impulsar-el-pix-chileno-y-las-stablecoins/",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "Telered – ACH Xpress: envía y recibe dinero de forma inmediata",
+      "url": "https://www.telered.com.pa/achxpress/",
+      "date": "2026-12-05"
+    },
+    {
+      "name": "Yappy – ¿Qué es Yappy?",
+      "url": "https://www.yappy.com.pa/",
+      "date": "2026-12-05"
+    }
+  ],
+  "body": [
+    "En México, a partir del lunes 14 de diciembre, enviar dinero desde el celular debería sentirse igual sin importar el banco. Ese es el plazo que el Banco de México (Banxico) dio a los bancos y demás participantes de su sistema de pagos SPEI para cumplir unas guías que «homologan» la experiencia del usuario en las apps: los mismos pasos, la misma información en pantalla y las mismas formas de identificar a quien recibe el dinero, incluidos el número de celular y los códigos QR.",
+    "Casi al mismo tiempo, el Banco Central de Chile anunció que prepara reglas para masificar las transferencias inmediatas entre personas y comercios, un proyecto que la industria ya llama el «Pix chileno». Las dos noticias apuntan a una misma idea: no basta con que los pagos sean rápidos; también tienen que ser fáciles, parecidos entre bancos y seguros para el usuario.",
+    "## Qué exige Banxico",
+    "La base es la Circular 9/2026, firmada el 8 de junio de 2026 y publicada en el Diario Oficial de la Federación. Modifica las reglas del SPEI para que las solicitudes de envío hechas desde dispositivos móviles cumplan las especificaciones de experiencia de usuario de unas guías que publica el propio Banxico. Su disposición transitoria fija el 14 de diciembre de 2026 como fecha límite para que los participantes cumplan.",
+    "Las guías, que se apoyan en principios de usabilidad, comunicación y estandarización, describen flujos concretos. Entre ellos:",
+    "- Transferir usando solo el número de teléfono celular del beneficiario, a través del esquema Dimo, ya sea escribiéndolo o leyéndolo desde un código QR.",
+    "- Generar desde la app un código QR con los datos de la propia cuenta para recibir dinero. El QR puede construirse con la cuenta CLABE, los dígitos de la tarjeta o el número de celular, y el usuario puede añadir monto, concepto o referencia, además de descargarlo y compartirlo.",
+    "- Leer códigos QR con la cámara para llenar automáticamente los datos de la transferencia.",
+    "- Mostrar el nombre del beneficiario antes de confirmar, aunque puede aparecer parcialmente enmascarado. Si al revisarlo el usuario detecta un error, la app debe permitirle corregir el número.",
+    "La lógica es sencilla: si todos los bancos siguen el mismo camino, el usuario aprende una sola vez cómo pagar, comete menos errores y confía más en el medio digital. Para los comercios, un QR estándar significa poder cobrar a clientes de cualquier banco sin depender de una app particular.",
+    "## Qué prepara Chile",
+    "Según EbankingNews, que cita al Diario Financiero, la presidenta del Banco Central de Chile, Rossana Costa, anunció en el seminario ChilePay Conecta 2026 una actualización de las normas de pagos de bajo valor para masificar las transferencias inmediatas. Los lineamientos se publicarán próximamente en consulta pública.",
+    "La propuesta abordará reglas de gobernanza, acceso, interoperabilidad y seguridad, además de definiciones técnicas como los identificadores de cuentas, los alias y los estándares de códigos QR. Costa planteó que esta etapa debe estar guiada por el banco central, pero implementada por el sector privado. El mismo medio informa que el instituto emisor también trabaja, por etapas, en reglas para las stablecoins.",
+    "## Qué deja para Panamá",
+    "Panamá ya tiene piezas importantes de este rompecabezas. Yappy permite enviar dinero a personas y pagar a comercios con el número de celular, y su sitio oficial indica que puede usarse en varios bancos con el mismo número, que muestra la foto de perfil para ayudar a confirmar que el dinero va a la persona correcta y que permite pagar a comercios escaneando códigos QR. Por su parte, ACH Xpress, de Telered, permite transferencias inmediatas entre cuentas de distintos bancos las 24 horas, los 365 días del año, por un máximo de 5,000 dólares por transacción, en una lista de más de 20 entidades participantes.",
+    "Lo que muestran México y Chile es el siguiente paso: que la experiencia sea la misma sin importar el banco o la app, y que las reglas de identificación del beneficiario, de los QR y de seguridad sean comunes. Algunas preguntas útiles para el debate local:",
+    "- ¿Puede un comercio pequeño cobrar con un solo código QR a clientes de cualquier banco, sin importar el servicio que use cada uno?",
+    "- ¿Ve siempre el usuario el nombre de quien recibe antes de confirmar, en todos los canales de transferencia inmediata?",
+    "- ¿Son claros y comparables los límites, las comisiones y los pasos para reclamar un envío equivocado?",
+    "Mientras tanto, como usuario, hay hábitos que funcionan con cualquier sistema:",
+    "- Revise el nombre o la foto del destinatario antes de confirmar. Un número de celular mal escrito puede mandar el dinero a otra persona.",
+    "- Desconfíe de códigos QR pegados sobre otros o enviados por desconocidos. Antes de pagar, verifique en pantalla que el nombre corresponda al comercio.",
+    "- Consulte con su banco el límite diario de sus transferencias inmediatas y ajústelo a lo que realmente usa.",
+    "- Guarde el comprobante de cada pago y, si algo sale mal, llame de inmediato a su banco por sus canales oficiales.",
+    "La competencia entre medios de pago es sana, pero la confianza crece cuando pagar es igual de claro en todas partes. México fijó una fecha para lograrlo y Chile ya prepara sus reglas; para Panamá, son experiencias que vale la pena seguir de cerca."
+  ]
+}
