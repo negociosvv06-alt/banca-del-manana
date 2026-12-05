@@ -1,5 +1,85 @@
 [
   {
+    "id": "corea-transferencias-cripto-transfronterizas-banco-de-corea-2026-12-05",
+    "title": "Corea del Sur obliga a reportar al Banco de Corea cada transferencia cripto transfronteriza y registra a 26 plataformas",
+    "summary": "Desde el 3 de diciembre, las plataformas surcoreanas que gestionan transferencias de criptoactivos con el exterior deben registrarse ante el Ministerio de Economía y Finanzas y notificar cada operación al Banco de Corea, tras la entrada en vigor de cambios a la Ley de Transacciones en Divisas. El primer día quedaron registrados 26 proveedores, conectados a la red cambiaria del banco central mediante un enlace compartido de la asociación de exchanges DAXA. El Banco de Corea compartirá los registros con las autoridades tributarias, aduaneras, el supervisor financiero y la unidad de inteligencia financiera, de modo que los flujos cripto quedan en la misma base de datos que las remesas bancarias.",
+    "date": "2026-12-05",
+    "source": "Asia Fintech",
+    "url": "https://www.asiafintech.com/2026/12/05/korea-cross-border-crypto-transfers-bank-of-korea-reporting/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Corea del Sur",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "regulación",
+      "banco central",
+      "exchanges",
+      "remesas",
+      "prevención de lavado"
+    ]
+  },
+  {
+    "id": "gafilat-panama-ley-activos-virtuales-evaluacion-gafi-2026-12-04",
+    "title": "Gafilat advierte que demorar la ley de activos virtuales complicará la evaluación del GAFI a Panamá en 2027",
+    "summary": "Durante la plenaria del Gafilat celebrada en Ciudad de Panamá, su secretario ejecutivo, Esteban Fullín, señaló que cuanto más tarde el país en aprobar e implementar una regulación de activos virtuales, más difícil será demostrar su efectividad en la quinta ronda de evaluación del GAFI, que comenzará en agosto de 2027. Aclaró que esa carencia por sí sola no devolvería a Panamá a una lista de vigilancia, aunque podría sumarse a otros incumplimientos. Isabel Vecchio, secretaria técnica de la Comisión Nacional contra el Blanqueo de Capitales del MEF, informó que el Gobierno prepara un proyecto de ley basado en la recomendación 15 del GAFI para supervisar a los proveedores de servicios de activos virtuales.",
+    "date": "2026-12-04",
+    "source": "La República · Panamá",
+    "url": "https://larepublicapanama.com/nota/gafilat-advierte-que-demorar-la-ley-de-activos-virtuales-complicara-la-evaluacion-del-gafi",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Panamá",
+    "lang": "es",
+    "banks": [],
+    "tags": [
+      "Panamá",
+      "regulación",
+      "GAFI",
+      "prevención de lavado",
+      "banca"
+    ]
+  },
+  {
+    "id": "democratas-occ-world-liberty-carta-bancaria-2026-12-04",
+    "title": "Demócratas de la Cámara piden a la OCC pausar o negar la carta bancaria de World Liberty Financial tras la caída de su token y el desanclaje de USD1",
+    "summary": "Cuatro representantes demócratas, encabezados por Sam Liccardo, enviaron una carta al contralor de la Moneda, Jonathan Gould, y al presidente de la CFTC, Michael Selig, en la que solicitan investigar la fuerte caída del token WLFI y el desanclaje de la stablecoin USD1 ocurridos a finales de noviembre. Piden además que la OCC suspenda o niegue la aprobación final del banco fiduciario nacional que World Liberty Financial obtuvo de forma preliminar y condicionada en agosto. La carta plantea dudas sobre el reembolso a la par para pequeños tenedores y sobre los vínculos de la familia Trump con la empresa.",
+    "date": "2026-12-04",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "stablecoins",
+      "regulación",
+      "OCC",
+      "licencias bancarias",
+      "banca"
+    ]
+  },
+  {
+    "id": "sifma-isda-fia-fed-capital-stablecoins-2026-12-04",
+    "title": "SIFMA, ISDA y FIA piden a la Fed que el capital exigido a los bancos por stablecoins refleje sus reservas",
+    "summary": "En una carta conjunta presentada a la Reserva Federal dentro de la implementación de la Ley GENIUS, las asociaciones SIFMA, ISDA y FIA solicitaron un enfoque de transparencia (look-through) para ponderar el riesgo de las stablecoins de pago reguladas según los activos de reserva que las respaldan, en lugar de tratarlas como una exposición corporativa genérica. También piden que esas stablecoins se acepten como colateral para márgenes y que los activos tokenizados reciban el mismo tratamiento de capital que sus equivalentes tradicionales. El Bank Policy Institute y el IIF enviaron cartas similares cuestionando la ponderación por defecto de 100 %.",
+    "date": "2026-12-04",
+    "source": "Crypto Briefing",
+    "url": "https://cryptobriefing.com/sifma-fed-stablecoin-capital-requirements/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "stablecoins",
+      "Fed",
+      "capital bancario",
+      "tokenización",
+      "banca"
+    ]
+  },
+  {
     "id": "cbn-nigeria-reglas-activos-virtuales-stablecoins-2026-12-04",
     "title": "El Banco Central de Nigeria emite reglas de licencia para proveedores de activos virtuales y prohíbe las stablecoins algorítmicas",
     "summary": "El Banco Central de Nigeria (CBN) publicó su reglamento para las operaciones con activos virtuales que no son valores, con vigencia inmediata y un plazo de 180 días para que las empresas existentes soliciten licencia. Los emisores de stablecoins deberán respaldar por completo sus tokens y mantener un colchón adicional de al menos 2 %, con un mínimo de 40 % de las reservas en efectivo o activos muy líquidos. Se prohíben las stablecoins algorítmicas y las que no ofrezcan derecho exigible de reembolso, y se fijan capitales mínimos más altos para las respaldadas en moneda extranjera que para las respaldadas en nairas. Exchanges, custodios y proveedores de pagos con cripto también tendrán requisitos de capital.",
@@ -17,6 +97,29 @@
       "banco central",
       "licencias",
       "custodia"
+    ]
+  },
+  {
+    "id": "coutts-franklin-templeton-depositos-tokenizados-fondo-monetario-2026-12-03",
+    "title": "Coutts usa depósitos tokenizados para suscribir un fondo monetario tokenizado de Franklin Templeton en una prueba pionera en Reino Unido",
+    "summary": "La banca privada Coutts, del grupo NatWest, completó la primera operación en Reino Unido con un fondo del mercado monetario tokenizado de Franklin Templeton, utilizando sus propios depósitos bancarios tokenizados para suscribirlo en una blockchain pública. La prueba de concepto se realizó con la plataforma Benji de Franklin Templeton y el apoyo de Archax, y buscó comprobar si el traslado entre depósitos e inversiones puede hacerse más rápido que los varios días hábiles habituales. Coutts indicó que la experiencia orientará el desarrollo de su estrategia de activos digitales.",
+    "date": "2026-12-03",
+    "source": "Franklin Templeton",
+    "url": "https://www.franklintempleton.co.uk/press-releases/news-room/2026/coutts-and-franklin-templeton-complete-innovative-tokenised-money-market-investment-using-tokenised-deposits",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Reino Unido",
+    "lang": "en",
+    "banks": [
+      "Coutts",
+      "NatWest"
+    ],
+    "tags": [
+      "tokenización",
+      "depósitos tokenizados",
+      "fondos",
+      "banca privada",
+      "banca"
     ]
   },
   {
@@ -202,6 +305,49 @@
       "DeFi",
       "regulación",
       "Unión Europea"
+    ]
+  },
+  {
+    "id": "banco-de-ghana-piloto-cbdc-minorista-giesecke-devrient-2026-12-02",
+    "title": "El Banco de Ghana pilotará una moneda digital de banco central minorista con Giesecke+Devrient",
+    "summary": "El Banco de Ghana anunció una alianza con la empresa alemana Giesecke+Devrient para probar una moneda digital de banco central de uso general. G+D aportará la tecnología y adaptará la solución a las necesidades del país, y el piloto se probará con bancos, proveedores de servicios de pago, comercios y consumidores, entre otros participantes.",
+    "date": "2026-12-02",
+    "source": "Bank of Ghana",
+    "url": "https://www.bog.gov.gh/news/press-release-bank-of-ghana-partners-with-gieseckedevrient-to-pilot-first-general-purpose-central-bank-digital-currency-in-africa/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Ghana",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "CBDC",
+      "banco central",
+      "pagos",
+      "banca"
+    ]
+  },
+  {
+    "id": "bankchain-alliance-134-bancos-depositos-tokenizados-2026-12-02",
+    "title": "BankChain Alliance suma 134 bancos estadounidenses para su red de depósitos tokenizados y stablecoins prevista para 2027",
+    "summary": "La BankChain Alliance, iniciativa respaldada por asociaciones bancarias de 45 estados de EE. UU., informó que 134 bancos se unieron en las ocho semanas posteriores a la apertura de su membresía. La red busca ofrecer depósitos tokenizados, stablecoins y liquidación automatizada sobre una infraestructura compartida y gobernada por la propia industria, sin depender de un único proveedor tecnológico. La mayoría de los miembros son bancos comunitarios, aunque también figuran entidades mayores como Zions Bancorporation, SoFi Bank y First National Bank of Omaha.",
+    "date": "2026-12-02",
+    "source": "Ledger Insights",
+    "url": "https://www.ledgerinsights.com/bankchain-alliance-signs-up-134-banks-for-tokenized-deposits-stablecoins/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [
+      "Zions Bancorporation",
+      "SoFi Bank",
+      "First National Bank of Omaha"
+    ],
+    "tags": [
+      "depósitos tokenizados",
+      "stablecoins",
+      "bancos comunitarios",
+      "infraestructura",
+      "banca"
     ]
   },
   {
