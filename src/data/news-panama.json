@@ -1,5 +1,27 @@
 [
   {
+    "id": "nexo-credito-agro-banca-oficial-privada-2026-12",
+    "title": "El crédito agropecuario de la banca oficial cae 8.1 % en 2026 mientras el de la banca privada sube 8.7 %",
+    "summary": "Un análisis de Nexo con datos de la SBP indica que el saldo de crédito al agro de la banca oficial (Banco Nacional y Caja de Ahorros) bajó a USD 588.5 millones a octubre, 8.1 % menos que en diciembre, mientras el de la banca privada subió 8.7 %, a USD 1,437.1 millones, con el alza concentrada desde julio. La participación oficial pasó de 32.6 % a 29.1 %, los préstamos nuevos al agro no crecieron y la morosidad del sector subió a 5.7 %, la segunda más alta tras construcción.",
+    "date": "2026-12-05",
+    "source": "Nexo",
+    "url": "https://nexo.la/credito-agropecuario-banca-estatal-privada/",
+    "category": "credito",
+    "type": "noticia",
+    "country": "Panamá",
+    "lang": "es",
+    "banks": [
+      "banco-nacional",
+      "caja-de-ahorros"
+    ],
+    "tags": [
+      "crédito agropecuario",
+      "banca oficial",
+      "SBP",
+      "morosidad"
+    ]
+  },
+  {
     "id": "fitch-panama-bb-mas-estable-2026-12",
     "title": "Fitch ratifica la calificación soberana de Panamá en 'BB+' con perspectiva estable, aún fuera del grado de inversión",
     "summary": "Fitch Ratings afirmó el 4 de diciembre la calificación de largo plazo de Panamá en 'BB+' con perspectiva estable y mantuvo el techo país en 'A+'. La agencia destaca el alto PIB per cápita, la estabilidad que aporta la dolarización y el peso del Canal y la logística, y proyecta un crecimiento de 5.2 % en 2026, pero señala como debilidades la estrecha base de ingresos fiscales, la alta carga de intereses y la rigidez del gasto. La evaluación fue emitida sin solicitud del Gobierno, que no renovó su contrato con la calificadora.",

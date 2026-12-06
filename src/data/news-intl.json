@@ -1,23 +1,83 @@
 {
- "lastRun": "2026-12-05T13:04:31.423Z",
+ "lastRun": "2026-12-06T13:04:32.338Z",
  "sources": {
   "fed": {
    "ok": true,
-   "fetchedAt": "2026-12-05T13:04:31.423Z",
+   "fetchedAt": "2026-12-06T13:04:32.338Z",
    "count": 12
   },
   "ecb": {
    "ok": true,
-   "fetchedAt": "2026-12-05T13:04:31.423Z",
+   "fetchedAt": "2026-12-06T13:04:32.338Z",
    "count": 12
   },
   "bis": {
    "ok": true,
-   "fetchedAt": "2026-12-05T13:04:31.423Z",
+   "fetchedAt": "2026-12-06T13:04:32.338Z",
    "count": 4
   }
  },
  "items": [
+  {
+   "id": "rbi-india-repo-6-2026-12",
+   "title": "El Banco de la Reserva de la India sube su tasa repo 50 puntos básicos, hasta 6 %",
+   "summary": "El Comité de Política Monetaria del RBI elevó el 4 de diciembre la tasa repo de 5,5 % a 6,0 % y mantuvo su postura de «endurecimiento calibrado». El gobernador Sanjay Malhotra explicó que la inflación general superó el techo de tolerancia de 6 % y que las presiones son cada vez más amplias, impulsadas por alimentos y combustibles; el banco central elevó su previsión de crecimiento del PIB para el año fiscal 2026-27 a 7,5 %.",
+   "date": "2026-12-04",
+   "source": "Reserve Bank of India",
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64117",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "India",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "RBI",
+    "India",
+    "política monetaria",
+    "tasas de interés"
+   ],
+   "manual": true
+  },
+  {
+   "id": "bsp-filipinas-posible-alza-diciembre-2026-12",
+   "title": "El gobernador del banco central de Filipinas no descarta otra subida de tasas antes de fin de año",
+   "summary": "Según Reuters, Eli Remolona afirmó el sábado 5 de diciembre que el BSP aún podría subir su tasa este año si la inflación supera lo previsto, y que la política monetaria da cada vez más peso a la inflación subyacente. La inflación anual bajó a 7,4 % en noviembre desde 7,8 % en octubre; el banco acumula 125 puntos básicos de alzas desde abril y su última reunión del año será el 17 de diciembre.",
+   "date": "2026-12-05",
+   "source": "Lianhe Zaobao (Reuters)",
+   "url": "https://www.zaobao.com.sg/en/news/sea/philippine-central-bank-chief-says-another-rate-hike-still-possible-year",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Filipinas",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "BSP",
+    "Filipinas",
+    "inflación",
+    "política monetaria"
+   ],
+   "manual": true
+  },
+  {
+   "id": "pboc-xuan-demanda-interna-2026-12",
+   "title": "El Banco Popular de China anticipa más impulso a la demanda interna en el 15.º plan quinquenal",
+   "summary": "El vicegobernador del PBoC, Xuan Changneng, dijo el 5 de diciembre en la conferencia anual del Centro del FMI en Shanghái que China ampliará la demanda interna e integrará la inversión en capital físico y humano durante el próximo plan quinquenal. Añadió que corregir los desequilibrios globales exige reformas estructurales tanto de países deficitarios como superavitarios y una reforma del sistema monetario internacional, según recogió Reuters.",
+   "date": "2026-12-05",
+   "source": "Devdiscourse (Reuters)",
+   "url": "https://www.devdiscourse.com/article/international/4017053-china-central-bank-official-says-china-will-further-expand-domestic-demand",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "China",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "PBoC",
+    "China",
+    "demanda interna",
+    "FMI"
+   ],
+   "manual": true
+  },
   {
    "id": "ecb-fjAyYTVjZmM4OTQuZW4ucGRm",
    "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
