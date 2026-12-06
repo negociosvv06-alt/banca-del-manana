@@ -1,0 +1,53 @@
+{
+  "id": "segunda-cuenta-bancaria-plan-respaldo-caida-ciberataque-panama-2026-12-06",
+  "section": "educacion",
+  "type": "educativo",
+  "title": "Un ministro británico recomienda tener una segunda cuenta bancaria por si un ciberataque o una caída deja fuera a su banco: cuándo tiene sentido, los errores que la vuelven inútil y cómo armar su propio plan de respaldo en Panamá sin pagar comisiones de más",
+  "date": "2026-12-06",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "BBC News – Open second bank account in case of cyber shutdown, Britons told",
+      "url": "https://www.bbc.com/news/articles/c9j3k88vmek7o",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "The Guardian – Britons should open two bank accounts in case of AI cyber-attacks, says minister",
+      "url": "https://www.theguardian.com/money/2026/dec/02/britons-open-two-bank-accounts-ai-cyber-attacks",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "CBC News – Canada's big banks say they're boosting cyber defences as AI hacking risk rises",
+      "url": "https://www.cbc.ca/news/business/banks-ai-hacking-9.7448487",
+      "date": "2026-12-05"
+    }
+  ],
+  "body": [
+    "¿Qué haría si mañana abre la aplicación de su banco y no funciona, la tarjeta es rechazada en el supermercado y el cajero no le da efectivo? No es una pregunta para asustar. Esta semana, en el Reino Unido, el ministro de Inteligencia Artificial, Kanishka Narayan, sugirió que las personas consideren tener una segunda cuenta bancaria para estar mejor preparadas ante un ciberataque o una falla tecnológica. La idea abrió una conversación útil también para Panamá.",
+    "## Qué se dijo y en qué contexto",
+    "Según la BBC, Narayan dijo: «Personalmente tengo dos cuentas bancarias y, para añadir un poco de resiliencia, creo que la gente podría considerar hacerlo también». Aclaró que los bancos británicos están entre las instituciones mejor protegidas del mundo, pero que cada persona debe asumir cierta responsabilidad para protegerse. También recomendó medidas básicas como actualizar el software rápido y usar la autenticación en dos pasos.",
+    "La oficina del primer ministro se distanció luego de esas palabras: su portavoz dijo que eran opiniones personales del ministro y no una guía oficial del Gobierno, según la misma BBC. Aun así, el consejo coincide con lo que dijo el mes pasado el director de la FCA, Nikhil Rathi, quien sugirió pensar si uno tiene más de una cuenta para poder sustituir a su proveedor si este falla.",
+    "El contexto pesa. The Guardian recuerda que en octubre una falla en los servicios en la nube de Google en el Reino Unido dejó a millones de clientes de bancos como Lloyds, HSBC y Revolut sin poder acceder a su dinero ni enviarlo. Y en Canadá, según CBC, los grandes bancos salieron esta semana a explicar cómo refuerzan sus defensas ante el aumento de ataques apoyados en inteligencia artificial.",
+    "## La aclaración importante: una caída no es perder su dinero",
+    "Una falla técnica o un ataque normalmente le impide usar su dinero por horas o días; no significa que el dinero desaparezca. Lo que buscan estas recomendaciones es que usted pueda seguir pagando lo esencial, como comida, transporte o medicinas, mientras su banco principal se recupera.",
+    "## Los errores que vuelven inútil la segunda cuenta",
+    "Los expertos citados por la BBC y The Guardian coinciden en varios puntos que aplican en cualquier país:",
+    "- Que sea de otro grupo bancario. Dos marcas del mismo grupo suelen compartir sistemas, y una sola falla puede afectar a ambas.",
+    "- Que use otra red de tarjetas. Si una tarjeta es Visa, considere que la otra sea Mastercard, o viceversa.",
+    "- Que tenga dinero y esté activa. Una cuenta vacía o una tarjeta vencida no le sirve en una emergencia. Pruebe de vez en cuando que la tarjeta funciona.",
+    "- Que no le cueste más de lo que le protege. Revise cargos por manejo, saldo mínimo e inactividad antes de abrirla.",
+    "La organización de consumidores Which? sugirió además, según la BBC, tener una tarjeta de crédito reservada solo para emergencias y una pequeña cantidad de efectivo en casa.",
+    "## Cómo armar su plan de respaldo en Panamá",
+    "No todo el mundo necesita abrir otra cuenta. Lo importante es no depender de un solo canal. Algunas ideas prácticas:",
+    "- Haga un inventario. Anote qué cuentas, tarjetas y billeteras tiene, con qué banco y qué red usa cada una. Muchas personas ya tienen una cuenta de ahorro en un banco y la de planilla en otro sin haberlo pensado como respaldo.",
+    "- Diversifique medios de pago. Si casi todo lo hace por una sola app, tenga al menos una alternativa de otro banco o una tarjeta de otra red. Recuerde que servicios como Yappy dependen del banco y de la cuenta a la que estén vinculados.",
+    "- Guarde algo de efectivo. Lo suficiente para uno o dos días de gastos básicos, guardado con discreción.",
+    "- Tenga a mano los números oficiales. Anote el número de atención de cada banco en un lugar fuera del celular.",
+    "- Programe con margen. En diciembre hay feriados y horarios especiales; no deje pagos importantes para el último día.",
+    "- Proteja sus accesos. Active la autenticación en dos pasos, actualice la app y el sistema del celular, y use claves distintas para cada banco.",
+    "## Ojo con los estafadores",
+    "Cada vez que hay una falla o una noticia sobre ciberataques, aparecen mensajes falsos que dicen ser del banco y piden «verificar su cuenta», «mover su dinero a una cuenta segura» o dictar un código. Ningún banco le pedirá su PIN, contraseña ni los códigos que recibe por SMS. Si recibe una llamada así, cuelgue y comuníquese usted al número oficial. Si tiene un reclamo con su banco, puede acudir a la Superintendencia de Bancos de Panamá a través de su servicio de atención al cliente bancario.",
+    "Una segunda cuenta no es una obligación ni una solución mágica. Es una forma de no poner todos los huevos en la misma canasta. Y, como todo plan de emergencia, sirve solo si se prepara antes de necesitarlo."
+  ]
+}

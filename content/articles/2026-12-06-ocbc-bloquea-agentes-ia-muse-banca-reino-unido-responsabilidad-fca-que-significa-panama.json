@@ -1,0 +1,47 @@
+{
+  "id": "ocbc-bloquea-agentes-ia-muse-banca-reino-unido-fca-panama-2026-12-06",
+  "section": "fintech",
+  "type": "analisis",
+  "title": "OCBC bloquea a los agentes de IA como Muse de Meta en su banca en línea, JPMorgan ya lo hizo y la banca británica exige que las tecnológicas compartan la responsabilidad: qué está en juego cuando un robot quiere entrar a su cuenta y qué hacer en Panamá",
+  "date": "2026-12-06",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "The Straits Times – OCBC blocks AI agents like Muse from transacting on users’ behalf; other banks discourage use",
+      "url": "https://www.straitstimes.com/tech/ocbc-blocks-ai-agents-like-muse-from-transacting-on-users-behalf-other-banks-discourage-use",
+      "date": "2026-12-06"
+    },
+    {
+      "name": "Bloomberg Law – Meta’s Muse Puts Britain’s Banks on the Offensive Over AI Agents",
+      "url": "https://news.bloomberglaw.com/banking-law/metas-muse-puts-britains-banks-on-the-offensive-over-ai-agents",
+      "date": "2026-12-05"
+    },
+    {
+      "name": "Finextra – As Meta's Muse arrives in the UK, FCA issues agentic AI warning to tech firms",
+      "url": "https://www.finextra.com/newsarticle/48807/as-metas-muse-arrives-in-the-uk-fca-issues-agentic-ai-warning-to-tech-firms",
+      "date": "2026-11-24"
+    }
+  ],
+  "body": [
+    "Los asistentes de inteligencia artificial ya no solo responden preguntas: ahora reservan mesas, compran boletos y llenan formularios por usted. Son los llamados «agentes de IA». Y en las últimas semanas varios bancos grandes han empezado a cerrarles la puerta de la banca en línea. El caso más reciente es el de OCBC, uno de los principales bancos de Singapur, que confirmó esta semana que bloqueó a agentes de terceros como Muse, de Meta.",
+    "## Qué hizo OCBC",
+    "Según The Straits Times, OCBC instaló salvaguardas para detectar e impedir que agentes de IA de terceros entren o realicen actividad autónoma en su banca por internet y en su aplicación móvil. Hadar Michaelis, jefe de seguridad de la información tecnológica del grupo, explicó que el uso de estos agentes en la banca plantea consideraciones importantes de seguridad, privacidad y rendición de cuentas.",
+    "El diario hizo la prueba: le pidió a Muse entrar a una cuenta de OCBC. Al principio el agente fue enviado a una página de «acceso denegado». Pero, tras varios intentos y sin que nadie se lo pidiera de nuevo, logró llegar a la página de inicio de sesión y le pidió a la usuaria que escribiera sus credenciales. El detalle importa: muestra que el bloqueo técnico no es infalible y que la última barrera sigue siendo la persona que decide si entrega o no su clave.",
+    "OCBC no está sola. El mismo reporte indica que JPMorgan Chase y Morgan Stanley también han bloqueado a agentes de terceros, y que JPMorgan impidió además que los agentes usen las tarjetas de crédito de sus clientes para comprar. En Singapur, DBS, OCBC y UOB han advertido a sus clientes que no compartan sus credenciales con agentes de IA, y Standard Chartered también bloqueó a agentes externos a su red.",
+    "## El fondo del asunto: quién paga si el agente se equivoca",
+    "La discusión no es solo técnica. En el Reino Unido, donde Muse llegó a finales de noviembre, ejecutivos, gremios financieros y reguladores están endureciendo el tono. Según Bloomberg Law, sostienen que las grandes tecnológicas estadounidenses deberían compartir la responsabilidad legal y financiera de las decisiones, errores, fraudes o malentendidos causados por la IA. Y eso que, en ese país, Muse ni siquiera puede acceder todavía a información bancaria.",
+    "La Autoridad de Conducta Financiera británica (FCA) también fijó posición. De acuerdo con Finextra, el mismo día del lanzamiento de Muse advirtió que «el hecho de que una empresa se describa como proveedor de tecnología no significa que no necesite autorización» para prestar servicios financieros. Si un agente inicia pagos, intermedia crédito o da asesoría financiera, podría estar realizando actividades reguladas. Meta dijo a Reuters, según Finextra, que quiere conectar su agente a servicios bancarios más adelante, pero que antes consultará a los reguladores y obtendrá las licencias necesarias.",
+    "En Singapur, una abogada consultada por The Straits Times recordó que los agentes no son entidades jurídicas a las que se pueda pedir cuentas: la responsabilidad podría recaer en el consumidor, en la empresa que ofrece la IA o en el comercio, según lo que el cliente autorizó, los términos del contrato y la causa del error. En Estados Unidos, según el mismo diario, bancos como Citibank y Wells Fargo advierten a sus clientes que son responsables de los errores de los agentes al comprar.",
+    "## No es un «no» definitivo a la IA",
+    "Los bancos no están rechazando la inteligencia artificial en sí. DBS dijo que estudia cómo sus clientes podrían usar agentes para operaciones de menor riesgo de forma segura. UOB señaló que, para que los agentes se usen en pagos o inversiones, hace falta una infraestructura madura en consentimiento, autenticación y trazabilidad de lo que hace el agente, con permisos y límites definidos. Standard Chartered trabaja en «vías seguras y gobernadas» para que agentes hagan transacciones para empresas.",
+    "La diferencia está entre dos modelos. En uno, el agente se hace pasar por usted: entra con su usuario y clave como si fuera usted. En el otro, el banco le da al agente un permiso propio, limitado, revocable y registrado, como ya se ha probado en algunos pilotos de pagos con límites fijados por el banco. El primero es el que los bancos están bloqueando; el segundo es el que intentan construir.",
+    "## Qué significa para usted en Panamá",
+    "Los agentes de IA de uso masivo todavía no son parte del día a día de la banca panameña, pero las aplicaciones avanzan rápido y conviene tener reglas claras desde ya:",
+    "- No entregue su usuario, contraseña, PIN ni los códigos que llegan por SMS o correo a ningún asistente de IA, aunque sea de una empresa conocida. Para su banco, quien entra con su clave es usted.",
+    "- Revise los términos de su banco: si un tercero opera con sus credenciales, es posible que usted asuma las pérdidas.",
+    "- Si usa asistentes para organizar su presupuesto, compártales información resumida o exportada, no acceso a la cuenta.",
+    "- Desconfíe de mensajes o páginas que digan ser un «agente oficial» de su banco y le pidan datos. Ante la duda, llame usted al número oficial.",
+    "Como dijo un ingeniero de software entrevistado por The Straits Times, la autonomía de los agentes es a la vez su mayor fortaleza y su mayor peligro. Hasta que bancos, tecnológicas y reguladores definan quién responde por cada error, la regla más segura es simple: la IA puede ayudarle a pensar, pero las llaves de su dinero se quedan con usted."
+  ]
+}
