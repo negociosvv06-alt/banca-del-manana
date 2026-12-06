@@ -1,5 +1,143 @@
 [
   {
+    "id": "ncua-envia-casa-blanca-regla-final-stablecoins-cooperativas-genius-2026-12-06",
+    "title": "La NCUA envía a la Casa Blanca su regla final sobre emisores de stablecoins vinculados a cooperativas de crédito",
+    "summary": "El regulador de las cooperativas de crédito de EE. UU. remitió a la Oficina de Información y Asuntos Regulatorios (OIRA) su regla final de implementación de la Ley GENIUS, recibida el 4 de diciembre y clasificada como económicamente significativa. La norma fija requisitos operativos, de reservas, redención y gestión de riesgos para emisores de stablecoins de pago que sean subsidiarias de cooperativas aseguradas; las cooperativas no pueden emitir directamente y las stablecoins no tendrán seguro federal. Queda pendiente otra propuesta de la NCUA sobre licencias de emisores, a semanas de la entrada en vigor de la ley el 18 de enero de 2027.",
+    "date": "2026-12-06",
+    "source": "CU Today",
+    "url": "https://www.cutoday.info/Fresh-Today/NCUA-Sends-Stablecoin-Rule-To-White-House-As-GENIUS-Act-Deadline-Nears",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "banca",
+      "stablecoins",
+      "GENIUS Act",
+      "regulación",
+      "cooperativas"
+    ]
+  },
+  {
+    "id": "corea-industria-global-preocupacion-tope-accionistas-stablecoins-bancarias-2026-12-06",
+    "title": "La industria cripto internacional advierte barreras de entrada en las reglas propuestas por Corea del Sur",
+    "summary": "Participantes extranjeros del sector cuestionan la propuesta de la Comisión de Servicios Financieros surcoreana que limita en general al 20 % la participación de los grandes accionistas en exchanges, con excepciones de hasta 34 %, y que deja la emisión de stablecoins en manos de consorcios liderados por bancos. Binance, dueña del 67,45 % de Streami, operadora del exchange Gopax, señaló que buscaría asesoría legal si la regla afecta su estructura accionarial. Según el diario, las medidas podrían dificultar el acceso al mercado y el cumplimiento para empresas e instituciones extranjeras.",
+    "date": "2026-12-06",
+    "source": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10960459",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Corea del Sur",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "banca",
+      "stablecoins",
+      "exchanges",
+      "regulación"
+    ]
+  },
+  {
+    "id": "corea-fsc-propone-100-por-ciento-billeteras-frias-plataformas-2026-12-06",
+    "title": "Corea del Sur propone que las plataformas cripto de bajo volumen guarden el 100 % de los activos de clientes en billeteras frías",
+    "summary": "La Comisión de Servicios Financieros (FSC) recomienda que los proveedores de servicios de criptoactivos de menor volumen mantengan la totalidad de los activos de clientes en almacenamiento desconectado, frente al mínimo actual de 80 %, ante los hackeos recurrentes a exchanges. La guía también pide bloquear el acceso de redes externas a los servidores internos y limitar a una vez al día los cambios en las direcciones de retiro autorizadas de los usuarios.",
+    "date": "2026-12-06",
+    "source": "TokenPost",
+    "url": "https://www.tokenpost.com/news/regulation/69675",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Corea del Sur",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "custodia",
+      "ciberseguridad",
+      "exchanges",
+      "regulación"
+    ]
+  },
+  {
+    "id": "grupo-bind-circle-usdc-institucional-bancos-argentina-2026-12-06",
+    "title": "Grupo BIND prepara el acceso institucional a USDC en Argentina en alianza con Circle",
+    "summary": "El grupo financiero argentino BIND desarrolla una plataforma para que empresas e instituciones elegibles usen USDC, la stablecoin de Circle, en pagos, gestión de tesorería y operaciones con activos digitales. El anuncio coincidió con la visita al país del CEO de Circle, Jeremy Allaire, quien anticipó inversiones, la contratación de un responsable local y acuerdos con bancos, fintech y empresas de pagos, además de participar en el debate sobre el futuro marco regulatorio.",
+    "date": "2026-12-06",
+    "source": "Crece Catamarca",
+    "url": "https://crececatamarca.com.ar/index.php/noticias-bloque-02/los-bancos-argentinos-se-preparan-para-operar-con-dolares-digitales-que-cambia-para-las-empresas",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Argentina",
+    "lang": "es",
+    "banks": [
+      "Grupo BIND"
+    ],
+    "tags": [
+      "banca",
+      "stablecoins",
+      "pagos",
+      "fintech"
+    ]
+  },
+  {
+    "id": "payward-kraken-aprobacion-condicional-occ-banco-fiduciario-nacional-2026-12-05",
+    "title": "La OCC aprueba de forma condicional el banco fiduciario nacional de Payward, matriz de Kraken",
+    "summary": "Payward, empresa matriz del exchange Kraken, informó que la Oficina del Contralor de la Moneda (OCC) de EE. UU. aprobó de manera condicional la constitución de Payward National Trust Company, un banco fiduciario nacional enfocado en la custodia de activos digitales para clientes institucionales e individuales. La entidad aún debe cumplir los requisitos pendientes de la OCC antes de abrir y no tiene fecha de lanzamiento. El Bank Policy Institute, que representa a grandes bancos, se había opuesto a la solicitud en una carta de junio.",
+    "date": "2026-12-05",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "banca",
+      "OCC",
+      "custodia",
+      "exchanges",
+      "licencias"
+    ]
+  },
+  {
+    "id": "okx-solicita-occ-banco-fiduciario-nacional-2026-12-05",
+    "title": "OKX solicita a la OCC una licencia de banco fiduciario nacional para custodiar activos digitales y dinero fiat",
+    "summary": "El exchange OKX presentó el 1 de diciembre ante la OCC la solicitud para crear OKX Trust Bank, N.A., una entidad de nueva creación con sede en Nueva York que custodiaría activos digitales y monedas tradicionales para clientes institucionales. Entre sus actividades previstas figuran staking, ejecución de operaciones, gestión de inversiones, servicios de colateral y liquidación fuera del exchange. La solicitud incluye un trámite interinstitucional sobre seguro de depósitos, y el excomisionado de la CFTC Brian Quintenz figura como presidente independiente propuesto de la junta.",
+    "date": "2026-12-05",
+    "source": "Crowdfund Insider",
+    "url": "https://www.crowdfundinsider.com/2026/12/327405-okx-proposes-trust-bank-for-digital-assets-fiat-currency-holdings/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "banca",
+      "OCC",
+      "custodia",
+      "exchanges",
+      "licencias"
+    ]
+  },
+  {
+    "id": "fidelity-solicita-etf-near-staking-distribuciones-efectivo-2026-12-05",
+    "title": "Fidelity solicita a la SEC un ETF de NEAR que repartiría en efectivo las recompensas de staking",
+    "summary": "Fidelity presentó el 4 de diciembre la documentación ante la SEC para un fondo cotizado que seguiría el precio de NEAR, con el ticker propuesto FNEA en Nasdaq. El fideicomiso podría hacer staking de hasta el 100 % de sus tokens y busca distribuir trimestralmente a los accionistas, en efectivo, las recompensas obtenidas, después de comisiones y gastos. La custodia estaría a cargo de BitGo Bank & Trust y Coinbase Custody. La gestora también avanza con un fondo de Hyperliquid; comisiones, fechas de lanzamiento y aprobación siguen pendientes.",
+    "date": "2026-12-05",
+    "source": "crypto.news",
+    "url": "https://crypto.news/fidelity-near-fund-staking-cash-payouts/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "ETF",
+      "SEC",
+      "custodia",
+      "staking"
+    ]
+  },
+  {
     "id": "corea-transferencias-cripto-transfronterizas-banco-de-corea-2026-12-05",
     "title": "Corea del Sur obliga a reportar al Banco de Corea cada transferencia cripto transfronteriza y registra a 26 plataformas",
     "summary": "Desde el 3 de diciembre, las plataformas surcoreanas que gestionan transferencias de criptoactivos con el exterior deben registrarse ante el Ministerio de Economía y Finanzas y notificar cada operación al Banco de Corea, tras la entrada en vigor de cambios a la Ley de Transacciones en Divisas. El primer día quedaron registrados 26 proveedores, conectados a la red cambiaria del banco central mediante un enlace compartido de la asociación de exchanges DAXA. El Banco de Corea compartirá los registros con las autoridades tributarias, aduaneras, el supervisor financiero y la unidad de inteligencia financiera, de modo que los flujos cripto quedan en la misma base de datos que las remesas bancarias.",
