@@ -1,0 +1,46 @@
+{
+  "id": "ipc-noviembre-inflacion-general-subyacente-como-leer-fed-bonos-panama-2026-12-07",
+  "section": "inversiones",
+  "type": "educativo",
+  "title": "El índice de precios al consumidor de noviembre sale el jueves 10, un día después de la decisión de la Fed: qué mide, en qué se diferencia la inflación general de la subyacente y por qué el bono a 10 años sigue cerca de 5 %",
+  "date": "2026-12-07",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "CNBC – Stock market next week: Outlook for Dec. 7-11, 2026",
+      "url": "https://www.cnbc.com/2026/12/04/stock-market-next-week-outlook-for-dec-7-11-2026.html",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "Reuters (vía Investing.com) – Fed interest rate outlook set to test US stocks' fragile rebound",
+      "url": "https://www.investing.com/news/economy-news/fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound-5069645",
+      "date": "2026-12-06"
+    }
+  ],
+  "body": [
+    "Esta semana trae los dos últimos grandes eventos del calendario económico de 2026 en Estados Unidos. El miércoles 9 la Reserva Federal (Fed) anuncia su decisión de tasas, y el jueves 10, a las 8:30 a. m. hora de Washington (la misma hora en Panamá en diciembre), se publica el índice de precios al consumidor (IPC) de noviembre. Ya explicamos cómo leer el gráfico de puntos de la Fed. Hoy nos enfocamos en el otro dato de la semana: qué es el IPC, cómo leerlo y por qué importa aunque llegue un día después de la decisión.",
+    "## Cómo llega el mercado",
+    "Según Reuters, los futuros sobre fondos federales indicaban el viernes una casi certeza de que la Fed subirá su tasa de referencia un cuarto de punto el miércoles, con una pequeña probabilidad de un alza mayor, de medio punto. La Fed subió en septiembre por primera vez en tres años y mantuvo la tasa en octubre en un rango de 3.75 % a 4 %. CNBC indica que, con el alza esperada, el rango objetivo quedaría entre 4.00 % y 4.25 %.",
+    "La razón de fondo es que la inflación se mantiene por encima de la meta de 2 % anual de la Fed. Reuters recuerda que el índice subyacente de gastos de consumo personal (PCE), la medida que más sigue la Fed, subió 3.3 % interanual en octubre. Sin embargo, el informe de empleo del viernes mostró una pérdida de puestos en noviembre, lo que, según economistas citados por Reuters, no impedirá el alza de esta semana, pero siembra dudas sobre cuánto más podría subir la Fed en 2027. CNBC señala que el consenso espera dos alzas adicionales de un cuarto de punto hasta junio de 2027.",
+    "## Qué mide el IPC",
+    "El IPC mide cómo cambian, de un periodo a otro, los precios de una canasta de bienes y servicios que compran los hogares: alimentos, vivienda, transporte, energía, salud y muchos otros. Se publica cada mes y suele leerse de dos formas:",
+    "- Variación mensual: cuánto cambiaron los precios frente al mes anterior. Es la cifra que más mueve a los mercados el día de la publicación.",
+    "- Variación interanual: cuánto cambiaron frente al mismo mes del año anterior. Es la mejor forma de ver la tendencia.",
+    "## General frente a subyacente",
+    "La inflación general incluye todo. La subyacente excluye alimentos y energía, que suelen tener precios muy volátiles por factores como el clima o el petróleo. Por eso, los bancos centrales y los analistas miran con especial atención la subyacente: da una idea más clara de si la inflación se está extendiendo de forma persistente en la economía.",
+    "Este mes la diferencia puede ser importante. Según CNBC, el consenso de FactSet espera que las presiones de precios se hayan moderado 0.1 % en noviembre, en parte porque los precios del petróleo bajan y el mercado de energía ya mira hacia un excedente de oferta en 2027. Si la caída viene sobre todo de la energía, la inflación general puede verse mejor que la subyacente. Por eso conviene leer las dos antes de sacar conclusiones.",
+    "## Por qué importa si llega después de la Fed",
+    "Reuters señala que el IPC llega demasiado tarde para cambiar la decisión del miércoles, pero que los mercados lo mirarán como uno de los últimos datos clave del año. La lógica es sencilla: la Fed decide sobre el futuro. Un IPC más bajo de lo esperado podría reforzar la idea de que habrá menos alzas en 2027. Uno más alto podría hacer lo contrario.",
+    "Eso se refleja en los bonos. CNBC indica que el rendimiento del bono del Tesoro a 10 años estaba en 5.01 %, y que se espera que siga elevado por un déficit fiscal en expansión y por la inversión en inteligencia artificial, que en conjunto han puesto un piso a las tasas. Recuerde la regla básica: cuando los rendimientos suben, los precios de los bonos ya emitidos bajan, y viceversa.",
+    "## Otros datos de la semana",
+    "- Acciones: según Reuters, el S&P 500 cerró el viernes alrededor de 7 % por debajo de su máximo del 6 de octubre, aunque acumula una ganancia de cerca de 7 % en el año.",
+    "- Resultados: Broadcom, uno de los grandes fabricantes de semiconductores, reporta el miércoles, y sus cifras pondrán a prueba el ánimo sobre la inteligencia artificial.",
+    "- Estacionalidad: según el Stock Trader's Almanac citado por Reuters, desde 1950 diciembre ha sido el tercer mejor mes para el S&P 500, con una ganancia promedio de 1.4 %. Es un promedio histórico, no una garantía para este año.",
+    "- Calendario de la Fed: CNBC informa que en 2027 la Fed tendrá siete reuniones de política monetaria, en lugar de ocho.",
+    "## Qué significa para Panamá",
+    "Panamá usa el dólar y no tiene política monetaria propia, así que lo que pase con la inflación y las tasas en Estados Unidos llega aquí de forma indirecta: en el costo de financiamiento, en las tasas de algunos préstamos y depósitos, y en el valor de los bonos y fondos en dólares que muchos inversionistas panameños tienen en sus carteras.",
+    "Para el inversionista de largo plazo, la recomendación es no reaccionar a un solo dato. Mire la inflación general y la subyacente, compare con lo que esperaba el mercado y observe la tendencia de varios meses. Y revise si su cartera está diversificada y si el plazo de sus inversiones coincide con sus objetivos.",
+    "Descargo: este artículo es educativo e informativo y no constituye una recomendación de inversión ni una oferta de compra o venta de valores. Los rendimientos pasados no garantizan resultados futuros. Antes de invertir, evalúe su perfil de riesgo y consulte a un asesor autorizado por la Superintendencia del Mercado de Valores (SMV)."
+  ]
+}

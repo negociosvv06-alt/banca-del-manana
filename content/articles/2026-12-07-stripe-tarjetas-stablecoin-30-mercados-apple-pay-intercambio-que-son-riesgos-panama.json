@@ -1,0 +1,57 @@
+{
+  "id": "stripe-tarjetas-stablecoin-gestionadas-intercambio-panama-2026-12-07",
+  "section": "pagos",
+  "type": "analisis",
+  "title": "Stripe lanza tarjetas que gastan directamente desde saldos en stablecoins en más de 30 mercados, con Apple Pay y Google Pay: cómo funcionan, por qué regala la comisión de intercambio y qué debe preguntarse en Panamá antes de usar una",
+  "date": "2026-12-07",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "Stripe – Launch global cards faster with Stripe's managed stablecoin card program",
+      "url": "https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "Finextra – Stripe launches managed stablecoin card programme",
+      "url": "https://www.finextra.com/newsarticle/48851/stripe-launches-managed-stablecoin-card-programme",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "Invest Times – Stripe gives away interchange to win a stablecoin card market it has so far missed",
+      "url": "https://www.investtimes.com/article/stripe-managed-stablecoin-cards-interchange",
+      "date": "2026-12-05"
+    },
+    {
+      "name": "Panamá Banking News – Reforma a la Ley del Mercado de Valores incluiría tokenización, blockchain y crowdfunding, prevé la SMV",
+      "url": "https://panamabankingnews.com/economia/reforma-a-la-ley-del-mercado-de-valores-incluiria-tokenizacion-blockchain-y-crowdfunding-preve-la-smv/",
+      "date": "2026-12-04"
+    }
+  ],
+  "body": [
+    "Las stablecoins, o monedas estables, son tokens digitales diseñados para mantener un valor fijo, casi siempre de un dólar. Se mueven por redes blockchain y se usan cada vez más para enviar dinero. Pero tienen un problema práctico: casi ningún comercio las acepta. Stripe, una de las mayores empresas de procesamiento de pagos del mundo, anunció el 2 de diciembre un servicio que busca resolverlo con algo muy conocido: una tarjeta.",
+    "## Qué anunció Stripe",
+    "Según el anuncio oficial, Stripe ofrece ahora un «programa gestionado de tarjetas stablecoin». Permite que neobancos, billeteras y plataformas den a sus clientes tarjetas virtuales con su propia marca, vinculadas al saldo en stablecoins que esos clientes ya tienen o ganan dentro de la plataforma.",
+    "Stripe explica el problema que quiere resolver. Hoy, para gastar stablecoins, una persona suele tener que convertir su saldo a una moneda tradicional en una plataforma de cambio, transferir ese dinero a una cuenta bancaria y, solo entonces, pagar con débito o efectivo. Con la tarjeta, los fondos se convierten automáticamente a moneda tradicional en el momento de la compra, y se puede pagar donde se acepten tarjetas.",
+    "Los datos principales del anuncio, confirmados por Finextra:",
+    "- Las tarjetas sirven para compras cotidianas en más de 30 mercados, incluso a través de Apple Pay y Google Pay.",
+    "- La empresa que emite las tarjetas se queda con el 100 % de la comisión de intercambio cobrada en las compras elegibles.",
+    "- Stripe se encarga de la verificación de identidad (conocida como KYC, «conozca a su cliente»), del procesamiento con su plataforma Issuing, de la conversión de moneda, de la liquidación con las redes de tarjetas, de la detección de fraude con su herramienta Radar y de la atención al tarjetahabiente en casos de tarjetas bloqueadas o perdidas, fraudes, quejas y disputas.",
+    "- Según Stripe, un negocio puede lanzar su programa en semanas. Entre los primeros usuarios menciona al neobanco Artisan Cash y a Contra, una plataforma para trabajadores independientes.",
+    "Stripe cita además que los pagos con stablecoins se duplicaron hasta unos 400,000 millones de dólares el año pasado.",
+    "## Por qué regala el intercambio",
+    "La comisión de intercambio es la que paga el banco del comercio al emisor de la tarjeta en cada compra. En muchos programas de tarjetas es la principal fuente de ingresos y se reparte entre el emisor, el administrador del programa y la marca. Que Stripe la ceda por completo llama la atención.",
+    "Un análisis de Invest Times del 5 de diciembre ofrece una explicación. Con datos del rastreador Paymentscan, el gasto con tarjetas vinculadas a stablecoins llegó a 1,480 millones de dólares en noviembre en 33 programas, 7 % más que en octubre. Pero Stripe aparece con apenas unos 2.5 millones, frente a unos 675 millones del emisor especializado Rain. El propio rastreador advierte que parte de las cifras son autodeclaradas y que la atribución por emisor es indicativa. Según ese análisis, Stripe estaría usando el intercambio como «carnada» para ganar clientes y monetizar después otros servicios, como la custodia de saldos y la tesorería. Es una lectura de un medio, no una explicación oficial de la empresa, y Stripe no ha publicado qué cobra por el servicio ni qué stablecoins respaldan las tarjetas.",
+    "## Lo que no cambia: sigue siendo una tarjeta",
+    "Para quien la usa, la experiencia se parece a la de cualquier tarjeta prepagada o de débito: se paga en el comercio, en línea o con el celular. La diferencia está detrás. El dinero no está en una cuenta bancaria tradicional, sino en un saldo en stablecoins dentro de una plataforma. Eso cambia preguntas importantes:",
+    "- ¿Quién custodia el saldo y qué pasa si la plataforma quiebra o congela la cuenta?",
+    "- ¿Qué tipo de cambio y qué cargos se aplican al convertir el saldo en cada compra?",
+    "- ¿Cómo funcionan los contracargos y las disputas si algo sale mal?",
+    "- ¿Qué regulador supervisa a la empresa en el país donde vive el usuario?",
+    "Invest Times recuerda que la regulación es dispareja. En Estados Unidos la Fed todavía define reglas de capital y reservas para stablecoins emitidas por bancos, mientras que Brasil prohibió desde el 1 de octubre que ciertos proveedores de cambio liquiden pagos transfronterizos con stablecoins. Para tarjetas que se usan en más de 30 mercados, esas diferencias importan.",
+    "## Qué significa para Panamá",
+    "Stripe no detalló en su anuncio cuáles son los más de 30 mercados, así que no está claro si Panamá está incluida. Aun así, el tema es relevante: muchos panameños que trabajan como independientes para clientes del exterior, o que reciben pagos en plataformas digitales, ven ofertas de tarjetas vinculadas a criptoactivos en redes sociales.",
+    "El marco local todavía está en construcción. Según Panamá Banking News, la Superintendencia del Mercado de Valores (SMV) reiteró en su Opinión No. 4-2025 que las criptomonedas no califican como valores bajo la ley vigente, por lo que su regulación escapa de su competencia, y señaló la necesidad de actualizar la ley. La reforma que prepara la SMV incluiría tokenización y blockchain, pero el borrador apenas volverá a consulta en 2027.",
+    "Mientras tanto, los pagos digitales locales, como Yappy, ACH Xpress o las tarjetas de débito y crédito de bancos supervisados por la Superintendencia de Bancos, operan dentro de un marco conocido, con canales de reclamo establecidos. Si decide probar una tarjeta vinculada a stablecoins, hágalo con montos pequeños, lea los términos completos, verifique quién emite la tarjeta y quién custodia los fondos, y nunca entregue claves, frases de recuperación ni códigos a nadie que lo contacte por mensaje. Este artículo es informativo y no constituye una recomendación de uso de ningún producto."
+  ]
+}

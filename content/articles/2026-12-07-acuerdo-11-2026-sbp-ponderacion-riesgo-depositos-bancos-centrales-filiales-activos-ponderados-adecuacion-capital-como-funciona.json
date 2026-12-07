@@ -1,0 +1,57 @@
+{
+  "id": "acuerdo-11-2026-sbp-ponderacion-riesgo-bancos-centrales-adecuacion-capital-2026-12-07",
+  "section": "avanzadas",
+  "type": "educativo",
+  "title": "La Superintendencia de Bancos cambia cuánto «pesan» los depósitos que las filiales de grupos panameños tienen en bancos centrales extranjeros: cómo funcionan los activos ponderados por riesgo, por qué el Acuerdo 11-2026 puede liberar capital y qué límites pone desde el 15 de marzo de 2027",
+  "date": "2026-12-07",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "Superintendencia de Bancos de Panamá – Acuerdo No. 11-2026 (13 de noviembre de 2026)",
+      "url": "https://www.superbancos.gob.pa/documentos/leyes_y_regulaciones/acuerdos/2026/Acuerdo_11-2026.pdf",
+      "date": "2026-11-13"
+    },
+    {
+      "name": "Superintendencia de Bancos de Panamá – Circular SBP-DR-CIRCULAR-2026-0122, emisión del Acuerdo No. 11-2026",
+      "url": "https://www.superbancos.gob.pa/documentos/leyes_y_regulaciones/circulares/2026/circular-2026-0122.pdf",
+      "date": "2026-11-25"
+    },
+    {
+      "name": "Nexo Capital – La Superintendencia de Bancos rebaja el riesgo asignado a depósitos de filiales en bancos centrales",
+      "url": "https://nexocapital.pa/articulo/sbp-acuerdo-11-2026-ponderacion-riesgo-bancos-centrales-subsidiarias",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "Superintendencia de Bancos de Panamá – Acuerdo No. 1-2015 (compilado), normas de adecuación de capital",
+      "url": "https://www.superbancos.gob.pa/documentos/leyes_y_regulaciones/acuerdos/2015/Compilado_Acuerdo_01-2015.pdf",
+      "date": "2026-12-07"
+    }
+  ],
+  "body": [
+    "La Gaceta Oficial N° 30666 del 3 de diciembre publicó una norma técnica de la Superintendencia de Bancos de Panamá (SBP) que pasó casi desapercibida, pero que toca el corazón de la regulación bancaria: cuánto capital debe tener un banco frente a los riesgos que asume. Se trata del Acuerdo No. 11-2026, del 13 de noviembre, que cambia la forma en que ciertos grupos bancarios panameños con filiales en el exterior ponderan los depósitos e instrumentos que esas filiales tienen en los bancos centrales de sus países. Para entenderlo, primero hay que entender una idea central de la banca: no todos los activos son igual de riesgosos.",
+    "## Activos ponderados por riesgo: la idea básica",
+    "Un banco presta y coloca el dinero de sus depositantes en distintos activos: préstamos hipotecarios, préstamos de consumo, bonos del Gobierno, depósitos en otros bancos. Si algunos de esos activos no se pagan, el banco debe absorber la pérdida con su propio capital, es decir, con el dinero de sus accionistas, no con el de los depositantes.",
+    "Como prestarle a un banco central no es lo mismo que darle un préstamo de consumo a una persona, la regulación asigna a cada tipo de activo una «ponderación», un porcentaje que refleja su riesgo. Un activo de 100 millones de dólares con ponderación de 10 % cuenta como 10 millones en el cálculo de riesgo; con 50 % cuenta como 50 millones. La suma de todos esos montos ajustados forma los activos ponderados por riesgo (APR).",
+    "Sobre esos APR se calculan los requisitos de capital. En Panamá, el Acuerdo 1-2015 de la SBP establece que los fondos de capital de un banco no pueden ser inferiores, en ningún momento, al 8 % de sus activos ponderados por riesgo; que el capital primario ordinario no puede ser inferior al 4.5 %, y que el capital primario no puede ser inferior al 6 %. Las ponderaciones se determinan según el Acuerdo 3-2016, que clasifica los activos en categorías.",
+    "La consecuencia práctica es directa: si baja la ponderación de un activo, bajan los APR y, con el mismo capital, el índice de adecuación sube. Eso le da al banco más holgura sobre los mínimos o más espacio para prestar.",
+    "## Qué dice el Acuerdo 11-2026",
+    "El acuerdo añade un artículo 2-A al Acuerdo 3-2016. Aplica a los grupos bancarios que consolidan sus operaciones en Panamá y que tienen subsidiarias bancarias en otros países, cuando esas filiales tienen exposiciones con el banco central de su país. Según el texto oficial, esos activos podrán clasificarse así:",
+    "- Depósitos a la vista en el banco central, en la moneda que ese banco central emite: categoría 2, con ponderación de 10 %.",
+    "- Depósitos a plazo e instrumentos del banco central en su propia moneda: categoría 3, con ponderación de 20 %.",
+    "- Depósitos a la vista, a plazo e instrumentos del banco central en dólares estadounidenses: categoría 5, con ponderación de 50 %.",
+    "Fíjese en la lógica: la exposición en la moneda que el propio banco central emite pondera menos que la exposición en dólares. El acuerdo no explica la razón, pero la lógica habitual es que un banco central siempre puede emitir su propia moneda, mientras que para pagar en dólares depende de sus reservas.",
+    "## Los tres límites",
+    "El acuerdo no es un cheque en blanco. Tiene tres parágrafos que acotan su uso:",
+    "1. Solo aplica a las propietarias de acciones bancarias que consoliden sus operaciones en Panamá, a nivel consolidado, según el perímetro de consolidación del artículo 12 del Acuerdo 1-2015.",
+    "2. Solo cuenta la exposición con el banco central de la misma jurisdicción donde está la filial. Una filial en un país no puede aplicar esta ponderación a depósitos en el banco central de otro país.",
+    "3. Las ponderaciones solo valen si la exposición está financiada en la misma divisa. Si la exposición en una moneda supera lo financiado en esa moneda, la diferencia pondera en la categoría 6, de mayor riesgo. Esta regla busca que el grupo no use la ponderación baja para asumir riesgo cambiario.",
+    "## Por qué importa",
+    "Los bancos que operan en varios países suelen mantener liquidez en los bancos centrales locales, ya sea por requisitos de encaje, para operar en los sistemas de pagos o como reserva. Según Nexo Capital, una ponderación menor sobre esa liquidez podría reducir los APR y liberar capital regulatorio, lo que suele traducirse en más margen para prestar o en más holgura sobre los mínimos de adecuación. El efecto concreto dependerá del volumen de esas exposiciones en cada grupo y de cuánto esté financiado en la misma moneda.",
+    "Hay que leerlo con equilibrio. Liberar capital no significa que el riesgo desaparezca. Significa que el regulador considera que ciertos activos, bajo ciertas condiciones, merecen un tratamiento más ajustado a su riesgo real. Los considerandos del acuerdo hablan de la evolución de la regulación prudencial y de las buenas prácticas bancarias. La condición de financiar en la misma divisa y el límite de jurisdicción son los contrapesos.",
+    "## Cuándo entra en vigor",
+    "Todavía no rige. Según el artículo 2 del acuerdo y la circular SBP-DR-CIRCULAR-2026-0122, enviada a los gerentes generales el 25 de noviembre, la norma entrará en vigor el 15 de marzo de 2027. Hasta entonces, los grupos siguen usando la clasificación actual.",
+    "Para el ahorrista o el cliente de un banco, este cambio no modifica sus cuentas ni sus préstamos. Pero ayuda a entender algo importante: la solidez de un banco no depende solo de cuánto presta, sino de cuánto capital tiene frente a los riesgos que asume. Al revisar los estados financieros de un banco o de un grupo financiero, el índice de adecuación de capital es uno de los indicadores más útiles para medir esa fortaleza.",
+    "Este artículo es educativo e informativo y no constituye asesoría legal, contable ni de inversión."
+  ]
+}
