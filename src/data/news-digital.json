@@ -1,5 +1,83 @@
 [
   {
+    "id": "lloyds-lanza-billetera-blockchain-depositos-tokenizados-fondos-monetarios-2026-12-07",
+    "title": "Lloyds lanza una billetera en blockchain pública para depósitos tokenizados y fondos monetarios tokenizados",
+    "summary": "Lloyds anunció una billetera privada de activos digitales en una blockchain pública para un grupo inicial de clientes corporativos e institucionales, con ampliación prevista para 2027. Los clientes pueden convertir depósitos de su cuenta en depósitos tokenizados y comprar o vender fondos del mercado monetario tokenizados con entrega y pago simultáneos. El banco se presenta como el primer prestamista británico con este servicio; días antes, Lloyds Bank, Bank of Scotland y Lloyds Bank Corporate Markets quedaron inscritos en el registro de criptoactivos de la FCA para fines de prevención de lavado.",
+    "date": "2026-12-07",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/business/2026-12-07-lloyds-launches-blockchain-wallet-for-tokenized-deposits-and-money-market-funds-450872",
+    "country": "Reino Unido",
+    "lang": "en",
+    "tags": [
+      "banca",
+      "tokenización",
+      "depósitos tokenizados",
+      "fondos monetarios"
+    ],
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": []
+  },
+  {
+    "id": "fca-banco-inglaterra-hoja-ruta-tokenizacion-18-iniciativas-2026-12-07",
+    "title": "La FCA y el Banco de Inglaterra publican una hoja de ruta de 18 iniciativas para tokenizar los mercados mayoristas",
+    "summary": "Los reguladores británicos presentaron un plan conjunto con 18 compromisos de la FCA, el Banco de Inglaterra y la PRA para la emisión, el uso y la liquidación de activos tokenizados. Prevé un régimen permanente para emitir y liquidar valores tokenizados hacia mediados de 2028 y la integración con dinero de banco central en 2028 mediante el Servicio de Sincronización del banco. También abordará el tratamiento prudencial, la salvaguarda, la resiliencia operativa y el uso como colateral; mientras tanto, las firmas pueden operar en el Digital Securities Sandbox, donde participan 18 empresas.",
+    "date": "2026-12-07",
+    "source": "Bank of England",
+    "url": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+    "country": "Reino Unido",
+    "lang": "en",
+    "tags": [
+      "banca",
+      "tokenización",
+      "regulación",
+      "banco central",
+      "FCA"
+    ],
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": []
+  },
+  {
+    "id": "clearstream-euroclear-red-europea-activos-digitales-eurobonos-2026-12-07",
+    "title": "Clearstream y Euroclear crearán una red europea abierta para activos digitales y tokenizados",
+    "summary": "Los dos grandes depositarios centrales de valores europeos anunciaron que desarrollarán conjuntamente una red basada en tecnología de registro distribuido para activos digitalmente nativos y tokenizados, sujeta a aprobaciones regulatorias. El primer caso de uso serán los eurobonos, un mercado de más de 16 billones de euros, y la primera fase apunta a operar en 2028. La red, alineada con la Unión de Ahorros e Inversiones de la UE, se plantea como un modelo abierto al que podrían sumarse otras plataformas e instituciones financieras en igualdad de condiciones.",
+    "date": "2026-12-07",
+    "source": "Clearstream",
+    "url": "https://www.clearstream.com/clearstream-en/newsroom/261207-5811666",
+    "country": "Unión Europea",
+    "lang": "en",
+    "tags": [
+      "tokenización",
+      "infraestructura de mercado",
+      "eurobonos",
+      "DLT"
+    ],
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": []
+  },
+  {
+    "id": "lch-completa-pilotos-colateral-tokenizado-dinero-banco-central-pontes-2026-12-07",
+    "title": "LCH completa pilotos de colateral tokenizado y de dinero de banco central tokenizado con grandes bancos",
+    "summary": "La cámara de compensación LCH, del grupo LSEG, completó tres pilotos fuera del horario habitual de liquidación. Con Euroclear, J.P. Morgan, NatWest y Standard Chartered entregaron bonos soberanos tokenizados que se mantuvieron durante la noche y luego se devolvieron; con la red de colateral tokenizado de Kinexys de J.P. Morgan se movieron bonos del Tesoro de EE. UU. tokenizados. En el tercero, LCH SA usó Pontes, la plataforma DLT del Eurosistema, vía Banque de France, para transferir dinero de banco central tokenizado con BNP Paribas.",
+    "date": "2026-12-07",
+    "source": "FX News Group",
+    "url": "https://fxnewsgroup.com/forex-news/institutional/lch-advances-tokenised-collateral-with-new-cash-and-non-cash-pilots/",
+    "country": "Reino Unido / Unión Europea",
+    "lang": "en",
+    "tags": [
+      "banca",
+      "tokenización",
+      "colateral",
+      "Pontes",
+      "dinero de banco central"
+    ],
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": []
+  },
+  {
     "id": "ncua-envia-casa-blanca-regla-final-stablecoins-cooperativas-genius-2026-12-06",
     "title": "La NCUA envía a la Casa Blanca su regla final sobre emisores de stablecoins vinculados a cooperativas de crédito",
     "summary": "El regulador de las cooperativas de crédito de EE. UU. remitió a la Oficina de Información y Asuntos Regulatorios (OIRA) su regla final de implementación de la Ley GENIUS, recibida el 4 de diciembre y clasificada como económicamente significativa. La norma fija requisitos operativos, de reservas, redención y gestión de riesgos para emisores de stablecoins de pago que sean subsidiarias de cooperativas aseguradas; las cooperativas no pueden emitir directamente y las stablecoins no tendrán seguro federal. Queda pendiente otra propuesta de la NCUA sobre licencias de emisores, a semanas de la entrada en vigor de la ley el 18 de enero de 2027.",
@@ -158,6 +236,45 @@
     ]
   },
   {
+    "id": "reuters-caida-cripto-improbable-desarme-tenencias-letras-tesoro-stablecoins-2026-12-04",
+    "title": "Analistas ven improbable que la caída cripto provoque una venta masiva de letras del Tesoro por emisores de stablecoins",
+    "summary": "Tras una semana de fuertes caídas en las criptomonedas, analistas consultados por Reuters consideran que un retroceso del sector difícilmente afectará al mercado de letras del Tesoro de EE. UU., que supera los 7 billones de dólares frente a unos 270.000 millones en stablecoins según el BIS. Advierten que el riesgo estaría en redenciones masivas que obliguen a un emisor a vender con rapidez, y señalan que en episodios de estrés los fondos suelen refugiarse en stablecoins en lugar de salir del ecosistema.",
+    "date": "2026-12-04",
+    "source": "Reuters (vía Investing.com)",
+    "url": "https://au.investing.com/news/economy-news/crypto-rout-unlikely-to-fuel-unwind-of-stablecoin-treasury-holdings-4814186",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "tags": [
+      "stablecoins",
+      "bonos del Tesoro",
+      "GENIUS Act",
+      "mercados"
+    ],
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": []
+  },
+  {
+    "id": "smv-panama-tokenizacion-reformas-ley-mercado-valores-bid-2026-12-04",
+    "title": "La SMV de Panamá prevé para febrero de 2027 el borrador de reforma bursátil, con la tokenización entre las principales peticiones",
+    "summary": "La superintendente del Mercado de Valores, Maruquel Murgas de González, informó que el borrador de reformas a la legislación bursátil de 1999, elaborado con apoyo técnico del BID, estaría listo en febrero de 2027 y luego pasaría al MEF. La tokenización de activos financieros figura entre las principales solicitudes del sector por su potencial para reducir costos y facilitar el acceso de pequeños inversionistas. La SMV también participa en el proyecto de ley de activos virtuales del MEF, al que los reguladores ya enviaron observaciones.",
+    "date": "2026-12-04",
+    "source": "Infobae",
+    "url": "https://www.infobae.com/panama/2026/12/04/la-tokenizacion-de-activos-figura-entre-los-principales-cambios-que-solicita-el-mercado-de-valores-de-panama/",
+    "country": "Panamá",
+    "lang": "es",
+    "tags": [
+      "Panamá",
+      "SMV",
+      "tokenización",
+      "regulación",
+      "activos virtuales"
+    ],
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": []
+  },
+  {
     "id": "gafilat-panama-ley-activos-virtuales-evaluacion-gafi-2026-12-04",
     "title": "Gafilat advierte que demorar la ley de activos virtuales complicará la evaluación del GAFI a Panamá en 2027",
     "summary": "Durante la plenaria del Gafilat celebrada en Ciudad de Panamá, su secretario ejecutivo, Esteban Fullín, señaló que cuanto más tarde el país en aprobar e implementar una regulación de activos virtuales, más difícil será demostrar su efectividad en la quinta ronda de evaluación del GAFI, que comenzará en agosto de 2027. Aclaró que esa carencia por sí sola no devolvería a Panamá a una lista de vigilancia, aunque podría sumarse a otros incumplimientos. Isabel Vecchio, secretaria técnica de la Comisión Nacional contra el Blanqueo de Capitales del MEF, informó que el Gobierno prepara un proyecto de ley basado en la recomendación 15 del GAFI para supervisar a los proveedores de servicios de activos virtuales.",
@@ -236,6 +353,26 @@
       "licencias",
       "custodia"
     ]
+  },
+  {
+    "id": "reuters-bis-demanda-stablecoins-fortalece-dolar-reduce-rendimientos-letras-2026-12-03",
+    "title": "Estudio del BIS: la demanda de stablecoins fortalece el dólar y reduce los rendimientos de las letras del Tesoro",
+    "summary": "Según un análisis del Banco de Pagos Internacionales reportado por Reuters, entradas netas de unos 3.500 millones de dólares en stablecoins redujeron casi 4 puntos básicos el rendimiento de las letras a tres meses y apreciaron el dólar alrededor de 0,3 %, con efectos que se disipan en unos 30 días. El BIS estima que entre dos tercios y tres cuartos de las tenencias están fuera de EE. UU., sobre todo en economías emergentes, y advierte que su adopción podría acelerar la salida de monedas locales y debilitar la soberanía monetaria.",
+    "date": "2026-12-03",
+    "source": "Reuters (vía Investing.com)",
+    "url": "https://www.investing.com/news/stock-market-news/stablecoin-demand-bolsters-dollar-lowers-treasury-yields-bis-study-shows-5063781",
+    "country": "Internacional",
+    "lang": "en",
+    "tags": [
+      "stablecoins",
+      "BIS",
+      "dólar",
+      "soberanía monetaria",
+      "mercados emergentes"
+    ],
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": []
   },
   {
     "id": "coutts-franklin-templeton-depositos-tokenizados-fondo-monetario-2026-12-03",
