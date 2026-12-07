@@ -1,5 +1,24 @@
 [
   {
+    "id": "ubs-proyeccion-crecimiento-panama-2027-12",
+    "title": "UBS proyecta que Panamá crecerá entre 4 % y 5 % en 2027, entre las economías más dinámicas de la región",
+    "summary": "Según un análisis del banco suizo UBS citado por La Prensa, el PIB de Panamá cerraría 2026 con un alza de entre 5.5 % y 6.5 %, tras crecer 5.5 % en el primer semestre y 7.8 % interanual en el tercer trimestre, por encima de la expectativa inicial cercana al 4 %. Para 2027 prevé una expansión de entre 4 % y 5 %, apoyada en transporte y logística, comercio, servicios públicos y construcción, además de avances en el ajuste fiscal. El reto, señala el reportaje, es que el crecimiento se traduzca en empleo e ingresos para los hogares.",
+    "date": "2026-12-07",
+    "source": "La Prensa",
+    "url": "https://www.prensa.com/economia/ubs-proyecta-que-panama-crecera-hasta-5-en-2027/",
+    "category": "economia",
+    "type": "noticia",
+    "country": "Panamá",
+    "lang": "es",
+    "banks": [],
+    "tags": [
+      "UBS",
+      "crecimiento económico",
+      "PIB",
+      "proyecciones"
+    ]
+  },
+  {
     "id": "nexo-credito-agro-banca-oficial-privada-2026-12",
     "title": "El crédito agropecuario de la banca oficial cae 8.1 % en 2026 mientras el de la banca privada sube 8.7 %",
     "summary": "Un análisis de Nexo con datos de la SBP indica que el saldo de crédito al agro de la banca oficial (Banco Nacional y Caja de Ahorros) bajó a USD 588.5 millones a octubre, 8.1 % menos que en diciembre, mientras el de la banca privada subió 8.7 %, a USD 1,437.1 millones, con el alza concentrada desde julio. La participación oficial pasó de 32.6 % a 29.1 %, los préstamos nuevos al agro no crecieron y la morosidad del sector subió a 5.7 %, la segunda más alta tras construcción.",
@@ -114,6 +133,25 @@
       "fintech",
       "inteligencia artificial",
       "Open Banking"
+    ]
+  },
+  {
+    "id": "latinex-record-negociaciones-2026-12",
+    "title": "Latinex alcanza un récord de USD 10,200 millones negociados en 2026",
+    "summary": "La Bolsa Latinoamericana de Valores (Latinex) acumuló negociaciones por USD 10,200 millones hasta el 17 de noviembre, un máximo histórico impulsado por más emisores locales y extranjeros y por el acceso de inversionistas regionales. Las operaciones vía integración bursátil regional superaron los USD 2,000 millones y hay otros USD 2,888 millones en emisiones en trámite de registro. Se espera para febrero de 2027 un borrador de reforma a la Ley del Mercado de Valores.",
+    "date": "2026-12-04",
+    "source": "La Prensa",
+    "url": "https://www.prensa.com/economia/bolsa-de-valores-alcanza-record-de-10200-millones-en-negociaciones-en-2026/",
+    "category": "sistema",
+    "type": "noticia",
+    "country": "Panamá",
+    "lang": "es",
+    "banks": [],
+    "tags": [
+      "Latinex",
+      "mercado de valores",
+      "SMV",
+      "integración bursátil"
     ]
   },
   {
@@ -499,6 +537,44 @@
     ]
   },
   {
+    "id": "sbp-acuerdo-12-2026-comisiones-recargos-marzo-2027-2026-11",
+    "title": "La SBP fija el 31 de marzo de 2027 para la entrada en vigencia de nuevas reglas sobre comisiones y recargos bancarios",
+    "summary": "Mediante el Acuerdo No. 12-2026 (circular SBP-DR-CIRCULAR-2026-0123 del 25 de noviembre), la Superintendencia de Bancos de Panamá modificó el plazo del Acuerdo 7-2026 sobre cobro de ciertas comisiones y recargos para que los bancos realicen los ajustes tecnológicos en sus sistemas operativos antes del 31 de marzo de 2027.",
+    "date": "2026-11-25",
+    "source": "Superintendencia de Bancos de Panamá",
+    "url": "https://www.superbancos.gob.pa/documentos/leyes_y_regulaciones/circulares/2026/circular-2026-0123.pdf",
+    "category": "regulacion",
+    "type": "noticia",
+    "country": "Panamá",
+    "lang": "es",
+    "banks": [],
+    "tags": [
+      "SBP",
+      "comisiones",
+      "regulación",
+      "Acuerdo 12-2026"
+    ]
+  },
+  {
+    "id": "sbp-acuerdo-11-2026-activos-ponderados-riesgo-grupos-2026-11",
+    "title": "La SBP emite lineamientos sobre activos ponderados por riesgo para grupos bancarios con subsidiarias en el exterior",
+    "summary": "A través del Acuerdo No. 11-2026 (circular SBP-DR-CIRCULAR-2026-0122 del 25 de noviembre), la Superintendencia de Bancos de Panamá adicionó el artículo 2-A al Acuerdo 3-2016 para determinar los activos ponderados por riesgo en exposiciones ante bancos centrales extranjeros de grupos que consolidan en Panamá. Regirá desde el 15 de marzo de 2027.",
+    "date": "2026-11-25",
+    "source": "Superintendencia de Bancos de Panamá",
+    "url": "https://www.superbancos.gob.pa/documentos/leyes_y_regulaciones/circulares/2026/circular-2026-0122.pdf",
+    "category": "regulacion",
+    "type": "noticia",
+    "country": "Panamá",
+    "lang": "es",
+    "banks": [],
+    "tags": [
+      "SBP",
+      "supervisión",
+      "capital",
+      "Acuerdo 11-2026"
+    ]
+  },
+  {
     "id": "sbp-pacific-bank-nuevo-gerente-general-2026-11",
     "title": "Pacific Bank nombra a Ariel Sanmartín Méndez como nuevo gerente general a partir del 1 de diciembre",
     "summary": "La Superintendencia de Bancos de Panamá informó que, mediante nota del 19 de noviembre, se dio por notificada del relevo en la gerencia general de Pacific Bank, S.A.: Ariel Sanmartín Méndez asumirá el cargo el 1 de diciembre de 2026 en sustitución de Carmen Alexa Foglia Sandoval, quien concluye su gestión el 30 de noviembre.",
@@ -555,44 +631,6 @@
       "financieras",
       "prevención de blanqueo",
       "regulación"
-    ]
-  },
-  {
-    "id": "sbp-acuerdo-12-2026-comisiones-recargos-marzo-2027-2026-11",
-    "title": "La SBP fija el 31 de marzo de 2027 para la entrada en vigencia de nuevas reglas sobre comisiones y recargos bancarios",
-    "summary": "Mediante el Acuerdo No. 12-2026 (circular SBP-DR-CIRCULAR-2026-0123 del 25 de noviembre), la Superintendencia de Bancos de Panamá modificó el plazo del Acuerdo 7-2026 sobre cobro de ciertas comisiones y recargos para que los bancos realicen los ajustes tecnológicos en sus sistemas operativos antes del 31 de marzo de 2027.",
-    "date": "2026-11-25",
-    "source": "Superintendencia de Bancos de Panamá",
-    "url": "https://www.superbancos.gob.pa/documentos/leyes_y_regulaciones/circulares/2026/circular-2026-0123.pdf",
-    "category": "regulacion",
-    "type": "noticia",
-    "country": "Panamá",
-    "lang": "es",
-    "banks": [],
-    "tags": [
-      "SBP",
-      "comisiones",
-      "regulación",
-      "Acuerdo 12-2026"
-    ]
-  },
-  {
-    "id": "sbp-acuerdo-11-2026-activos-ponderados-riesgo-grupos-2026-11",
-    "title": "La SBP emite lineamientos sobre activos ponderados por riesgo para grupos bancarios con subsidiarias en el exterior",
-    "summary": "A través del Acuerdo No. 11-2026 (circular SBP-DR-CIRCULAR-2026-0122 del 25 de noviembre), la Superintendencia de Bancos de Panamá adicionó el artículo 2-A al Acuerdo 3-2016 para determinar los activos ponderados por riesgo en exposiciones ante bancos centrales extranjeros de grupos que consolidan en Panamá. Regirá desde el 15 de marzo de 2027.",
-    "date": "2026-11-25",
-    "source": "Superintendencia de Bancos de Panamá",
-    "url": "https://www.superbancos.gob.pa/documentos/leyes_y_regulaciones/circulares/2026/circular-2026-0122.pdf",
-    "category": "regulacion",
-    "type": "noticia",
-    "country": "Panamá",
-    "lang": "es",
-    "banks": [],
-    "tags": [
-      "SBP",
-      "supervisión",
-      "capital",
-      "Acuerdo 11-2026"
     ]
   },
   {
@@ -864,6 +902,25 @@
     ]
   },
   {
+    "id": "cepal-eleva-crecimiento-panama-2026-10",
+    "title": "Cepal eleva a 4,5 % la proyección de crecimiento de Panamá para 2026, mientras la región se desacelera",
+    "summary": "En su actualización de octubre, la Cepal subió de 4,4 % a 4,5 % su estimación de crecimiento para Panamá en 2026 y prevé el mismo ritmo en 2027, por encima del promedio regional. Para América Latina y el Caribe recortó la expansión a 2,0 % en 2026 y advirtió sobre tasas de interés internacionales más altas que encarecen el financiamiento de gobiernos, empresas y hogares.",
+    "date": "2026-10-24",
+    "source": "La Prensa",
+    "url": "https://www.prensa.com/economia/cepal-eleva-a-45-el-crecimiento-de-panama-para-2026-mientras-america-latina-se-desacelera/",
+    "category": "economia",
+    "type": "noticia",
+    "country": "Panamá",
+    "lang": "es",
+    "banks": [],
+    "tags": [
+      "Cepal",
+      "crecimiento",
+      "PIB",
+      "tasas de interés"
+    ]
+  },
+  {
     "id": "banca-respuesta-sismo-ahorros-navidenos-2026-10",
     "title": "Caja de Ahorros adelanta los fondos de Ahorros Navideños y Fundación Banco General destina USD 1 millón tras el sismo",
     "summary": "Un recuento del sector privado ante el terremoto destaca que Caja de Ahorros permite a sus clientes adelantar el desembolso de Ahorros Navideños para cubrir reparaciones imprevistas, conservando el beneficio de las dos semanas adicionales. Fundación Banco General anunció una inversión social extraordinaria de USD 1 millón con organizaciones aliadas, que se desembolsará por etapas según los proyectos de reconstrucción.",
@@ -883,25 +940,6 @@
       "ahorro",
       "responsabilidad social",
       "liquidez"
-    ]
-  },
-  {
-    "id": "cepal-eleva-crecimiento-panama-2026-10",
-    "title": "Cepal eleva a 4,5 % la proyección de crecimiento de Panamá para 2026, mientras la región se desacelera",
-    "summary": "En su actualización de octubre, la Cepal subió de 4,4 % a 4,5 % su estimación de crecimiento para Panamá en 2026 y prevé el mismo ritmo en 2027, por encima del promedio regional. Para América Latina y el Caribe recortó la expansión a 2,0 % en 2026 y advirtió sobre tasas de interés internacionales más altas que encarecen el financiamiento de gobiernos, empresas y hogares.",
-    "date": "2026-10-24",
-    "source": "La Prensa",
-    "url": "https://www.prensa.com/economia/cepal-eleva-a-45-el-crecimiento-de-panama-para-2026-mientras-america-latina-se-desacelera/",
-    "category": "economia",
-    "type": "noticia",
-    "country": "Panamá",
-    "lang": "es",
-    "banks": [],
-    "tags": [
-      "Cepal",
-      "crecimiento",
-      "PIB",
-      "tasas de interés"
     ]
   },
   {
@@ -940,29 +978,6 @@
       "morosidad",
       "tarjetas de crédito",
       "consumo"
-    ]
-  },
-  {
-    "id": "fondo-bid-banconal-mipymes-terremoto",
-    "title": "MEF y Banco Nacional activan un fondo de más de USD 100 millones del BID para créditos a mipymes afectadas por el terremoto",
-    "summary": "El fondo, financiado por el BID y administrado por el Banco Nacional, se canaliza a través de 19 instituciones, entre ellas 13 bancos como Banco General, Caja de Ahorros, Banesco y Credicorp Bank, además de financieras y dos cooperativas. Los préstamos, con tasas más bajas y un tope de USD 600.000, pueden usarse para capital de trabajo, reparaciones y reposición de equipos e inventario.",
-    "date": "2026-10-21",
-    "source": "TVN Noticias",
-    "url": "https://www.tvn-2.com/nacionales/temblor-panama-mipymes-empresas-afectadas-acceder-prestamos-interes-bajo-mef-banco-nacional_1_2267279.html",
-    "category": "credito",
-    "type": "noticia",
-    "country": "Panamá",
-    "lang": "es",
-    "banks": [
-      "banco-nacional",
-      "banco-general",
-      "caja-de-ahorros"
-    ],
-    "tags": [
-      "mipymes",
-      "BID",
-      "terremoto",
-      "financiamiento"
     ]
   },
   {
@@ -1029,6 +1044,29 @@
     ]
   },
   {
+    "id": "fondo-bid-banconal-mipymes-terremoto",
+    "title": "MEF y Banco Nacional activan un fondo de más de USD 100 millones del BID para créditos a mipymes afectadas por el terremoto",
+    "summary": "El fondo, financiado por el BID y administrado por el Banco Nacional, se canaliza a través de 19 instituciones, entre ellas 13 bancos como Banco General, Caja de Ahorros, Banesco y Credicorp Bank, además de financieras y dos cooperativas. Los préstamos, con tasas más bajas y un tope de USD 600.000, pueden usarse para capital de trabajo, reparaciones y reposición de equipos e inventario.",
+    "date": "2026-10-21",
+    "source": "TVN Noticias",
+    "url": "https://www.tvn-2.com/nacionales/temblor-panama-mipymes-empresas-afectadas-acceder-prestamos-interes-bajo-mef-banco-nacional_1_2267279.html",
+    "category": "credito",
+    "type": "noticia",
+    "country": "Panamá",
+    "lang": "es",
+    "banks": [
+      "banco-nacional",
+      "banco-general",
+      "caja-de-ahorros"
+    ],
+    "tags": [
+      "mipymes",
+      "BID",
+      "terremoto",
+      "financiamiento"
+    ]
+  },
+  {
     "id": "contraloria-retoma-juntas-directivas-aclaracion-pep-sbp",
     "title": "La Contraloría vuelve a las juntas directivas estatales tras aclarar la SBP que sus delegados no son PEP",
     "summary": "La Contraloría General anunció el 21 de octubre que sus representantes retoman de inmediato su participación en las juntas directivas de entidades estatales, suspendida desde el 7 de octubre. La Superintendencia de Bancos aclaró que, al asistir solo con derecho a voz y sin voto como parte de su labor fiscalizadora, no se les considera Personas Expuestas Políticamente bajo la guía del Acuerdo 1-2025.",
@@ -1048,24 +1086,6 @@
     ]
   },
   {
-    "id": "sbp-pro-futuro-nueva-junta-directiva-2026-10",
-    "title": "SBP publica la nueva junta directiva de Pro Futuro, administradora de fondos de pensiones y cesantías",
-    "summary": "La Superintendencia de Bancos registró el 19 de octubre, como cambio relevante de fiduciarias, la nueva junta directiva de Pro Futuro – Administradora de Fondos de Pensiones y Cesantías, S.A., presidida por Francisco Ernesto Sierra Fábrega, con Raúl Alemán Zubieta como secretario y Juan Raúl Humbert Arias como tesorero, además de un director independiente.",
-    "date": "2026-10-19",
-    "source": "Superintendencia de Bancos de Panamá",
-    "url": "https://www.superbancos.gob.pa/node/1817",
-    "category": "regulacion",
-    "type": "noticia",
-    "country": "Panamá",
-    "lang": "es",
-    "banks": [],
-    "tags": [
-      "fiduciarias",
-      "pensiones",
-      "gobierno corporativo"
-    ]
-  },
-  {
     "id": "credicorp-indice-inclusion-financiera-panama-2026",
     "title": "Índice de Credicorp 2026: Panamá mantiene el tercer lugar regional en inclusión financiera con 54,3 puntos",
     "summary": "La sexta edición del Índice de Inclusión Financiera de Credicorp, presentada el 19 de octubre en Lima, ubica a Panamá detrás de Chile y Argentina y por encima del promedio regional (50,1). El 39 % de los panameños está en el nivel más alto de inclusión y el 31 % ahorra en el sistema formal, la mayor proporción de los ocho países evaluados. El uso intensivo subió del 11 % al 18 % y el 64 % tiene billetera móvil, aunque el pilar de acceso bajó de 59 a 56 puntos y el 52 % sigue usando siempre efectivo.",
@@ -1082,25 +1102,6 @@
       "Credicorp",
       "billeteras digitales",
       "ahorro"
-    ]
-  },
-  {
-    "id": "acodeco-multas-historial-credito-2026-10",
-    "title": "Acodeco impone USD 65.200 en multas por fallas en historiales de crédito; seis sanciones recaen en bancos",
-    "summary": "Entre enero y septiembre de 2026 la Acodeco aplicó 23 sanciones en primera instancia por infringir la Ley 24 de 2002 sobre historial de crédito. Las cobradoras acumularon 12 multas (USD 24.000) y el sector bancario seis (USD 15.100). La falta más común fue registrar referencias a nombre de personas sin relación con la entidad. En el mismo periodo la autoridad tramitó 724 quejas de consumidores, frente a 1.059 en todo 2025.",
-    "date": "2026-10-19",
-    "source": "La Estrella de Panamá",
-    "url": "https://www.laestrella.com.pa/economia/acodeco-impone-65200-en-multas-por-fallas-en-historiales-de-credito-CB26631223",
-    "category": "credito",
-    "type": "noticia",
-    "country": "Panamá",
-    "lang": "es",
-    "banks": [],
-    "tags": [
-      "Acodeco",
-      "historial de crédito",
-      "Ley 24",
-      "protección al consumidor"
     ]
   },
   {
@@ -1140,6 +1141,43 @@
       "crecimiento",
       "MEF",
       "finanzas públicas"
+    ]
+  },
+  {
+    "id": "sbp-pro-futuro-nueva-junta-directiva-2026-10",
+    "title": "SBP publica la nueva junta directiva de Pro Futuro, administradora de fondos de pensiones y cesantías",
+    "summary": "La Superintendencia de Bancos registró el 19 de octubre, como cambio relevante de fiduciarias, la nueva junta directiva de Pro Futuro – Administradora de Fondos de Pensiones y Cesantías, S.A., presidida por Francisco Ernesto Sierra Fábrega, con Raúl Alemán Zubieta como secretario y Juan Raúl Humbert Arias como tesorero, además de un director independiente.",
+    "date": "2026-10-19",
+    "source": "Superintendencia de Bancos de Panamá",
+    "url": "https://www.superbancos.gob.pa/node/1817",
+    "category": "regulacion",
+    "type": "noticia",
+    "country": "Panamá",
+    "lang": "es",
+    "banks": [],
+    "tags": [
+      "fiduciarias",
+      "pensiones",
+      "gobierno corporativo"
+    ]
+  },
+  {
+    "id": "acodeco-multas-historial-credito-2026-10",
+    "title": "Acodeco impone USD 65.200 en multas por fallas en historiales de crédito; seis sanciones recaen en bancos",
+    "summary": "Entre enero y septiembre de 2026 la Acodeco aplicó 23 sanciones en primera instancia por infringir la Ley 24 de 2002 sobre historial de crédito. Las cobradoras acumularon 12 multas (USD 24.000) y el sector bancario seis (USD 15.100). La falta más común fue registrar referencias a nombre de personas sin relación con la entidad. En el mismo periodo la autoridad tramitó 724 quejas de consumidores, frente a 1.059 en todo 2025.",
+    "date": "2026-10-19",
+    "source": "La Estrella de Panamá",
+    "url": "https://www.laestrella.com.pa/economia/acodeco-impone-65200-en-multas-por-fallas-en-historiales-de-credito-CB26631223",
+    "category": "credito",
+    "type": "noticia",
+    "country": "Panamá",
+    "lang": "es",
+    "banks": [],
+    "tags": [
+      "Acodeco",
+      "historial de crédito",
+      "Ley 24",
+      "protección al consumidor"
     ]
   },
   {

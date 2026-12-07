@@ -1,40 +1,60 @@
 {
- "lastRun": "2026-12-06T13:04:32.338Z",
+ "lastRun": "2026-12-07T13:00:47.747Z",
  "sources": {
   "fed": {
    "ok": true,
-   "fetchedAt": "2026-12-06T13:04:32.338Z",
+   "fetchedAt": "2026-12-07T13:00:47.747Z",
    "count": 12
   },
   "ecb": {
    "ok": true,
-   "fetchedAt": "2026-12-06T13:04:32.338Z",
+   "fetchedAt": "2026-12-07T13:00:47.747Z",
    "count": 12
   },
   "bis": {
    "ok": true,
-   "fetchedAt": "2026-12-06T13:04:32.338Z",
+   "fetchedAt": "2026-12-07T13:00:47.747Z",
    "count": 4
   }
  },
  "items": [
   {
-   "id": "rbi-india-repo-6-2026-12",
-   "title": "El Banco de la Reserva de la India sube su tasa repo 50 puntos básicos, hasta 6 %",
-   "summary": "El Comité de Política Monetaria del RBI elevó el 4 de diciembre la tasa repo de 5,5 % a 6,0 % y mantuvo su postura de «endurecimiento calibrado». El gobernador Sanjay Malhotra explicó que la inflación general superó el techo de tolerancia de 6 % y que las presiones son cada vez más amplias, impulsadas por alimentos y combustibles; el banco central elevó su previsión de crecimiento del PIB para el año fiscal 2026-27 a 7,5 %.",
-   "date": "2026-12-04",
-   "source": "Reserve Bank of India",
-   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64117",
+   "id": "boj-alza-tasa-1-5-diciembre-2026-12",
+   "title": "El Banco de Japón prevé subir su tasa al 1,5 % en su reunión de diciembre, según Kyodo",
+   "summary": "Reuters, citando a la agencia Kyodo, informó el 6 de diciembre que el Banco de Japón comunicó al Gobierno su plan de elevar la tasa de política del 1,25 % al 1,5 % en la reunión del 17 y 18 de diciembre, tras señales restrictivas del gobernador Kazuo Ueda. Parte del mercado anticipa que la tasa llegue a 1,75 % o 2 % hacia junio.",
+   "date": "2026-12-06",
+   "source": "Investing.com (Reuters)",
+   "url": "https://www.investing.com/news/economy-news/bojhas-told-japan-government-it-plans-to-raise-rate-to-15-next-week-kyodo-reports-5069540",
    "category": "internacional",
    "type": "noticia",
-   "country": "India",
+   "country": "Japón",
    "lang": "en",
    "banks": [],
    "tags": [
-    "RBI",
-    "India",
-    "política monetaria",
-    "tasas de interés"
+    "BOJ",
+    "Japón",
+    "tasas de interés",
+    "política monetaria"
+   ],
+   "manual": true
+  },
+  {
+   "id": "bce-moulin-alza-tasas-diciembre-2026-12",
+   "title": "Moulin (Banco de Francia): el BCE probablemente necesitará otra subida de tipos este mes",
+   "summary": "Según Reuters, el gobernador del Banco de Francia y miembro del Consejo de Gobierno del BCE, Emmanuel Moulin, afirmó el 6 de diciembre que una nueva alza de tipos será probablemente necesaria, aunque medida. El BCE ya subió tipos dos veces este año y la inflación de la eurozona, ligada sobre todo a la energía, está en 3,7 %, muy por encima del objetivo del 2 %; Moulin señaló que una caída del petróleo podría reducirla con rapidez.",
+   "date": "2026-12-06",
+   "source": "Investing.com (Reuters)",
+   "url": "https://www.investing.com/news/economy-news/ecb-will-likely-need-to-hike-rates-at-upcoming-meeting-saysmoulin-5069763",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Zona euro",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "BCE",
+    "inflación",
+    "tipos de interés",
+    "política monetaria"
    ],
    "manual": true
   },
@@ -75,6 +95,25 @@
     "China",
     "demanda interna",
     "FMI"
+   ],
+   "manual": true
+  },
+  {
+   "id": "banco-mundial-uzbekistan-donante-ida-2026-12",
+   "title": "Uzbekistán será donante de la AIF del Banco Mundial a partir de 2028",
+   "summary": "El Banco Mundial informó que Uzbekistán anunció el 5 de diciembre, en la revisión de mitad de período de la AIF21 celebrada en Taskent hasta el 9 de diciembre, que se convertirá en donante oficial de la Asociación Internacional de Fomento desde 2028. El país ha sido cliente de la AIF durante casi 35 años y figura entre sus diez mayores prestatarios; la AIF financia a 78 países de bajos ingresos.",
+   "date": "2026-12-05",
+   "source": "Banco Mundial",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/12/05/uzbekistan-becomes-a-donor-to-the-international-development-association-of-the-wor",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Uzbekistán",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "Banco Mundial",
+    "AIF",
+    "financiamiento al desarrollo"
    ],
    "manual": true
   },
@@ -125,6 +164,26 @@
    "tags": [
     "FED"
    ]
+  },
+  {
+   "id": "rbi-india-repo-6-2026-12",
+   "title": "El Banco de la Reserva de la India sube su tasa repo 50 puntos básicos, hasta 6 %",
+   "summary": "El Comité de Política Monetaria del RBI elevó el 4 de diciembre la tasa repo de 5,5 % a 6,0 % y mantuvo su postura de «endurecimiento calibrado». El gobernador Sanjay Malhotra explicó que la inflación general superó el techo de tolerancia de 6 % y que las presiones son cada vez más amplias, impulsadas por alimentos y combustibles; el banco central elevó su previsión de crecimiento del PIB para el año fiscal 2026-27 a 7,5 %.",
+   "date": "2026-12-04",
+   "source": "Reserve Bank of India",
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64117",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "India",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "RBI",
+    "India",
+    "política monetaria",
+    "tasas de interés"
+   ],
+   "manual": true
   },
   {
    "id": "bis-cHRvYXNzZXQtZXhwb3N1cmVz",
