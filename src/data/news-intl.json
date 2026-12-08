@@ -1,23 +1,75 @@
 {
- "lastRun": "2026-12-07T13:00:47.747Z",
+ "lastRun": "2026-12-08T13:07:56.262Z",
  "sources": {
   "fed": {
    "ok": true,
-   "fetchedAt": "2026-12-07T13:00:47.747Z",
+   "fetchedAt": "2026-12-08T13:07:56.262Z",
    "count": 12
   },
   "ecb": {
    "ok": true,
-   "fetchedAt": "2026-12-07T13:00:47.747Z",
+   "fetchedAt": "2026-12-08T13:07:56.262Z",
    "count": 12
   },
   "bis": {
    "ok": true,
-   "fetchedAt": "2026-12-07T13:00:47.747Z",
-   "count": 4
+   "fetchedAt": "2026-12-08T13:07:56.262Z",
+   "count": 5
   }
  },
  "items": [
+  {
+   "id": "bis-aXNrLW1hbmFnZW1lbnQtYW5k",
+   "title": "Basel Committee publishes a targeted review of the Principles for Sound Liquidity Risk Management and Supervision",
+   "summary": "Basel Committee publishes a targeted review of the Principles for Sound Liquidity Risk Management and Supervision The Basel Committee has published a targeted review of the Principles for Sound Liquidity Risk Management and Supervision. The proposal draws on the relevant inputs and insights the Comm",
+   "date": "2026-12-08",
+   "source": "Banco de Pagos Internacionales (BIS)",
+   "url": "https://www.bis.org/media-releases/20261208-basel-committee-publishes-targeted-review-principles-sound-liquidity-risk-management-and",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Internacional",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "BIS"
+   ]
+  },
+  {
+   "id": "ecb-UxNDc4ZGEwNWUuZW4uaHRtbA",
+   "title": "Philip R. Lane: Interview with Le Monde",
+   "summary": "",
+   "date": "2026-12-08",
+   "source": "Banco Central Europeo (BCE)",
+   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Zona euro",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "ECB"
+   ]
+  },
+  {
+   "id": "bce-moulin-alza-tasas-diciembre-2026-12",
+   "title": "Moulin (Banco de Francia): el BCE probablemente necesitará otra subida de tipos este mes",
+   "summary": "Según Reuters, el gobernador del Banco de Francia y miembro del Consejo de Gobierno del BCE, Emmanuel Moulin, afirmó el 6 de diciembre que una nueva alza de tipos será probablemente necesaria, aunque medida. El BCE ya subió tipos dos veces este año y la inflación de la eurozona, ligada sobre todo a la energía, está en 3,7 %, muy por encima del objetivo del 2 %; Moulin señaló que una caída del petróleo podría reducirla con rapidez.",
+   "date": "2026-12-06",
+   "source": "Investing.com (Reuters)",
+   "url": "https://www.investing.com/news/economy-news/ecb-will-likely-need-to-hike-rates-at-upcoming-meeting-saysmoulin-5069763",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Zona euro",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "BCE",
+    "inflación",
+    "tipos de interés",
+    "política monetaria"
+   ],
+   "manual": true
+  },
   {
    "id": "boj-alza-tasa-1-5-diciembre-2026-12",
    "title": "El Banco de Japón prevé subir su tasa al 1,5 % en su reunión de diciembre, según Kyodo",
@@ -39,22 +91,21 @@
    "manual": true
   },
   {
-   "id": "bce-moulin-alza-tasas-diciembre-2026-12",
-   "title": "Moulin (Banco de Francia): el BCE probablemente necesitará otra subida de tipos este mes",
-   "summary": "Según Reuters, el gobernador del Banco de Francia y miembro del Consejo de Gobierno del BCE, Emmanuel Moulin, afirmó el 6 de diciembre que una nueva alza de tipos será probablemente necesaria, aunque medida. El BCE ya subió tipos dos veces este año y la inflación de la eurozona, ligada sobre todo a la energía, está en 3,7 %, muy por encima del objetivo del 2 %; Moulin señaló que una caída del petróleo podría reducirla con rapidez.",
-   "date": "2026-12-06",
-   "source": "Investing.com (Reuters)",
-   "url": "https://www.investing.com/news/economy-news/ecb-will-likely-need-to-hike-rates-at-upcoming-meeting-saysmoulin-5069763",
+   "id": "banco-mundial-uzbekistan-donante-ida-2026-12",
+   "title": "Uzbekistán será donante de la AIF del Banco Mundial a partir de 2028",
+   "summary": "El Banco Mundial informó que Uzbekistán anunció el 5 de diciembre, en la revisión de mitad de período de la AIF21 celebrada en Taskent hasta el 9 de diciembre, que se convertirá en donante oficial de la Asociación Internacional de Fomento desde 2028. El país ha sido cliente de la AIF durante casi 35 años y figura entre sus diez mayores prestatarios; la AIF financia a 78 países de bajos ingresos.",
+   "date": "2026-12-05",
+   "source": "Banco Mundial",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/12/05/uzbekistan-becomes-a-donor-to-the-international-development-association-of-the-wor",
    "category": "internacional",
    "type": "noticia",
-   "country": "Zona euro",
+   "country": "Uzbekistán",
    "lang": "en",
    "banks": [],
    "tags": [
-    "BCE",
-    "inflación",
-    "tipos de interés",
-    "política monetaria"
+    "Banco Mundial",
+    "AIF",
+    "financiamiento al desarrollo"
    ],
    "manual": true
   },
@@ -95,25 +146,6 @@
     "China",
     "demanda interna",
     "FMI"
-   ],
-   "manual": true
-  },
-  {
-   "id": "banco-mundial-uzbekistan-donante-ida-2026-12",
-   "title": "Uzbekistán será donante de la AIF del Banco Mundial a partir de 2028",
-   "summary": "El Banco Mundial informó que Uzbekistán anunció el 5 de diciembre, en la revisión de mitad de período de la AIF21 celebrada en Taskent hasta el 9 de diciembre, que se convertirá en donante oficial de la Asociación Internacional de Fomento desde 2028. El país ha sido cliente de la AIF durante casi 35 años y figura entre sus diez mayores prestatarios; la AIF financia a 78 países de bajos ingresos.",
-   "date": "2026-12-05",
-   "source": "Banco Mundial",
-   "url": "https://www.worldbank.org/en/news/press-release/2026/12/05/uzbekistan-becomes-a-donor-to-the-international-development-association-of-the-wor",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Uzbekistán",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "Banco Mundial",
-    "AIF",
-    "financiamiento al desarrollo"
    ],
    "manual": true
   },
@@ -371,22 +403,6 @@
    "date": "2026-11-28",
    "source": "Banco Central Europeo (BCE)",
    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Zona euro",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "ECB"
-   ]
-  },
-  {
-   "id": "ecb-EzZWNhZGMwZjIuZW4uaHRtbA",
-   "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-   "summary": "",
-   "date": "2026-11-27",
-   "source": "Banco Central Europeo (BCE)",
-   "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
    "category": "internacional",
    "type": "noticia",
    "country": "Zona euro",
