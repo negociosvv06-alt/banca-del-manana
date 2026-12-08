@@ -1,0 +1,49 @@
+{
+  "id": "euro-digital-qr-verificacion-beneficiario-estandares-acuerdo-8-2026-panama-2026-12-08",
+  "section": "pagos",
+  "type": "analisis",
+  "title": "El euro digital usará los mismos códigos QR y la misma verificación del nombre del beneficiario que ya usan los bancos europeos: por qué los estándares comunes importan y qué exigirá en Panamá el Acuerdo 8-2026 antes de cada transferencia",
+  "date": "2026-12-08",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "Payment Expert – What the ECB's reuse of EPC payment standards means for the digital euro",
+      "url": "https://paymentexpert.com/2026/12/07/ecb-epc-standards-for-digital-euro/",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "Superintendencia de Bancos de Panamá – Acuerdo No. 8-2026 (verificación de transferencias electrónicas de fondos)",
+      "url": "https://www.superbancos.gob.pa/documentos/leyes_y_regulaciones/acuerdos/2026/Acuerdo_08-2026.pdf",
+      "date": "2026-09-22"
+    },
+    {
+      "name": "Superintendencia de Bancos de Panamá – SBP establece nuevas reglas para fortalecer la seguridad y transparencia de las operaciones bancarias",
+      "url": "https://www.superbancos.gob.pa/node/1805",
+      "date": "2026-10-08"
+    }
+  ],
+  "body": [
+    "Cuando se habla de pagos digitales, solemos pensar en la aplicación que usamos. Pero detrás de cada pago con código QR o de cada transferencia hay reglas técnicas comunes, los llamados estándares, que deciden si un sistema puede hablar con otro. Esta semana Europa dio un paso que ilustra bien por qué esos estándares importan, y el tema conecta directamente con una norma que la Superintendencia de Bancos de Panamá (SBP) aprobó en septiembre.",
+    "## Qué decidió Europa",
+    "Según Payment Expert, publicado el 7 de diciembre, el Banco Central Europeo (BCE) firmó un memorando de entendimiento con el Consejo Europeo de Pagos (EPC), la asociación que administra las reglas de las transferencias en euros (SEPA). Con ese acuerdo, si llega a emitirse, el euro digital usará dos estándares que la mayoría de los bancos de la zona euro ya conoce:",
+    "- Pagos con código QR: el usuario podrá pagar escaneando un código en tiendas, en línea y en dispositivos móviles.",
+    "- Verificación del beneficiario (VOP, por sus siglas en inglés): antes de enviar el pago, se comprueba que el nombre del destinatario coincide con el titular de la cuenta. Según el BCE, esto reduce el riesgo de enviar dinero a la persona equivocada.",
+    "El BCE también evalúa un estándar de «solicitud de pago», que permite a una persona o comercio enviar un cobro para que el otro lo apruebe. En abril ya había acordado reutilizar otros estándares: uno para pagos sin contacto en terminales, otro que conecta los sistemas de los comercios con los de bancos y procesadores, y otro para pagos con alias, como un número de celular.",
+    "## Por qué reutilizar lo que ya existe",
+    "El argumento del BCE es práctico: si un banco ya responde consultas de verificación del beneficiario para las transferencias en euros, puede extender ese servicio a las cuentas en euro digital en lugar de construir uno nuevo. Eso baja costos y complejidad, y le da al usuario la misma experiencia en toda la zona euro.",
+    "Los números ayudan a entenderlo. Según Payment Expert, desde el 9 de octubre de 2025 la regulación europea de pagos instantáneos obliga a los proveedores de la zona euro a ofrecer la verificación del beneficiario, y el esquema del EPC ya tenía más de 2,700 participantes en enero de 2026. Hay también un trasfondo estratégico: un informe del BCE de febrero de 2025 encontró que las redes internacionales de tarjetas procesaron cerca del 61 % de los pagos con tarjeta de la zona euro en 2022. Europa busca alternativas propias con estándares abiertos.",
+    "Conviene no exagerar el alcance. El memorando no compromete al BCE a emitir el euro digital: esa decisión depende de que el Parlamento Europeo y el Consejo aprueben el reglamento. Según la misma fuente, las negociaciones del 18 y 19 de noviembre terminaron sin acuerdo político y la siguiente ronda estaba prevista para el 9 de diciembre. El BCE ha seleccionado 36 proveedores para un piloto de 12 meses que comenzaría en la segunda mitad de 2027.",
+    "## El paralelo panameño: el Acuerdo 8-2026",
+    "Panamá no está pensando en una moneda digital propia, pero sí comparte la preocupación por los pagos enviados a la persona equivocada. El 22 de septiembre de 2026, la SBP aprobó el Acuerdo 8-2026, que establece controles para verificar las transferencias electrónicas de fondos dentro del país, tanto entre clientes del mismo banco como entre bancos distintos. Aplica a los bancos oficiales y de licencia general que ofrecen transferencias por banca en línea, banca móvil y billeteras o monederos móviles.",
+    "Según el texto del acuerdo, antes de que usted autorice una transferencia el banco deberá mostrarle, de forma clara y visible:",
+    "- El banco y la cuenta de destino, o el alias usado (número de celular, correo electrónico u otro).",
+    "- El nombre del titular de la cuenta que recibirá el dinero.",
+    "- El monto de la transferencia.",
+    "La verificación debe ser gratuita, inmediata y dentro del flujo de la operación. Si el nombre que usted escribió no coincide con el titular registrado, el banco deberá advertirle de forma previa y visible que el dinero podría llegar a alguien distinto. La decisión final será suya, aunque el acuerdo aclara que eso no exime al banco de responsabilidad por fallas en sus controles o advertencias. Además, el nombre del beneficiario solo podrá consultarse dentro de una sesión bancaria autenticada y como parte de una transferencia en curso, para evitar que la herramienta se use para averiguar datos ajenos.",
+    "El acuerdo entra a regir nueve meses después de su promulgación, por lo que estos cambios se verán en las aplicaciones bancarias durante 2027.",
+    "## La lección de los estándares",
+    "El caso europeo deja una lección útil para Panamá, donde Yappy, ACH Xpress y Kuara funcionan como redes separadas: la verificación del beneficiario y los pagos con QR rinden más cuando todos los bancos usan las mismas reglas. Si cada entidad implementa el Acuerdo 8-2026 a su manera, el usuario verá pantallas y mensajes distintos según la aplicación. Un estándar común haría la experiencia más predecible y las advertencias más fáciles de reconocer.",
+    "Mientras llegan los cambios, la práctica sigue siendo la misma: revise el nombre y el monto antes de confirmar, desconfíe de quien le presione para transferir con urgencia y, si envió dinero por error o fue víctima de un engaño, avise de inmediato a su banco por sus canales oficiales."
+  ]
+}

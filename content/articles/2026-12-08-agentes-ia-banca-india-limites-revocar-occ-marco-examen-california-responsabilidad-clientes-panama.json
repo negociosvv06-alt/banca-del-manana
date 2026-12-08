@@ -1,0 +1,53 @@
+{
+  "id": "agentes-ia-limites-revocar-rbi-occ-marco-california-responsabilidad-panama-2026-12-08",
+  "section": "fintech",
+  "type": "analisis",
+  "title": "Agentes de IA en la banca: la India pide límites claros y que el cliente pueda revocarlos, EE. UU. publica cómo examinará la IA en los bancos y California cuestiona que los clientes carguen con las pérdidas; qué significa para Panamá",
+  "date": "2026-12-08",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "Business Standard – Banks must set clear limits on AI agents: RBI Deputy Governor Swaminathan",
+      "url": "https://www.business-standard.com/finance/news/institutions-must-set-clear-limits-on-ai-agents-rbi-dg-swaminathan-j-126120700881_1.html",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "Morgan Lewis – OCC Issues AI Supervisory Framework for Bank Examination",
+      "url": "https://www.morganlewis.com/pubs/2026/12/occ-issues-ai-supervisory-framework-for-bank-examination",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "Reuters (vía Investing.com) – US banks face pushback on efforts to shift liability for AI agents to consumers",
+      "url": "https://www.investing.com/news/stock-market-news/us-banks-face-pushback-on-efforts-to-shift-liability-for-ai-agents-to-consumers-5070296",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "Reuters (vía StreetInsider) – ECB reviewing banks' plans to tackle cyber threats from frontier AI models",
+      "url": "https://www.streetinsider.com/Reuters/ECB+reviewing+banks%27+plans+to+tackle+cyber+threats+from+frontier+AI+models/27443946.html",
+      "date": "2026-12-07"
+    }
+  ],
+  "body": [
+    "Los agentes de inteligencia artificial (IA) ya no solo responden preguntas: pueden planificar tareas, comparar precios, pagar una compra o mover dinero en nombre de una persona. Ese salto, de la recomendación a la acción, es el que tiene ocupados a los supervisores bancarios. Solo el lunes 7 de diciembre coincidieron cuatro señales en la misma dirección: la India, Estados Unidos, el estado de California y el Banco Central Europeo (BCE) dejaron claro que, cuanto más autónoma sea la IA dentro de un banco, más control, supervisión humana y claridad sobre responsabilidades habrá que exigir.",
+    "## India: el cliente debe poder limitar y revocar al agente",
+    "El Banco de la Reserva de la India (RBI) publicó el lunes un discurso de su vicegobernador Swaminathan J, pronunciado el 20 de noviembre en Singapur. Según Business Standard, el funcionario pidió a los bancos fijar límites claros a lo que un agente de IA puede hacer en nombre del cliente y darle al usuario la capacidad de monitorear, restringir o revocar ese permiso.",
+    "Su ejemplo es sencillo: pedirle a un asistente que analice los gastos del mes no equivale a autorizarlo a comprar o transferir. Y planteó la pregunta de fondo: ¿cómo distingue el sistema de monitoreo del banco entre una transacción que el cliente quiso hacer y una que ejecutó un agente usando credenciales legítimas, pero sin que el cliente la quisiera? Su conclusión resume el debate: las instituciones pueden delegar tareas en la tecnología, pero no la responsabilidad por sus consecuencias.",
+    "Swaminathan también advirtió que, si muchos bancos usan modelos y datos parecidos, sus reacciones ante el mercado podrían moverse en bloque y amplificar la inestabilidad. Y pidió a los supervisores pasar del cumplimiento en papel a la capacidad demostrada: no basta con tener una política de gobierno de IA, hay que probar que la gerencia puede detectar e intervenir cuando un sistema automático se comporta de forma inesperada.",
+    "## Estados Unidos: más autonomía, más escrutinio",
+    "El mismo día, el bufete Morgan Lewis analizó el marco de supervisión que la Oficina del Contralor de la Moneda (OCC), regulador de los bancos nacionales en EE. UU., emitió el 4 de noviembre mediante el Boletín 2026-54. Según ese análisis, es la primera guía de una agencia bancaria federal dedicada específicamente a cómo sus examinadores evaluarán el uso de IA, incluida la generativa y la de agentes. Un detalle curioso: el documento usa el término «superinteligencia» en lugar de «inteligencia artificial», en línea con una orden ejecutiva presidencial del 29 de septiembre.",
+    "El marco organiza 16 componentes en seis pilares: propósito, riesgo, control, supervisión, resiliencia y aseguramiento. La idea central es proporcionalidad: un agente autorizado a ejecutar transacciones de clientes merece mucho más escrutinio que una herramienta que solo ayuda a redactar documentos internos. Morgan Lewis aclara que el marco no crea normas nuevas ni obligaciones exigibles; es una lente común para los examinadores, dentro de las categorías de riesgo que ya existen.",
+    "## California: ¿quién paga si el agente se equivoca?",
+    "La tercera señal viene del lado del consumidor. Según Reuters, la agencia de protección al consumidor de California revisa si los grandes bancos están trasladando de forma injusta a sus clientes las pérdidas causadas por agentes de IA que ellos mismos conectaron a sus cuentas. Reuters reporta que Wells Fargo, JPMorgan Chase, Bank of America y Citi cambiaron recientemente sus contratos o advertencias para dejar al cliente como responsable de lo que haga un agente con acceso a su cuenta.",
+    "Rohit Chopra, secretario de la agencia californiana, lo planteó así: cuando el agente hace algo que el cliente no autorizó o no quería, ¿de quién es la culpa? Su preocupación es que los bancos estén pasando al consumidor una responsabilidad que debería ser del banco o del proveedor de IA. Reuters recuerda que en EE. UU. la Regulación E limita en la mayoría de los casos la responsabilidad del cliente por transferencias no autorizadas, y que la situación de un agente con acceso que hace transferencias no deseadas es una zona gris que los reguladores todavía no han aclarado.",
+    "## Europa: la otra cara del riesgo",
+    "Mientras tanto, según Reuters, la jefa de supervisión del BCE, Claudia Buch, dijo el lunes que el banco central revisa los planes que pidió en julio a los bancos bajo su supervisión para enfrentar los riesgos de ciberseguridad de los modelos de IA más avanzados, y que compartirá hallazgos y buenas prácticas con la industria. La IA no solo es una herramienta de los bancos: también puede ser un arma en manos de atacantes.",
+    "## Qué significa para Panamá",
+    "En Panamá todavía no hay una norma específica sobre agentes de IA en la banca. Pero las preguntas que se hacen en Mumbai, Washington, Sacramento y Fráncfort son las mismas que tarde o temprano llegarán aquí, porque los clientes panameños usan los mismos asistentes y aplicaciones globales. Para bancos y fintech locales, algunas preguntas útiles desde hoy:",
+    "- ¿Nuestros sistemas pueden distinguir una operación hecha por una persona de una hecha por un agente automatizado?",
+    "- ¿El cliente puede ver, limitar y revocar en un solo lugar los permisos que dio a terceros?",
+    "- ¿Nuestros contratos explican con lenguaje claro quién responde en cada escenario, sin dejar al cliente desprotegido?",
+    "- ¿Cada uso de IA tiene un nivel de control proporcional a su impacto, con supervisión humana donde el error cuesta dinero al cliente?",
+    "Para el usuario, la recomendación práctica es simple. No entregue su usuario, contraseña ni códigos de verificación a ninguna aplicación de IA que no sea un canal oficial de su banco. Lea las condiciones antes de conectar un asistente a sus cuentas. Y si detecta un movimiento que no reconoce, comuníquese de inmediato con su banco por sus canales oficiales y, si no obtiene respuesta satisfactoria, presente su reclamo ante la Superintendencia de Bancos de Panamá."
+  ]
+}
