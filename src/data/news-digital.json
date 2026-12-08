@@ -1,5 +1,152 @@
 [
   {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
+    "id": "qivalis-inicia-emision-eurqi-ethereum-socios-seleccionados-2026-12-08",
+    "title": "Qivalis, el consorcio de 37 bancos europeos, inicia la emisión de su stablecoin en euros EURqi en Ethereum",
+    "summary": "La emisora con sede en Ámsterdam publicó el libro blanco de EURqi y comenzó a emitirlo en Ethereum, por ahora solo para socios seleccionados que lo integran en sus sistemas mientras se prueban la emisión y el reembolso en condiciones reales. Las cotizaciones públicas están previstas para inicios de 2027. Qivalis pertenece a 37 bancos de 15 países, entre ellos ING, UniCredit y CaixaBank, y en octubre recibió autorización del banco central neerlandés como entidad de dinero electrónico.",
+    "date": "2026-12-08",
+    "source": "Cointelegraph",
+    "url": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners",
+    "country": "Unión Europea",
+    "lang": "en",
+    "tags": [
+      "banca",
+      "stablecoins",
+      "euro",
+      "MiCA"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
+    "id": "project-faro-21-instituciones-270-millones-stablecoin-dolar-2027-2026-12-08",
+    "title": "Project Faro reúne unos 270 millones de dólares de 21 instituciones para lanzar una stablecoin en dólares en 2027",
+    "summary": "Según Bloomberg, un consorcio de 21 instituciones financieras comprometió cerca de 270 millones de dólares para financiar unos cinco años de operación de Project Faro, que busca lanzar una stablecoin en dólares en el primer semestre de 2027 y luego una en euros, con la meta de cubrir las monedas del G7. Varios de sus bancos participan también en otras iniciativas como Qivalis.",
+    "date": "2026-12-08",
+    "source": "Coinsinsight (citando a Bloomberg)",
+    "url": "https://coinsinsight.com/1111944343/Global-Banks-Pledge-270M-For-Stablecoin-Project-Aiming-2027-Launch",
+    "country": "Internacional",
+    "lang": "en",
+    "tags": [
+      "banca",
+      "stablecoins",
+      "consorcios bancarios"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
+    "id": "bny-ripple-amplian-alianza-emision-reembolso-rlusd-2026-12-08",
+    "title": "BNY amplía su alianza con Ripple a la emisión y el reembolso de la stablecoin RLUSD",
+    "summary": "La presidenta de Ripple, Monica Long, explicó que la cooperación con BNY, que empezó con la custodia de las reservas de RLUSD, se extiende ahora a la emisión y el reembolso directos y a infraestructura de pagos corporativos. Ripple busca usar RLUSD para liquidaciones entre empresas del grupo y gestión de liquidez; la capitalización de la stablecoin llegó a 2.600 millones de dólares este año.",
+    "date": "2026-12-08",
+    "source": "Digital Today",
+    "url": "https://www.digitaltoday.co.kr/en/view/136555/ripple-teams-up-with-bny-to-expand-rlusd-issuance-and-redemption",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "tags": [
+      "banca",
+      "stablecoins",
+      "custodia",
+      "pagos corporativos"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
+    "id": "senado-eeuu-avanza-paquete-nominados-sec-cftc-2026-12-08",
+    "title": "El Senado de EE. UU. avanza el paquete que incluye a cuatro nominados a la SEC y la CFTC",
+    "summary": "El Senado aprobó 51 a 43 una resolución que permite considerar en bloque 103 nominaciones presidenciales, entre ellas Steven Levine y Kristin Johnson para la SEC y Nathan Anonick y Matthew Rowland para la CFTC. Sus nombramientos aún requieren la confirmación final, en momentos en que ambas agencias preparan normas sobre negociación de criptoactivos, tokenización de valores y mercados de predicción.",
+    "date": "2026-12-08",
+    "source": "crypto.news",
+    "url": "https://crypto.news/us-senate-advances-sec-cftc-nominees-final-confirmation/",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "tags": [
+      "regulación",
+      "SEC",
+      "CFTC"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
+    "id": "punjab-sind-bank-app-rupia-digital-cbdc-2026-12-08",
+    "title": "Punjab & Sind Bank lanza su aplicación de rupia digital para operaciones con la CBDC de la India",
+    "summary": "El banco público indio presentó 'Digital Rupee by PSB', disponible en Google Play y App Store, para que sus clientes realicen transacciones con la rupia digital (e₹) del Banco de la Reserva de la India. La entidad busca promover la adopción de la CBDC minorista, que sigue en fase piloto y se ofrece al público a través de aplicaciones de bancos participantes.",
+    "date": "2026-12-08",
+    "source": "PSU Connect",
+    "url": "https://www.psuconnect.in/bank-news/punjab-sind-bank-launches-digital-rupee-by-psb-mobile-app-for-cbdc-transactions",
+    "country": "India",
+    "lang": "en",
+    "tags": [
+      "banca",
+      "CBDC",
+      "rupia digital"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
+    "id": "mastercard-bancos-eeuu-interes-pagos-empresariales-stablecoins-2026-12-07",
+    "title": "Mastercard: los bancos de EE. UU. muestran creciente interés en pagos empresariales con stablecoins",
+    "summary": "Raj Dhamodharan, responsable de blockchain y activos digitales de Mastercard, afirmó que los bancos estadounidenses exploran cada vez más las stablecoins para pagos comerciales entre empresas, un uso que hace dos años pocas entidades habrían considerado. Lo atribuye a una mayor claridad regulatoria y a la demanda de liquidaciones más rápidas.",
+    "date": "2026-12-07",
+    "source": "FinanceFeeds",
+    "url": "https://financefeeds.com/mastercard-says-us-banks-are-increasingly-interested-in-stablecoin-based-business-payments/",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "tags": [
+      "banca",
+      "stablecoins",
+      "pagos"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
+    "id": "econ-parlamento-europeo-aprueba-supervision-esma-grandes-proveedores-cripto-2026-12-07",
+    "title": "La comisión ECON del Parlamento Europeo respalda que ESMA supervise directamente a los grandes proveedores cripto",
+    "summary": "La Comisión de Asuntos Económicos y Monetarios aprobó por 38 votos a favor y 8 en contra el reglamento principal del paquete de integración y supervisión de mercados, que otorga a ESMA la supervisión directa de los proveedores de criptoactivos 'significativos', además de entidades de contrapartida central y depositarios centrales. El texto aún debe negociarse con el Consejo de la UE.",
+    "date": "2026-12-07",
+    "source": "Territorio Blockchain",
+    "url": "https://territorioblockchain.com/en/econ-committee-approves-esma-supervision-major-crypto-exchanges/",
+    "country": "Unión Europea",
+    "lang": "en",
+    "tags": [
+      "regulación",
+      "ESMA",
+      "MiCA",
+      "exchanges"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
+    "id": "corea-ley-activos-digitales-estancada-limites-propiedad-exchanges-2026-12-07",
+    "title": "La ley de activos digitales de Corea del Sur se estanca por los límites a la propiedad de los exchanges",
+    "summary": "El proyecto del Gobierno limitaría la participación de los grandes accionistas en los exchanges al 20 % (34 % para financieras aprobadas por la FSC), punto que dominó la primera audiencia pública y dejó sin debatir quién podrá emitir stablecoins en wones y el régimen de licencias. La FSC prepara una nueva audiencia y se prevé que el proyecto no llegue a la subcomisión de revisión el 8 de diciembre.",
+    "date": "2026-12-07",
+    "source": "Chosun Biz",
+    "url": "https://biz.chosun.com/en/en-finance/2026/12/07/5ITTK2N2J5B5NNQYVLQ54P63HI/",
+    "country": "Corea del Sur",
+    "lang": "en",
+    "tags": [
+      "regulación",
+      "stablecoins",
+      "exchanges"
+    ]
+  },
+  {
     "id": "lloyds-lanza-billetera-blockchain-depositos-tokenizados-fondos-monetarios-2026-12-07",
     "title": "Lloyds lanza una billetera en blockchain pública para depósitos tokenizados y fondos monetarios tokenizados",
     "summary": "Lloyds anunció una billetera privada de activos digitales en una blockchain pública para un grupo inicial de clientes corporativos e institucionales, con ampliación prevista para 2027. Los clientes pueden convertir depósitos de su cuenta en depósitos tokenizados y comprar o vender fondos del mercado monetario tokenizados con entrega y pago simultáneos. El banco se presenta como el primer prestamista británico con este servicio; días antes, Lloyds Bank, Bank of Scotland y Lloyds Bank Corporate Markets quedaron inscritos en el registro de criptoactivos de la FCA para fines de prevención de lavado.",
