@@ -1,0 +1,64 @@
+{
+  "id": "acciones-eeuu-23-horas-sesion-nocturna-nasdaq-nyse-arca-ordenes-limitadas-bandas-20-liquidez-riesgos-panama-2026-12-09",
+  "section": "inversiones",
+  "type": "educativo",
+  "title": "Las acciones de EE. UU. ya se negocian 23 horas al día, cinco días a la semana: cómo funciona la nueva sesión nocturna de 9:00 p. m. a 4:00 a. m. (la misma hora en Panamá), por qué solo admite órdenes limitadas, qué son las bandas de 20 % y qué riesgos implica operar de madrugada",
+  "date": "2026-12-09",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "SEC – Statement on the Commencement of Overnight Trading on U.S. Exchanges (presidente Paul S. Atkins)",
+      "url": "https://www.sec.gov/newsroom/speeches-statements/atkins-statement-commencement-overnight-trading-120726-statement-commencement-overnight-trading-us-exchanges",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "Intercontinental Exchange / NYSE – NYSE Introduces Extended Trading Hours, Expanding Market Access for Global Investors",
+      "url": "https://ir.theice.com/press/news-details/2026/NYSE-Introduces-Extended-Trading-Hours-Expanding-Market-Access-for-Global-Investors/default.aspx",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "NYSE – Extended-hours FAQs for members (v5.0, noviembre de 2026; consultado el 9 de diciembre)",
+      "url": "https://www.nyse.com/publicdocs/nyse/NYSE_Extended_Hours_Trading_FAQ.pdf",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "CNBC – U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+      "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+      "date": "2026-12-06"
+    },
+    {
+      "name": "Reuters (vía Euronext) – Stocks rise along with tech shares; US dollar up before Fed decision",
+      "url": "https://live.euronext.com/en/financial-news/stocks-rise-along-tech-shares-us-dollar-fed-decision",
+      "date": "2026-12-08"
+    }
+  ],
+  "body": [
+    "El horario principal de la bolsa en Estados Unidos sigue siendo de 9:30 a. m. a 4:00 p. m., hora del Este, pero desde el domingo 6 de diciembre a las 9:00 p. m. ese ya no es el único momento para negociar acciones en las bolsas registradas. Desde entonces, cinco bolsas de valores registradas en EE. UU. ofrecen una sesión nocturna que lleva la negociación de acciones a 23 horas al día, cinco días a la semana. El presidente de la Comisión de Bolsa y Valores (SEC), Paul S. Atkins, lo calificó como «un hito importante» en la evolución del mercado.",
+    "Para quien invierte desde Panamá hay un detalle práctico: en diciembre, la hora del Este de EE. UU. coincide con la hora de Panamá (ambas están cinco horas detrás del tiempo universal). Es decir, la nueva sesión va de 9:00 p. m. a 4:00 a. m. en su reloj.",
+    "## Cómo queda el día de negociación",
+    "Según la guía de preguntas frecuentes de la Bolsa de Nueva York (NYSE) para sus miembros, NYSE Arca opera ahora cuatro sesiones:",
+    "- Nocturna: de 9:00 p. m. a 4:00 a. m. Es nueva y abre con negociación continua, sin subasta de apertura.",
+    "- Temprana: de 4:00 a. m. a 9:30 a. m.",
+    "- Principal: de 9:30 a. m. a 4:00 p. m. No cambia.",
+    "- Tardía: de 4:00 p. m. a 8:00 p. m.",
+    "Entre las 8:00 p. m. y las 9:00 p. m. hay una pausa de una hora. La sesión nocturna corre de domingo a jueves por la noche. Según Intercontinental Exchange (ICE), dueña de la NYSE, todas las acciones, fondos cotizados (ETF), certificados de acciones extranjeras (ADR) y fondos cerrados listados en EE. UU. pueden negociarse en ese horario. La subasta de cierre de las 4:00 p. m. sigue fijando el precio oficial de cierre.",
+    "Nasdaq abrió una sesión nocturna en el mismo horario. La SEC destacó que los datos consolidados del mercado también se publican durante la noche, lo que mejora la transparencia.",
+    "## Las reglas que protegen al inversionista de madrugada",
+    "La sesión nocturna no funciona igual que la diurna. La guía de la NYSE indica que las órdenes de mercado —las que compran o venden «al precio que haya»— no están permitidas en las sesiones nocturna y temprana, y se rechazan. En la práctica, hay que usar órdenes limitadas, en las que usted fija el precio máximo que está dispuesto a pagar o el mínimo que acepta recibir.",
+    "Además, ICE explica que durante la noche rigen «collares» de precio fijados en 20 % por encima y por debajo de los precios de referencia del cierre del día anterior: limitan cuánto puede moverse una acción en esa sesión. La SEC añadió que el plan de límites de volatilidad del mercado adoptó controles modificados para el horario nocturno.",
+    "La misma guía obliga a los intermediarios a advertir a sus clientes, antes de aceptar órdenes en horario extendido, sobre los riesgos materiales: menor liquidez, mayor volatilidad, precios cambiantes, efecto exagerado de las noticias y diferenciales más amplios entre el precio de compra y el de venta.",
+    "## Más horas no significa mejores precios",
+    "La ventaja es evidente: poder reaccionar a una noticia de Asia, a un resultado corporativo publicado de noche o a un hecho geopolítico sin esperar a la campana de apertura. Pero CNBC recoge la advertencia del analista Owen Lau, de Clear Street: la liquidez nocturna probablemente seguirá siendo más delgada que en el horario regular, lo que puede traducirse en diferenciales más amplios y movimientos bruscos de precio con volúmenes relativamente pequeños.",
+    "Un dato de Reuters ayuda a dimensionarlo: el lunes 7 de diciembre se negociaron unos $19,000 millones en acciones estadounidenses antes de la apertura, equivalentes a cerca de 4 % de lo negociado en la sesión oficial de ese día. El grueso del volumen sigue concentrado en el horario de siempre.",
+    "Tampoco todos los intermediarios ofrecen el nuevo horario. CNBC detalla que algunas plataformas ya permitían operar de noche desde hace años a través de sistemas alternativos, que Fidelity planea ampliarlo por fases hacia 2027 y que Vanguard ofrece un horario extendido limitado. Si usted invierte a través de un puesto de bolsa o una plataforma, pregunte si ofrece la sesión nocturna, con qué tipos de orden y qué cobra.",
+    "## Atención a los feriados",
+    "La guía de la NYSE detalla el calendario de fin de año: por Navidad, la sesión tardía del jueves 24 de diciembre termina a las 5:00 p. m. y la negociación se reanuda con la sesión nocturna del domingo 27 a las 9:00 p. m. Por Año Nuevo, la última sesión es la tardía del jueves 31 de diciembre hasta las 8:00 p. m. y se retoma el domingo 3 de enero a las 9:00 p. m.",
+    "## Qué tener en cuenta",
+    "- Operar más horas no le obliga a hacerlo. Para quien invierte a largo plazo en fondos indexados, el horario nocturno cambia poco su estrategia.",
+    "- Si opera de noche, use órdenes limitadas con precios razonables y revise el diferencial antes de confirmar.",
+    "- Una noticia nocturna puede mover mucho una acción con poco volumen; ese precio no siempre se sostiene al día siguiente.",
+    "- Lea la divulgación de riesgos que su intermediario debe entregarle y confirme que esté regulado. En Panamá, la Superintendencia del Mercado de Valores (SMV) supervisa a los intermediarios locales.",
+    "Descargo: este artículo es educativo e informativo y no constituye una recomendación de inversión ni una oferta de compra o venta de valores. Los rendimientos pasados no garantizan resultados futuros. Antes de invertir, evalúe su perfil de riesgo y consulte a un asesor autorizado por la Superintendencia del Mercado de Valores (SMV)."
+  ]
+}

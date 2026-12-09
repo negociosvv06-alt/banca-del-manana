@@ -1,0 +1,57 @@
+{
+  "id": "walmart-pagar-desde-cuenta-bancaria-tiempo-real-fiserv-now-tarjetas-comisiones-yappy-ach-xpress-panama-2026-12-09",
+  "section": "pagos",
+  "type": "analisis",
+  "title": "Walmart ya cobra directo desde la cuenta bancaria y en tiempo real: qué es el «pago con cuenta» (pay by bank), por qué puede costarle al comercio mucho menos que una tarjeta, qué gana o pierde el comprador y qué le falta a Panamá con Yappy, ACH Xpress y Kuara",
+  "date": "2026-12-09",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "Fiserv (GlobeNewswire) – Fiserv Launches Real-Time Pay by Bank for Walmart Customers",
+      "url": "https://www.globenewswire.com/news-release/2026/12/08/3417200/0/en/fiserv-launches-real-time-pay-by-bank-for-walmart-customers.html",
+      "date": "2026-12-08"
+    },
+    {
+      "name": "PaymentsJournal – Real Time Pay-by-Bank Comes to Walmart: Who’s Next?",
+      "url": "https://www.paymentsjournal.com/real-time-pay-by-bank-comes-to-walmart-whos-next/",
+      "date": "2026-12-08"
+    },
+    {
+      "name": "Banco Nacional de la República Checa (CNB) – Instant payments to become available in euro; koruna instant payments are now the norm in the Czech Republic",
+      "url": "https://www.cnb.cz/en/cnb-news/press-releases/Instant-payments-to-become-available-ineuro-koruna-instant-payments-are-now-the-norm-inthe-Czech-Republic/",
+      "date": "2026-12-08"
+    },
+    {
+      "name": "Nexo – Yappy ya funciona con 7 bancos en Panamá: revisa si está el tuyo",
+      "url": "https://nexo.la/yappy-bancos-conectados-comisiones/",
+      "date": "2026-10-08"
+    },
+    {
+      "name": "Nexo – Yappy, ACH y Kuara: el puente para que se hablen ya tiene fecha",
+      "url": "https://nexo.la/interoperabilidad-pagos-riel-banco-nacional/",
+      "date": "2026-08-19"
+    }
+  ],
+  "body": [
+    "El minorista más grande de Estados Unidos dio el 8 de diciembre un paso que muchos en la industria de pagos esperaban desde hace años. Fiserv, empresa estadounidense de pagos y tecnología financiera, anunció el lanzamiento de un «pago con cuenta» (pay by bank) en tiempo real para los clientes de Walmart: quien compra en la aplicación de Walmart o en Walmart.com puede pagar directamente desde su cuenta bancaria, sin tarjeta, y si su banco o cooperativa participa en la red NOW de Fiserv, el dinero se mueve al instante.",
+    "## Qué cambió exactamente",
+    "Walmart ya permitía pagar desde la cuenta desde junio de 2024, pero por la vía ACH tradicional, que en Estados Unidos puede tardar días. Según PaymentsJournal, en septiembre de 2024 ambas empresas probaron la versión en tiempo real y lo que llega ahora es el despliegue comercial. Fiserv afirma que unas 1,600 entidades financieras estadounidenses participan en la red NOW, que procesó cerca de $350,000 millones en transacciones instantáneas el año pasado.",
+    "Para el comprador, el beneficio más visible es la rapidez: ve el saldo descontado de inmediato y, si devuelve un producto, el reembolso también puede llegar al instante, en lugar de esperar los días que toma un reembolso por ACH. Walmart lo presenta como «más opciones y acceso más rápido a su dinero».",
+    "## Por qué a los comercios les interesa",
+    "El motivo de fondo es el costo. PaymentsJournal recuerda que aceptar tarjetas de crédito le cuesta al comercio, típicamente, entre 1.5 % y 3 % de cada venta, y cita una nota de la Reserva Federal que, con base en reportes de Plaid y Adyen, estimó que los pagos desde la cuenta podrían ahorrar entre 40 % y 85 % frente a las tarjetas de crédito, con matices según el proveedor, el volumen y la mezcla de pagos.",
+    "Europa ofrece otra referencia. El mismo 8 de diciembre, el banco central de la República Checa informó que desde el 9 de enero de 2027 todos sus bancos deberán recibir pagos instantáneos en euros, y que su sistema de pagos instantáneos en coronas opera «a una quincuagésima parte» de lo que los sistemas de tarjetas cuestan a personas y empresas, según su gobernador, Aleš Michl. El banco central también recordó que, a más tardar en julio de 2027, los bancos deberán verificar que el nombre del beneficiario coincida con el titular de la cuenta antes de cada pago en euros.",
+    "## El problema: alguien tiene que pagar la infraestructura",
+    "Si el pago con cuenta es más barato para el comercio, ¿por qué no se ha masificado? Porque las tarjetas generan ingresos importantes para los bancos emisores a través de la comisión de intercambio, que paga el lado del comercio. PaymentsJournal señala que la apuesta de Fiserv es que los bancos que reciben y procesan estos pagos cobren una comisión por la transacción. Fiserv lo describe como una «nueva oportunidad para monetizar» operaciones que antes iban por ACH. La economía del modelo aún está por demostrarse.",
+    "Y hay otros puntos que el comprador debe considerar. Al pagar con tarjeta de crédito, el consumidor suele contar con mecanismos de disputa o contracargo propios de las marcas, además de los plazos de pago de la tarjeta. En un pago desde la cuenta, el dinero sale de inmediato; por eso conviene revisar qué protecciones y procesos de reclamo ofrece cada servicio antes de usarlo, sobre todo en compras grandes o con comercios poco conocidos.",
+    "## Y en Panamá, ¿dónde estamos?",
+    "Panamá tiene rieles instantáneos, pero fragmentados. Según un recuento de Nexo de octubre, Yappy funcionaba entonces con siete bancos y tiene un tope de $1,000 por envío a otra persona; para el comercio, cobrar con Yappy cuesta 1 % más ITBMS (1.07 %), frente al 3.00 % que publicaban Banco General y Banistmo por cobrar con Visa o Mastercard en datáfono. En la aplicación de Banistmo, Kuara y Xpress permitían envíos de hasta $5,000: Kuara sin costo y Xpress a $0.50 más ITBMS, siempre según Nexo.",
+    "La diferencia de costo para el comercio existe, como en Estados Unidos. Lo que falta es que los sistemas se hablen entre sí. En agosto, el superintendente de Bancos, Milton Ayón, explicó ante la Comisión de Presupuesto de la Asamblea que el Banco Nacional trabaja en un riel para que Yappy, ACH y Kuara se transfieran dinero en tiempo real, con meta de cierre en 2026 y, en el peor caso, 2027. Según Nexo, el sistema de liquidación bruta en tiempo real del Banco Nacional ya liquida Yappy, Kuara, ACH Directo, ACH Xpress y Clave. Al momento de escribir esta nota no encontramos un anuncio de fecha de lanzamiento de ese riel.",
+    "## Qué hacer mientras tanto",
+    "- Si usted tiene un negocio, compare lo que paga por cada método de cobro: tarjeta, Yappy, transferencia. La diferencia puede ser relevante en su margen.",
+    "- Si usted compra, verifique siempre el nombre del destinatario antes de confirmar una transferencia instantánea: una vez enviada, recuperarla es difícil.",
+    "- No comparta su usuario, contraseña ni códigos de verificación con ningún comercio o aplicación para «pagar desde su cuenta». Los servicios legítimos operan dentro de la aplicación de su banco o con autorización formal de este.",
+    "- Pregunte a su banco cuánto cobra por ACH Xpress y cuál es su límite diario: cada entidad fija los suyos.",
+    "Que Walmart cobre al instante desde la cuenta no cambiará mañana cómo pagamos en Panamá, pero confirma hacia dónde va la industria: pagos más baratos para el comercio, inmediatos para el cliente y, cuando funcionan bien, interoperables entre bancos."
+  ]
+}

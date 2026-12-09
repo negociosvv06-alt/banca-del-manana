@@ -1,0 +1,55 @@
+{
+  "id": "ia-prepara-cliente-confirma-mercado-pago-mago-itau-alerta-pix-dib-agentes-limites-panama-2026-12-09",
+  "section": "fintech",
+  "type": "analisis",
+  "title": "La IA bancaria que prepara, avisa y deja que usted decida: Mercado Pago lanza «Mago» en Chile, Itaú detiene con una alerta los pagos Pix sospechosos y el banco DIB pone dueños y límites a sus agentes; qué conviene exigir en Panamá",
+  "date": "2026-12-09",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "next+ (nextplus.ai) – Mercado Pago lanza a Mago, asistente financiero con IA",
+      "url": "https://nextplus.ai/noticias/mercado-pago-lanza-a-mago-asistente-financiero-con-ia",
+      "date": "2026-12-06"
+    },
+    {
+      "name": "Folha de Pernambuco – Itaú Unibanco lança alerta com IA para prevenir golpes via Pix em empresas",
+      "url": "https://www.folhape.com.br/colunistas/tecnologia-e-games/itau-unibanco-lanca-alerta-com-ia-para-prevenir-golpes-via-pix-em-empresas/61278/",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "Reuters (vía Investing.com) – US banks face pushback on efforts to shift liability for AI agents to consumers",
+      "url": "https://www.investing.com/news/stock-market-news/us-banks-face-pushback-on-efforts-to-shift-liability-for-ai-agents-to-consumers-5070296",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "Dubai Islamic Bank (DIB) – DIB Advances AI Adoption Across Its Banking Operations Through Strategic Collaboration with Microsoft and HCLTech",
+      "url": "https://www.dib.ae/about-us/news/2026/12/09/dib-advances-ai-adoption-across-its-banking-operations-through-strategic-collaboration-with-microsoft-and-hcltech",
+      "date": "2026-12-09"
+    }
+  ],
+  "body": [
+    "Durante buena parte de 2026, la conversación sobre inteligencia artificial (IA) en la banca giró alrededor de los «agentes» que actúan por su cuenta: robots que pagan, transfieren o compran en nombre del cliente. En los últimos días, tres anuncios desde lugares muy distintos —Chile, Brasil y Emiratos Árabes Unidos— apuntan a un modelo más prudente: la IA prepara la operación, explica o avisa, pero la decisión final sigue siendo de una persona.",
+    "## Chile: un asistente que prepara, pero no ejecuta solo",
+    "Según next+, Mercado Pago, la cuenta digital de Mercado Libre, presentó en Chile a «Mago», la evolución de su asistente personal con IA. En lugar de navegar por varios menús, el usuario puede escribir, enviar una nota de voz o compartir una fotografía para plantear una necesidad financiera o administrativa dentro de la aplicación.",
+    "Hay tres detalles de diseño que vale la pena subrayar. Primero, la herramienta accede solo a la información financiera que el usuario autorizó previamente. Segundo, Mago «asiste, explica y prepara» la operación, pero la persona debe revisarla y confirmarla antes de que se ejecute. Tercero, la empresa insiste en que la IA no toma decisiones automatizadas por el usuario ni sustituye la asesoría profesional. Para pequeños negocios, el asistente permite consultar las ventas en lenguaje natural, automatizar cobros recurrentes y preparar pagos a proveedores y empleados.",
+    "La reseña indica que en sus primeras semanas en Chile el asistente acumuló más de 2.2 millones de conversaciones y recuerda que Mercado Pago opera en ocho países de América Latina, con más de 88 millones de usuarios activos mensuales. Panamá no figura entre los mercados mencionados en el anuncio.",
+    "## Brasil: una pausa antes de confirmar el pago",
+    "El segundo caso es de seguridad. Según la Folha de Pernambuco, Itaú Unibanco presentó el 3 de diciembre su «Alerta de Seguridad PJ» para empresas en su aplicación Itaú Empresas y en su banca por internet. La función usa IA para analizar en tiempo real el contexto, el historial y el comportamiento de una transferencia por Pix, el sistema de pagos instantáneos de Brasil. Si detecta señales de estafa, muestra un aviso antes de que el cliente confirme.",
+    "El sistema no bloquea la transacción. El mensaje cambia según el riesgo: puede informar, por ejemplo, que la cuenta de destino ya recibió denuncias, o advertir sobre estafas conocidas como la del «falso abogado», la de la «falsa central» telefónica o la que pide compartir la pantalla del celular. Incluso hace vibrar el teléfono para llamar la atención. «El gran objetivo es traer un momento de pausa para el cliente», explicó Ana Paula Cerchiari, directora de Pagos para pymes del banco, quien aclaró que la intención no es trasladar la responsabilidad de la seguridad al usuario.",
+    "Según el banco, en la versión que ya usan las personas naturales el recurso logra proteger a uno de cada dos clientes que podrían ser víctimas de estafa. La versión para empresas se ampliará de forma gradual hasta fin de año. El contexto lo explica: una encuesta de Sebrae y FGV IBRE citada en la nota encontró que 44 % de los pequeños negocios brasileños fue blanco de intentos de estafa digital o telefónica en los 12 meses anteriores.",
+    "## Emiratos Árabes Unidos: cada proyecto con un dueño",
+    "El tercer anuncio es de hoy. Dubai Islamic Bank (DIB) informó una colaboración con Microsoft y HCLTech para la siguiente fase de su programa de IA. Sus áreas de enfoque son el servicio al cliente y el apoyo a decisiones, el riesgo y la cobranza, la vigilancia de delitos financieros y la productividad de los empleados. El banco evaluará además dónde la IA basada en agentes puede ejecutar tareas de varios pasos «dentro de límites definidos», con supervisión humana.",
+    "Lo más interesante es el método. «Cada iniciativa necesita un dueño claro, un propósito de negocio definido y una forma de evaluar sus resultados. A medida que la IA asume tareas más complejas, el juicio humano y la rendición de cuentas deben seguir siendo centrales», dijo el director ejecutivo del grupo, Adnan Chilwan. El comunicado precisa que DIB conserva la responsabilidad de aprobar la adopción de cada aplicación.",
+    "## El patrón común",
+    "Los tres casos comparten una idea: la IA reduce pasos y detecta señales que una persona no ve, pero el momento crítico —confirmar un pago, mover dinero, tomar una decisión— queda en manos humanas y con reglas claras. Es un contraste con el debate de las últimas semanas en Estados Unidos, donde, según Reuters, la autoridad de protección al consumidor de California examina las cláusulas con que grandes bancos buscan trasladar al cliente las pérdidas causadas por agentes de IA conectados a sus cuentas, incluso cuando el agente hace algo que el cliente no quería.",
+    "## Qué conviene exigir en Panamá",
+    "Los bancos y billeteras que operan en Panamá también están incorporando asistentes y controles automáticos. Como cliente, estas son preguntas razonables ante cualquier herramienta con IA:",
+    "- ¿A qué datos accede exactamente y cómo puedo retirar ese permiso?",
+    "- ¿Puede ejecutar pagos por sí sola o siempre me pide confirmar?",
+    "- ¿Me avisa antes de transferir a una cuenta con reportes de fraude, o solo después?",
+    "- ¿Quién responde si la herramienta comete un error y por qué canal reclamo?",
+    "Y una regla que ninguna IA cambia: su banco nunca le pedirá por chat, llamada o mensaje su contraseña, PIN o código de un solo uso. Si un aviso de seguridad aparece en su aplicación, léalo con calma antes de seguir. Esa pausa, como demuestra el caso de Itaú, puede ser la diferencia entre un susto y una pérdida.",
+    "Nota: este artículo es informativo y no constituye una recomendación sobre productos o entidades financieras específicas."
+  ]
+}

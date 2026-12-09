@@ -1,0 +1,46 @@
+{
+  "id": "opinion-ia-fabrica-clientes-inexistentes-mulas-digitales-gafilat-acuerdo-1-2026-geolocalizacion-verificar-persona-no-solo-cedula-panama-2026-12-09",
+  "section": "opinion",
+  "type": "opinion",
+  "title": "Opinión: si la IA ya fabrica clientes que no existen, comprobar que una cédula es válida no basta; Gafilat alerta sobre las «mulas digitales» y Panamá tiene en el Acuerdo 1-2026 una herramienta que no debería esperar hasta junio de 2027 para usarse a fondo",
+  "date": "2026-12-09",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "Panamá América – Crimen organizado utiliza IA para burlar controles de los bancos",
+      "url": "https://www.panamaamerica.com.pa/economia/crimen-organizado-utiliza-ia-para-burlar-controles-de-los-bancos-1283130",
+      "date": "2026-12-08"
+    },
+    {
+      "name": "Superintendencia de Bancos de Panamá – Acuerdo No. 1-2026, «Prevención del uso indebido de los servicios bancarios y fiduciarios»",
+      "url": "https://www.superbancos.gob.pa/documentos/leyes_y_regulaciones/acuerdos/2026/Acuerdo_01-2026.pdf",
+      "date": "2026-01-16"
+    },
+    {
+      "name": "Panamá Digital – Servicio de Verificación de Identidad (Tribunal Electoral)",
+      "url": "https://www.panamadigital.gob.pa/InformacionTramite/servicio-de-verificacion-de-identidad",
+      "date": "2026-12-09"
+    }
+  ],
+  "body": [
+    "Hasta hace poco, una «mula» era una persona de carne y hueso que prestaba o vendía su cuenta bancaria para mover dinero ajeno. La advertencia que dejó esta semana en Panamá el secretario ejecutivo del Grupo de Acción Financiera de Latinoamérica (Gafilat), Esteban Fullin, obliga a actualizar esa imagen. Según Panamá América, Fullin explicó que las redes criminales usan inteligencia artificial para crear identidades falsas y perfiles de personas inexistentes, las llamadas «mulas digitales», con el fin de superar los procesos de identificación y verificación de bancos y otras entidades financieras.",
+    "No es la única alerta. Fullin añadió que estas herramientas se usan para cometer fraudes informáticos, vulnerar sistemas de seguridad y acceder a bases de datos, incluida información de las unidades de inteligencia financiera. El organismo también revisa la necesidad de fortalecer el intercambio de información en las transferencias electrónicas entre bancos y en las operaciones con activos virtuales.",
+    "## El punto débil: confundir un documento con una persona",
+    "La apertura digital de cuentas es una de las mejores noticias de la banca reciente. Permite abrir una cuenta sin hacer fila, acerca el sistema a quien vive lejos de una sucursal y reduce costos. Pero tiene un supuesto implícito: que quien está del otro lado de la pantalla es quien dice ser.",
+    "La regulación panameña lo reconoce. El Acuerdo 1-2026 de la Superintendencia de Bancos de Panamá (SBP) permite que la cédula de un cliente panameño se presente físicamente o que el banco la obtenga, para su verificación, de la base de datos del Tribunal Electoral, «siempre que pueda validar que se trata de la persona que está requiriendo la apertura del servicio». Esa última frase es la clave. Consultar la base de datos confirma que una cédula existe y qué datos tiene asociados; la ficha del Servicio de Verificación de Identidad del Tribunal Electoral lo describe como un servicio para obtener «información general» de los clientes. Lo que la IA pone en duda es lo segundo: que la persona que aparece en la videollamada o en la selfie sea realmente la titular de esa cédula.",
+    "## Lo que ya exige el Acuerdo 1-2026",
+    "El mismo acuerdo incluye una herramienta pensada para este riesgo. Su artículo 14 obliga a los bancos que abren cuentas o prestan servicios por medios digitales a incorporar la «geolocalización inferencial» del solicitante como fuente primaria de evaluación de riesgo. Se trata de estimar la ubicación real del solicitante y de su dispositivo a partir de señales técnicas como la dirección IP, el tipo de red, el proveedor de internet, el uso de VPN, proxies o redes de anonimización, la zona horaria y la configuración regional del dispositivo. Esa estimación sirve para contrastar el domicilio declarado y frenar aperturas desde jurisdicciones de alto riesgo, sancionadas o incoherentes con lo informado.",
+    "El problema es el calendario. El artículo 53 da a los bancos un plazo de adecuación para ese artículo hasta el 30 de junio de 2027. El acuerdo también exige que el monitoreo se haga por cliente y no por producto, con un plazo de adecuación hasta el 31 de enero de 2027 para uno de sus parágrafos, y que cada alerta se revise en no más de 60 días calendario.",
+    "Los plazos de adecuación son razonables desde el punto de vista técnico: los sistemas no se cambian de un día para otro. Pero el crimen organizado no espera a que venzan. Si Gafilat ya describe el uso de perfiles fabricados con IA, cada mes en que un banco tarda en aplicar estos controles es un mes de ventaja para quienes los quieren burlar.",
+    "## Lo que propongo",
+    "- Que los bancos que ya pueden aplicar el artículo 14 no esperen a junio de 2027, y que la SBP reconozca públicamente a quienes se adelanten, como incentivo.",
+    "- Que la verificación de identidad en la apertura digital combine varias capas: la consulta al Tribunal Electoral, pruebas de que hay una persona real frente a la cámara y señales del dispositivo y la red. Ninguna capa por sí sola es suficiente frente a la IA.",
+    "- Que el país avance en mecanismos formales y con garantías de privacidad para que los bancos compartan información sobre cuentas mula detectadas, en línea con lo que Gafilat plantea sobre el intercambio de información en transferencias electrónicas.",
+    "- Que nada de esto se convierta en una excusa para cerrar la puerta a los clientes legítimos. El propio acuerdo prevé una apertura simplificada para ciertas cuentas de bajo saldo, de hasta B/.5,000, y esa vía de inclusión debe protegerse con controles proporcionales, no con trabas.",
+    "- Que la educación financiera incluya un mensaje directo: prestar, vender o «alquilar» su cuenta, o entregar sus datos para que otro abra una a su nombre, puede convertirle en parte de una red de lavado de dinero.",
+    "## La confianza también se construye en la puerta de entrada",
+    "Panamá ha invertido años y mucho esfuerzo en demostrar ante el mundo que su sistema financiero cumple los estándares contra el blanqueo de capitales. La apertura digital es necesaria y debe crecer. Pero la puerta de entrada de un banco tiene que distinguir entre una persona y una imitación convincente. Con la IA, esa diferencia ya no se ve a simple vista, y la regulación que tenemos nos da las herramientas para notarla. Conviene usarlas antes de que venza el plazo.",
+    "Opinión editorial de Banca del Mañana. No representa a ninguna institución financiera ni constituye asesoría legal o de inversión."
+  ]
+}
