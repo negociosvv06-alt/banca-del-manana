@@ -1,23 +1,62 @@
 {
- "lastRun": "2026-12-08T13:07:56.262Z",
+ "lastRun": "2026-12-09T13:01:42.285Z",
  "sources": {
   "fed": {
    "ok": true,
-   "fetchedAt": "2026-12-08T13:07:56.262Z",
+   "fetchedAt": "2026-12-09T13:01:42.285Z",
    "count": 12
   },
   "ecb": {
    "ok": true,
-   "fetchedAt": "2026-12-08T13:07:56.262Z",
+   "fetchedAt": "2026-12-09T13:01:42.285Z",
    "count": 12
   },
   "bis": {
    "ok": true,
-   "fetchedAt": "2026-12-08T13:07:56.262Z",
+   "fetchedAt": "2026-12-09T13:01:42.285Z",
    "count": 5
   }
  },
  "items": [
+  {
+   "id": "iif-envejecimiento-deuda-mundial-2026-12",
+   "title": "El IIF advierte que el envejecimiento de la población aumentará la presión sobre la deuda mundial",
+   "summary": "Según un informe del Instituto de Finanzas Internacionales (IIF) publicado el 8 de diciembre y citado por Bloomberg, la jubilación de los baby boomers podría reducir la oferta mundial de ahorro que llega a los mercados de capitales, ahorro que en las últimas décadas ha ayudado a sostener niveles récord de endeudamiento. El IIF prevé una competencia más intensa por el capital, ya que el gasto público para atender a una población envejecida coincide con la rápida inversión en inteligencia artificial.",
+   "date": "2026-12-08",
+   "source": "Bloomberg Línea",
+   "url": "https://www.bloomberglinea.com/economia/el-envejecimiento-poblacional-profundizara-la-presion-sobre-la-deuda-mundial-advierte-el-iif/",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Internacional",
+   "lang": "es",
+   "banks": [],
+   "tags": [
+    "IIF",
+    "deuda",
+    "demografía",
+    "mercados de capitales"
+   ],
+   "manual": true
+  },
+  {
+   "id": "fed-decision-diciembre-2026-previa-2026-12",
+   "title": "La Fed anuncia hoy su última decisión del año y el mercado descuenta una subida de 25 puntos básicos",
+   "summary": "Bloomberg Línea informa que la Reserva Federal anunciará este miércoles 9 de diciembre su última decisión de política monetaria de 2026. Los operadores descuentan casi por completo un aumento de 25 puntos básicos, hasta un rango de 4 % a 4,25 %, por lo que la atención estará en las proyecciones económicas y el mensaje del presidente de la Fed, Kevin Warsh. La reunión abre una serie de decisiones de bancos centrales en América Latina, Europa, Canadá y Japón.",
+   "date": "2026-12-09",
+   "source": "Bloomberg Línea",
+   "url": "https://www.bloomberglinea.com/mercados/la-fed-decide-hoy-y-arranca-la-ola-final-de-reuniones-de-bancos-centrales-de-2026-que-esperar/",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Estados Unidos",
+   "lang": "es",
+   "banks": [],
+   "tags": [
+    "Fed",
+    "tasas de interés",
+    "política monetaria"
+   ],
+   "manual": true
+  },
   {
    "id": "bis-aXNrLW1hbmFnZW1lbnQtYW5k",
    "title": "Basel Committee publishes a targeted review of the Principles for Sound Liquidity Risk Management and Supervision",

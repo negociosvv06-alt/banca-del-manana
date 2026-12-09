@@ -1,5 +1,62 @@
 [
   {
+    "id": "gafilat-wca-panama-capacitacion-2026-12",
+    "title": "Gafilat y la World Compliance Association Panamá firman un convenio para capacitar al sector privado contra el lavado de activos",
+    "summary": "El capítulo panameño de la World Compliance Association (WCA) suscribió un convenio marco con el Gafilat, sin obligaciones financieras para las partes, que da a sus miembros acceso al perfil Sujetos Obligados del Campus Virtual Gafilat. La formación cubre las 40 recomendaciones del GAFI, activos virtuales, personas expuestas políticamente, reporte de operaciones sospechosas, autoevaluación de riesgos y beneficiario final. La WCA actuará como punto de contacto para registrar a los usuarios.",
+    "date": "2026-12-09",
+    "source": "La Estrella de Panamá",
+    "url": "https://www.laestrella.com.pa/economia/gafilat-y-wca-capacitaran-al-sector-privado-panameno-contra-el-lavado-de-activos-IM27903694",
+    "category": "regulacion",
+    "type": "noticia",
+    "country": "Panamá",
+    "lang": "es",
+    "banks": [],
+    "tags": [
+      "Gafilat",
+      "prevención de blanqueo",
+      "cumplimiento",
+      "capacitación"
+    ]
+  },
+  {
+    "id": "apadea-siniestros-seguros-octubre-2026-12",
+    "title": "Seguros: los siniestros crecen 9.9 % a octubre, más del doble que las primas, por el impacto del sismo",
+    "summary": "Según datos de la Asociación Panameña de Aseguradores (Apadea) recogidos por La Estrella de Panamá, las primas suscritas del mercado asegurador crecieron 4.0 % interanual a octubre de 2026, mientras los siniestros incurridos aumentaron 9.9 %. El sismo de octubre generó más de USD 70 millones en reclamos, sobre todo en el ramo de incendio (+71.68 %), y la siniestralidad global subió a 48.4 %, la tercera más alta en cinco años. En los ramos generales, que aportan el 47 % de la prima, los reclamos repuntaron 24.06 % y la siniestralidad llegó a 49.6 %.",
+    "date": "2026-12-09",
+    "source": "La Estrella de Panamá",
+    "url": "https://www.laestrella.com.pa/economia/seguros-en-panama-se-disparan-los-siniestros-y-superan-el-avance-de-primas-BM27903750",
+    "category": "sistema",
+    "type": "noticia",
+    "country": "Panamá",
+    "lang": "es",
+    "banks": [],
+    "tags": [
+      "seguros",
+      "Apadea",
+      "siniestralidad",
+      "sismo"
+    ]
+  },
+  {
+    "id": "sbp-nuevos-creditos-octubre-2026-12",
+    "title": "Los nuevos créditos de la banca local suman USD 23,800 millones a octubre, el mayor acumulado desde 2012",
+    "summary": "Con datos del reporte mensual de la SBP, La Estrella de Panamá informa que la banca local desembolsó USD 23,800 millones en préstamos nuevos entre enero y octubre de 2026, un 7.2 % más que en el mismo período de 2025 (USD 1,601 millones adicionales). El avance lo impulsaron entidad pública (+54.2 %), empresas financieras (+61.3 %) y consumo personal (+8.3 %), que compensaron caídas en hipotecas, comercio, minas y canteras y construcción; sin el sector público, el crédito nuevo al sector privado creció cerca de 3.2 %. Solo en octubre, las colocaciones bajaron 1.1 %, a USD 2,387 millones, aunque las dirigidas al sector privado subieron 2.1 %. La morosidad se mantiene en 2.2 %.",
+    "date": "2026-12-08",
+    "source": "La Estrella de Panamá",
+    "url": "https://www.laestrella.com.pa/economia/nuevos-creditos-de-la-banca-local-en-panama-suben-72-a-octubre-morosidad-se-mantiene-en-22-MF27887964",
+    "category": "credito",
+    "type": "noticia",
+    "country": "Panamá",
+    "lang": "es",
+    "banks": [],
+    "tags": [
+      "SBP",
+      "crédito",
+      "préstamos",
+      "morosidad"
+    ]
+  },
+  {
     "id": "sbp-ccsbso-fmi-el-salvador-2026-12",
     "title": "La SBP participa en la Asamblea del Consejo Centroamericano de Superintendentes y en la conferencia regional del FMI en El Salvador",
     "summary": "Una delegación de la Superintendencia de Bancos encabezada por el superintendente Milton Ayón Wong asistió en San Salvador a las reuniones de la Junta Directiva y la Asamblea General del Consejo Centroamericano de Superintendentes de Bancos, de Seguros y de Otras Instituciones Financieras (CCSBSO), donde se dio seguimiento a las prioridades del Consejo y se compartieron visiones sobre los retos de la supervisión. La delegación también participó en la XIX Conferencia Regional sobre Centroamérica, Panamá y República Dominicana del FMI, centrada en perspectivas económicas y desarrollo financiero.",
