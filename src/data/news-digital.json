@@ -2,6 +2,95 @@
   {
     "category": "activos-digitales",
     "type": "noticia",
+    "banks": [
+      "Bank CenterCredit",
+      "ForteBank",
+      "First Abu Dhabi Bank"
+    ],
+    "id": "kazajistan-se-une-jisr-cbdc-emiratos-primeras-transacciones-2026-12-09",
+    "title": "Kazajistán se une a Jisr, la plataforma de CBDC de Emiratos, y realiza sus primeras liquidaciones transfronterizas",
+    "summary": "El Banco Nacional de Kazajistán y el Banco Central de los Emiratos Árabes Unidos firmaron un acuerdo para que el regulador kazajo y sus bancos participen en Jisr, una plataforma multilateral de liquidación transfronteriza con monedas digitales de banco central. Como primer paso práctico se ejecutaron operaciones entre Bank CenterCredit, ForteBank y First Abu Dhabi Bank. Ambos países también acordaron cooperar en pagos transfronterizos, tokenización de activos y desarrollo del mercado de activos digitales.",
+    "date": "2026-12-09",
+    "source": "National Bank of Kazakhstan",
+    "url": "https://nationalbank.kz/en/news/informacionnye-soobshcheniya/20990",
+    "country": "Kazajistán / Emiratos Árabes Unidos",
+    "lang": "en",
+    "tags": [
+      "CBDC",
+      "banca",
+      "pagos transfronterizos",
+      "bancos centrales",
+      "tokenización"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [
+      "European Central Bank"
+    ],
+    "id": "lagarde-tope-euro-digital-3000-euros-depositos-bancos-2026-12-09",
+    "title": "Lagarde: las cuentas de euro digital tendrán un tope de unos 3.000 euros por persona para proteger los depósitos bancarios",
+    "summary": "La presidenta del Banco Central Europeo, Christine Lagarde, afirmó en un evento del Financial Times que la tenencia de euro digital estará limitada a alrededor de 3.000 euros por persona. Según explicó, el límite responde a la preocupación de los bancos de que la moneda digital del banco central drene sus depósitos, y con ese tope el efecto sobre la demanda de depósitos no sería significativo.",
+    "date": "2026-12-09",
+    "source": "Reuters (vía StreetInsider)",
+    "url": "https://www.streetinsider.com/Reuters/ECBs+Lagarde+says+digital+euro+accounts+will+be+capped+at+%E2%82%AC3%2C000/27453304.html",
+    "country": "Unión Europea",
+    "lang": "en",
+    "tags": [
+      "CBDC",
+      "euro digital",
+      "BCE",
+      "banca",
+      "depósitos"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [
+      "DBS",
+      "JPMorgan"
+    ],
+    "id": "dbs-usdc-directo-empresas-domingos-singapur-2026-12-09",
+    "title": "DBS permite a empresas en Singapur obtener USDC directamente del banco, incluso los domingos",
+    "summary": "DBS amplió sus servicios de stablecoins y tokenización para clientes corporativos en Singapur: las empresas elegibles pueden adquirir USDC de Circle directamente con el banco, también en domingo, sin pasar por un exchange público. El banco destaca además su enlace de depósitos tokenizados con JPMorgan para mover dólares entre cuentas fuera del horario bancario, una muestra de cómo la banca integra stablecoins y depósitos tokenizados en la gestión de tesorería.",
+    "date": "2026-12-09",
+    "source": "Coinsinsight (Crypto Breaking)",
+    "url": "https://coinsinsight.com/1111998493/DBS-Strategy-Keep-Clients-By-Absorbing-Risk-From-Deposits",
+    "country": "Singapur",
+    "lang": "en",
+    "tags": [
+      "stablecoins",
+      "USDC",
+      "banca",
+      "tesorería",
+      "depósitos tokenizados"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
+    "id": "sec-propone-reglas-broker-dealers-custodia-cripto-tokenizados-2026-12-08",
+    "title": "La SEC propone un marco para que los broker-dealers custodien valores tokenizados y criptoactivos que no son valores",
+    "summary": "La Comisión de Bolsa y Valores de EE. UU. propuso modificar las normas de responsabilidad financiera de los broker-dealers (capital neto, protección del cliente, registros, reportes y conteo de valores) y crear una regla específica de protección de clientes para criptoactivos que no son valores. El objetivo es dar una vía clara para que una misma firma registrada custodie valores tradicionales, valores tokenizados y criptoactivos, reduciendo la incertidumbre regulatoria. La propuesta queda abierta a comentarios públicos.",
+    "date": "2026-12-08",
+    "source": "U.S. Securities and Exchange Commission (SEC)",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "tags": [
+      "SEC",
+      "custodia",
+      "tokenización",
+      "regulación",
+      "broker-dealers"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
     "banks": [],
     "id": "qivalis-inicia-emision-eurqi-ethereum-socios-seleccionados-2026-12-08",
     "title": "Qivalis, el consorcio de 37 bancos europeos, inicia la emisión de su stablecoin en euros EURqi en Ethereum",
