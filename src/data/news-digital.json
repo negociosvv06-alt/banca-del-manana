@@ -2,6 +2,89 @@
   {
     "category": "activos-digitales",
     "type": "noticia",
+    "banks": [],
+    "id": "occ-gould-reglas-antilavado-genius-antes-18-enero-2026-12-09",
+    "title": "La OCC y el Tesoro terminarán antes del 18 de enero las reglas antilavado para emisores de stablecoins bajo la ley GENIUS",
+    "summary": "El contralor de la Moneda de EE. UU., Jonathan Gould, afirmó en un evento de la Blockchain Association que la OCC completará, junto con otras áreas del Tesoro como FinCEN y OFAC, la norma que fija cómo los emisores de stablecoins deberán aplicar los controles de la Ley de Secreto Bancario antes de la entrada en vigor de la ley GENIUS el 18 de enero. Añadió que los formularios de solicitud para emisores esperan la aprobación de la Casa Blanca y que los emisores que ya operan podrán pedir una dispensa mientras se tramita su licencia. La Reserva Federal va más rezagada y aún revisa los comentarios a sus propuestas para filiales bancarias emisoras.",
+    "date": "2026-12-09",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/policy/2026/12/09/u-s-occ-treasury-finishing-genius-act-stablecoin-rules-on-illicit-finance-controls",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "tags": [
+      "stablecoins",
+      "regulación",
+      "banca",
+      "OCC",
+      "ley GENIUS",
+      "prevención de blanqueo"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
+    "id": "reuters-emisores-rechazan-acciones-tokenizadas-exencion-sec-2026-12-09",
+    "title": "Reuters: la resistencia de las empresas cotizadas frena el plan de la SEC para negociar acciones tokenizadas",
+    "summary": "Según Reuters, al menos 66 emisores, entre ellos Apple, Nvidia y Alphabet, se han negado a que sus acciones se negocien en OKXICE, la plataforma de OKX e Intercontinental Exchange que opera bajo la “exención de innovación” lanzada por la SEC en septiembre. Las empresas temen perder visibilidad sobre sus accionistas y asumir riesgos legales y reputacionales, mientras SIFMA y Nasdaq piden que la tokenización funcione dentro de las reglas actuales de bolsas y broker-dealers. El presidente de la SEC, Paul Atkins, considera que el programa se ha malinterpretado, y otras firmas como Securitize ofrecen acciones tokenizadas bajo el marco vigente.",
+    "date": "2026-12-09",
+    "source": "Reuters (vía AOL)",
+    "url": "https://www.aol.com/articles/analysis-corporate-resistance-tests-secs-110926000.html",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "tags": [
+      "tokenización",
+      "SEC",
+      "mercado de valores",
+      "acciones tokenizadas",
+      "regulación"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
+    "id": "comision-europea-resumen-consultas-mica-2026-12-09",
+    "title": "La Comisión Europea publica el resumen de las consultas sobre MiCA: amplio apoyo al marco, pero con ajustes para stablecoins y tokenización",
+    "summary": "La Comisión Europea publicó los resúmenes de las consultas sobre el Reglamento MiCA, abiertas de mayo a septiembre de 2026, que recibieron 117 respuestas públicas y 335 de la industria y autoridades. Los ciudadanos piden reglas claras, protección al consumidor e información transparente; el sector respalda mantener MiCA como marco armonizado, pero reclama mayor convergencia supervisora, un régimen de stablecoins viable y competitivo, más claridad jurídica para la tokenización frente a la normativa financiera existente y un tratamiento proporcional de las finanzas descentralizadas. Las conclusiones orientarán el trabajo futuro de la Comisión en activos digitales.",
+    "date": "2026-12-09",
+    "source": "Comisión Europea (DG FISMA)",
+    "url": "https://finance.ec.europa.eu/news/commission-publishes-summaries-consultation-feedback-crypto-asset-rules-2026-12-09_en",
+    "country": "Unión Europea",
+    "lang": "en",
+    "tags": [
+      "MiCA",
+      "regulación",
+      "stablecoins",
+      "tokenización",
+      "Unión Europea"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [
+      "Anchorage Digital Bank"
+    ],
+    "id": "anchorage-digital-emitira-stablecoin-adiusd-adi-chain-2026-12-09",
+    "title": "Anchorage Digital Bank emitirá adiUSD, una stablecoin en dólares de emisión bancaria para la red ADI de Abu Dabi",
+    "summary": "Anchorage Digital, el primer banco cripto con licencia federal en EE. UU., y la ADI Foundation acordaron que el banco emita adiUSD, una stablecoin en dólares diseñada para cumplir la ley GENIUS y operar en ADI Chain. Bajo supervisión de la OCC, Anchorage gestionará la emisión y el reembolso, mantendrá las reservas en una cuenta segregada, publicará certificaciones periódicas y encargará una auditoría externa anual. La moneda, orientada a pagos transfronterizos y gestión de tesorería institucional, se lanzaría a inicios de 2027 y sería la primera de varias stablecoins para bancos y fintech del ecosistema.",
+    "date": "2026-12-09",
+    "source": "Anchorage Digital",
+    "url": "https://www.anchorage.com/press-room/anchorage-digital-and-adi-foundation-partner-to-bring-adiusd-a-u-s-bank-issued-dollar-stablecoin-to-adi-chain",
+    "country": "Estados Unidos / Emiratos Árabes Unidos",
+    "lang": "en",
+    "tags": [
+      "stablecoins",
+      "banca",
+      "pagos transfronterizos",
+      "ley GENIUS",
+      "OCC"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
     "banks": [
       "Bank CenterCredit",
       "ForteBank",
@@ -178,6 +261,27 @@
       "banca",
       "CBDC",
       "rupia digital"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
+    "id": "ice-futures-aceptara-usdc-como-margen-futuros-cripto-2026-12-07",
+    "title": "ICE Futures U.S. aceptará USDC como garantía en futuros cripto desde el 21 de diciembre",
+    "summary": "La bolsa de derivados de Intercontinental Exchange, matriz de la Bolsa de Nueva York, autocertificó ante la CFTC una norma que permitirá a sus miembros aceptar la stablecoin USDC de Circle como margen en contratos de futuros de activos digitales a partir del 21 de diciembre, salvo que el regulador la frene. Sería la primera gran bolsa de futuros de EE. UU. en admitir una stablecoin como colateral. Se aplicará un descuento inicial del 2 %, la custodia deberá estar en custodios regulados con segregación de activos y la stablecoin deberá cumplir la ley GENIUS cuando entre en vigor. El objetivo es atender llamadas de margen fuera del horario bancario.",
+    "date": "2026-12-07",
+    "source": "Cryptonews",
+    "url": "https://cryptonews.com/news/ice-futures-us-usdc-collateral/",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "tags": [
+      "stablecoins",
+      "USDC",
+      "derivados",
+      "colateral",
+      "CFTC",
+      "custodia"
     ]
   },
   {
