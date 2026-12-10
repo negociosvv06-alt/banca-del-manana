@@ -1,42 +1,54 @@
 {
- "lastRun": "2026-12-09T13:01:42.285Z",
+ "lastRun": "2026-12-10T13:06:33.599Z",
  "sources": {
   "fed": {
    "ok": true,
-   "fetchedAt": "2026-12-09T13:01:42.285Z",
+   "fetchedAt": "2026-12-10T13:06:33.599Z",
    "count": 12
   },
   "ecb": {
    "ok": true,
-   "fetchedAt": "2026-12-09T13:01:42.285Z",
+   "fetchedAt": "2026-12-10T13:06:33.599Z",
    "count": 12
   },
   "bis": {
    "ok": true,
-   "fetchedAt": "2026-12-09T13:01:42.285Z",
+   "fetchedAt": "2026-12-10T13:06:33.599Z",
    "count": 5
   }
  },
  "items": [
   {
-   "id": "iif-envejecimiento-deuda-mundial-2026-12",
-   "title": "El IIF advierte que el envejecimiento de la población aumentará la presión sobre la deuda mundial",
-   "summary": "Según un informe del Instituto de Finanzas Internacionales (IIF) publicado el 8 de diciembre y citado por Bloomberg, la jubilación de los baby boomers podría reducir la oferta mundial de ahorro que llega a los mercados de capitales, ahorro que en las últimas décadas ha ayudado a sostener niveles récord de endeudamiento. El IIF prevé una competencia más intensa por el capital, ya que el gasto público para atender a una población envejecida coincide con la rápida inversión en inteligencia artificial.",
-   "date": "2026-12-08",
-   "source": "Bloomberg Línea",
-   "url": "https://www.bloomberglinea.com/economia/el-envejecimiento-poblacional-profundizara-la-presion-sobre-la-deuda-mundial-advierte-el-iif/",
+   "id": "ecb-U4NDQ1ZWM4MzIuZW4uaHRtbA",
+   "title": "Frank Elderson: Interview with Milano Finanza",
+   "summary": "",
+   "date": "2026-12-10",
+   "source": "Banco Central Europeo (BCE)",
+   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
    "category": "internacional",
    "type": "noticia",
-   "country": "Internacional",
-   "lang": "es",
+   "country": "Zona euro",
+   "lang": "en",
    "banks": [],
    "tags": [
-    "IIF",
-    "deuda",
-    "demografía",
-    "mercados de capitales"
-   ],
-   "manual": true
+    "ECB"
+   ]
+  },
+  {
+   "id": "ecb-lNjQwNDlmMjAwLmVuLmh0bWw",
+   "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+   "summary": "",
+   "date": "2026-12-09",
+   "source": "Banco Central Europeo (BCE)",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Zona euro",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "ECB"
+   ]
   },
   {
    "id": "fed-decision-diciembre-2026-previa-2026-12",
@@ -56,6 +68,38 @@
     "política monetaria"
    ],
    "manual": true
+  },
+  {
+   "id": "fed-ldGFyeTIwMjYxMjA5Yi5odG0",
+   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "date": "2026-12-09",
+   "source": "Reserva Federal de EE. UU. (Fed)",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Estados Unidos",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "id": "fed-ldGFyeTIwMjYxMjA5YS5odG0",
+   "title": "Federal Reserve issues FOMC statement",
+   "summary": "Federal Reserve issues FOMC statement",
+   "date": "2026-12-09",
+   "source": "Reserva Federal de EE. UU. (Fed)",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Estados Unidos",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "FED"
+   ]
   },
   {
    "id": "bis-aXNrLW1hbmFnZW1lbnQtYW5k",
@@ -88,6 +132,26 @@
    "tags": [
     "ECB"
    ]
+  },
+  {
+   "id": "iif-envejecimiento-deuda-mundial-2026-12",
+   "title": "El IIF advierte que el envejecimiento de la población aumentará la presión sobre la deuda mundial",
+   "summary": "Según un informe del Instituto de Finanzas Internacionales (IIF) publicado el 8 de diciembre y citado por Bloomberg, la jubilación de los baby boomers podría reducir la oferta mundial de ahorro que llega a los mercados de capitales, ahorro que en las últimas décadas ha ayudado a sostener niveles récord de endeudamiento. El IIF prevé una competencia más intensa por el capital, ya que el gasto público para atender a una población envejecida coincide con la rápida inversión en inteligencia artificial.",
+   "date": "2026-12-08",
+   "source": "Bloomberg Línea",
+   "url": "https://www.bloomberglinea.com/economia/el-envejecimiento-poblacional-profundizara-la-presion-sobre-la-deuda-mundial-advierte-el-iif/",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Internacional",
+   "lang": "es",
+   "banks": [],
+   "tags": [
+    "IIF",
+    "deuda",
+    "demografía",
+    "mercados de capitales"
+   ],
+   "manual": true
   },
   {
    "id": "bce-moulin-alza-tasas-diciembre-2026-12",
@@ -420,38 +484,6 @@
    ]
   },
   {
-   "id": "ecb-NjNzlmYjEwMWEuZW4uaHRtbA",
-   "title": "Piero Cipollone: Interview with The Asian Banker",
-   "summary": "",
-   "date": "2026-11-30",
-   "source": "Banco Central Europeo (BCE)",
-   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Zona euro",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "ECB"
-   ]
-  },
-  {
-   "id": "ecb-EwZTExZjc4ZjEuZW4uaHRtbA",
-   "title": "Boris Vujčić: Interview with Kurier",
-   "summary": "",
-   "date": "2026-11-28",
-   "source": "Banco Central Europeo (BCE)",
-   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Zona euro",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "ECB"
-   ]
-  },
-  {
    "id": "consilium-hernandez-de-cos-presidente-bce-2026-11",
    "title": "El Consejo Europeo propone a Pablo Hernández de Cos como próximo presidente del BCE",
    "summary": "El Consejo Europeo propuso al exgobernador del Banco de España Pablo Hernández de Cos para suceder a Christine Lagarde al frente del Banco Central Europeo cuando ella deje el cargo el 7 de febrero de 2027, con un mandato no renovable de ocho años. También propuso a Laurence Boone y Markus Brunnermeier para el Comité Ejecutivo, en reemplazo de Isabel Schnabel y Philip Lane. Antes de la decisión formal se consultará al Parlamento Europeo y al Consejo de Gobierno del BCE.",
@@ -642,38 +674,6 @@
    "date": "2026-11-13",
    "source": "Reserva Federal de EE. UU. (Fed)",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Estados Unidos",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "id": "fed-ldGFyeTIwMjYxMTEyYS5odG0",
-   "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
-   "summary": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
-   "date": "2026-11-12",
-   "source": "Reserva Federal de EE. UU. (Fed)",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Estados Unidos",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "id": "fed-vdGhlcjIwMjYxMTEyYS5odG0",
-   "title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
-   "summary": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
-   "date": "2026-11-12",
-   "source": "Reserva Federal de EE. UU. (Fed)",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
    "category": "internacional",
    "type": "noticia",
    "country": "Estados Unidos",
