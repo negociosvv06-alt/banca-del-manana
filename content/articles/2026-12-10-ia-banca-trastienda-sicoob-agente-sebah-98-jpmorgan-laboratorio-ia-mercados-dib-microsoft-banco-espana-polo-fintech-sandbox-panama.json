@@ -1,0 +1,57 @@
+{
+  "id": "ia-banca-trastienda-sicoob-agente-sebah-98-jpmorgan-laboratorio-ia-mercados-dib-microsoft-banco-espana-polo-fintech-sandbox-panama-2026-12-10",
+  "section": "fintech",
+  "type": "analisis",
+  "title": "La IA bancaria que no se ve: Sicoob lanza un agente que revisa pagos cada siete minutos y recorta hasta 98 % el tiempo de tareas, JPMorgan arma un laboratorio para predecir precios, DIB pone dueño a cada proyecto y el Banco de España abre un polo fintech con espacio de pruebas; qué dice todo esto para Panamá",
+  "date": "2026-12-10",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "Sicoob – Sicoob lança \"Sebah\", agente de Inteligência Artificial para ampliar a eficiência das operações de TI",
+      "url": "https://www.sicoob.com.br/web/sicoob/noticias/-/asset_publisher/xAioIawpOI5S/content/id/325742018",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "Quartz (con información de Bloomberg) – JPMorgan is building an AI lab to train foundation models for trading",
+      "url": "https://qz.com/jpmorgan-ai-lab-foundation-models-trading-120926",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "Dubai Islamic Bank – DIB Advances AI Adoption Across Its Banking Operations Through Strategic Collaboration with Microsoft and HCLTech",
+      "url": "https://www.dib.ae/about-us/news/2026/12/09/dib-advances-ai-adoption-across-its-banking-operations-through-strategic-collaboration-with-microsoft-and-hcltech",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "Banco de España – El Banco de España y el Ayuntamiento de Barcelona impulsarán un Polo de Actividad Económica especializado en fintech e inteligencia artificial",
+      "url": "https://www.bde.es/wbe/es/noticias-eventos/actualidad-banco-espana/notas-banco-espana/el-banco-de-espana-y-el-ayuntamiento-de-barcelona-impulsaran-un-polo-de-actividad-economica-especializado-en-fintech-e-inteligencia-artificial.html",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "Europa Press – Barcelona y el Banco de España colaborarán con un centro para promover el sector 'fintech' y la IA",
+      "url": "https://www.europapress.es/catalunya/barcelona-economias-00982/noticia-barcelona-banco-espana-colaboraran-centro-promover-sector-fintech-ia-20261209145130.html",
+      "date": "2026-12-09"
+    }
+  ],
+  "body": [
+    "Cuando se habla de inteligencia artificial en la banca, casi siempre se piensa en el asistente que responde en la app o en el chat. Pero buena parte de la IA bancaria trabaja donde el cliente no la ve: en los sistemas que procesan pagos, en las mesas de negociación y en los equipos que deciden qué proyecto sale y cuál no. Cuatro anuncios de esta semana, en Brasil, Estados Unidos, Emiratos Árabes Unidos y España, muestran esa otra cara.",
+    "## Brasil: un agente que vigila la «trastienda»",
+    "Sicoob, el mayor sistema financiero cooperativo de Brasil, con más de 7 millones de cooperados, presentó a Sebah, un agente de IA para su área de operaciones de tecnología. Ese equipo trabaja las 24 horas siguiendo miles de eventos, indicadores y alertas de los sistemas que sostienen los servicios digitales.",
+    "Uno de sus usos es la compensación de boletos de cobro, un proceso de transferencias entre instituciones en el que la información debe validarse cada siete minutos. Sicoob explica que es «humanamente imposible» que una persona revise manualmente cada ciclo. Sebah usa lo que la cooperativa llama IA «determinística», basada en reglas, criterios y validaciones definidas de antemano, para comparar lo procesado con lo que se va a enviar y detectar inconsistencias antes de que causen problemas. Según Sicoob, ha reducido hasta en 98 % el tiempo promedio de las tareas automatizadas.",
+    "Dos detalles importan tanto como la cifra. Primero, ninguna función entra en producción sin evaluación técnica, homologación y supervisión humana. Segundo, el diseño incluye control de acceso y trazabilidad de las acciones. «El Sebah no fue creado para sustituir la actuación humana, sino para ampliar la capacidad de los profesionales», dijo Dênio Rodrigues, superintendente de Infraestructura y Operaciones de TI.",
+    "## Estados Unidos: IA para predecir precios",
+    "JPMorgan Chase está desarrollando «modelos fundacionales», grandes redes neuronales entrenadas con enormes cantidades de datos, para predecir movimientos de precios en un nuevo laboratorio llamado AI Market Lab, según Quartz con información de Bloomberg. Lo dirige Xi Chen, profesor de la Universidad de Nueva York. El banco planea usar esas predicciones para cubrir riesgos, ofrecer precios de compra y venta a sus clientes y manejar su inventario de valores.",
+    "El argumento del banco es que su ventaja no está en tener más chips, sino en sus datos: historiales de órdenes, operaciones fuera de bolsa y solicitudes de cotización. «No se puede construir una franquicia bancaria global simplemente comprando más GPU», dijo Chen. El laboratorio será pequeño y probará arquitecturas como los transformadores, la tecnología detrás de ChatGPT. No hay un calendario público de despliegue.",
+    "## Emiratos: cada iniciativa con un dueño",
+    "Dubai Islamic Bank (DIB), cuya gobernanza de agentes de IA ya comentamos en este portal, anunció una colaboración con Microsoft y HCLTech para la siguiente fase de su programa de IA. Las áreas prioritarias son atención al cliente y apoyo a decisiones, riesgo y cobranza, vigilancia de delitos financieros y productividad de los empleados. El reparto de papeles es claro: el banco elige las prioridades y diseña las aplicaciones, Microsoft aporta la plataforma y un entorno seguro de pruebas, y HCLTech la ingeniería. DIB conserva la responsabilidad de aprobar su adopción.",
+    "Su director ejecutivo, Adnan Chilwan, lo resumió así: «Cada iniciativa necesita un dueño claro, un propósito de negocio definido y una forma de evaluar sus resultados. A medida que la IA asume tareas más complejas, el juicio humano y la rendición de cuentas deben seguir en el centro».",
+    "## España: un espacio para probar con supervisión",
+    "El Banco de España y el Ayuntamiento de Barcelona firmaron un acuerdo para crear un polo de actividad económica dedicado a la innovación financiera y la IA, en la sucursal del banco central en la plaza de Cataluña. El proyecto prevé experimentar con tecnologías financieras en entornos reales, en áreas como los sistemas de pago, el análisis de datos y la digitalización de servicios públicos, e incluye un espacio de experimentación conjunta dentro del «sandbox» urbano de Barcelona, un entorno para probar soluciones bajo supervisión. Según Europa Press, todavía no se han fijado plazos; una comisión de trabajo definirá su funcionamiento.",
+    "## Qué dicen estos casos para Panamá",
+    "- **La eficiencia invisible también protege al cliente.** Un error en la conciliación de pagos puede terminar en un doble débito o en una transferencia que no llega. Automatizar controles repetitivos, con reglas claras, puede reducir esos incidentes. Para un sistema donde Yappy, ACH Xpress y la banca móvil funcionan todo el día, la vigilancia operativa 24/7 es crítica.",
+    "- **No toda la IA es generativa.** Sicoob destaca que su agente usa reglas predefinidas, no un modelo que «improvisa». En procesos donde un error cuesta dinero, la predictibilidad es una virtud.",
+    "- **La gobernanza es la noticia.** Los tres bancos insisten en lo mismo: supervisión humana, trazabilidad, dueños claros y evaluación de resultados. Es una buena vara para medir cualquier anuncio de IA en la banca local.",
+    "- **Los espacios de prueba ayudan.** El caso español muestra cómo un banco central y una ciudad pueden crear un entorno para probar innovaciones con supervisión. Para el ecosistema fintech panameño, la discusión sobre cómo probar nuevas soluciones de forma controlada sigue siendo relevante.",
+    "Para el cliente, la recomendación es sencilla: la IA que no se ve también debería rendir cuentas. Si su banco usa IA en procesos que afectan sus pagos o sus decisiones de crédito, es razonable preguntar quién la supervisa y a quién acudir si algo sale mal."
+  ]
+}

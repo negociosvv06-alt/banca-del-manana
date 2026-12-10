@@ -1,0 +1,67 @@
+{
+  "id": "basilea-revisa-principios-riesgo-liquidez-2008-shocks-agudos-facilidades-banco-central-monetizar-activos-panama-sin-prestamista-ultima-instancia-2026-12-10",
+  "section": "avanzadas",
+  "type": "educativo",
+  "title": "El Comité de Basilea revisa por primera vez desde 2008 sus principios de riesgo de liquidez: qué son los «shocks agudos» de corto plazo, por qué importa estar listo para pedir liquidez al banco central y saber convertir activos en efectivo, y qué significa para un Panamá sin prestamista de última instancia",
+  "date": "2026-12-10",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "Banco de Pagos Internacionales (BIS) – Basel Committee publishes a targeted review of the Principles for Sound Liquidity Risk Management and Supervision",
+      "url": "https://www.bis.org/media-releases/20261208-basel-committee-publishes-targeted-review-principles-sound-liquidity-risk-management-and",
+      "date": "2026-12-08"
+    },
+    {
+      "name": "De Nederlandsche Bank – DNB welcomes proposed amendments to Basel Principles for Sound Liquidity Risk Management",
+      "url": "https://www.dnb.nl/en/sector-news/supervision-2026/q4/dnb-welcomes-proposed-amendments-to-basel-principles-for-sound-liquidity-risk-management/",
+      "date": "2026-12-08"
+    },
+    {
+      "name": "Global Regulation Tomorrow (Norton Rose Fulbright) – Basel Committee targeted review of the Principles for Sound Liquidity Risk Management and Supervision",
+      "url": "https://www.regulationtomorrow.com/2026/12/basel-committee-targeted-review-of-the-principles-for-sound-liquidity-risk-management-and-supervision/",
+      "date": "2026-12-08"
+    },
+    {
+      "name": "FMI / Superintendencia de Bancos de Panamá – FSAP Panamá, Nota técnica: Red de seguridad financiera y resolución bancaria",
+      "url": "https://www.superbancos.gob.pa/documentos/evaluaciones_fmi/red-seguridad.pdf",
+      "date": "2024-01-01"
+    },
+    {
+      "name": "Infobae – Sistema bancario panameño continúa bien capitalizado y rentable, asegura el FMI",
+      "url": "https://www.infobae.com/panama/2026/10/28/sistema-bancario-panameno-continua-bien-capitalizado-y-rentable-asegura-el-fmi/",
+      "date": "2026-10-27"
+    },
+    {
+      "name": "Superintendencia de Bancos de Panamá – Principales indicadores (liquidez semanal)",
+      "url": "https://www.superbancos.gob.pa/",
+      "date": "2026-12-04"
+    }
+  ],
+  "body": [
+    "El 8 de diciembre, el Comité de Supervisión Bancaria de Basilea, el foro que reúne a los supervisores bancarios de las principales economías y que redacta los estándares internacionales que luego adoptan los países, abrió una consulta para actualizar sus «Principios para una sólida gestión y supervisión del riesgo de liquidez». Esos principios se publicaron en 2008, en plena crisis financiera, y hoy forman el capítulo LQY10 de las guías consolidadas de Basilea.",
+    "La conclusión del Comité es matizada: los principios «siguen siendo relevantes y no requieren una revisión profunda», pero hay vacíos que justifican cambios puntuales. Los comentarios se reciben hasta el 8 de marzo de 2027.",
+    "## Primero, ¿qué es el riesgo de liquidez?",
+    "Un banco puede ser solvente, es decir, tener más activos que deudas, y aun así quedarse sin efectivo para pagar a tiempo. Eso ocurre porque presta a largo plazo (hipotecas a 25 años, por ejemplo) con dinero que los depositantes pueden retirar en cualquier momento. Si muchos clientes piden su dinero a la vez y el banco no puede convertir rápido sus activos en efectivo sin perder valor, tiene un problema de liquidez. Gestionar ese riesgo significa medirlo, mantener colchones de activos líquidos, diversificar las fuentes de financiamiento y tener planes de contingencia.",
+    "## Los cuatro temas de la revisión",
+    "Según el BIS, el Comité actualiza los principios en torno a cuatro ejes:",
+    "1. **Shocks agudos de corto plazo.** Reflejar el riesgo de salidas de dinero muy rápidas e intensas, de horas o días, no de semanas. En la era de la banca móvil, un depositante puede mover su dinero en segundos, y miles pueden hacerlo a la vez. Los retiros masivos que derribaron a varios bancos regionales de Estados Unidos en marzo de 2023 mostraron esa velocidad.",
+    "2. **El papel de las facilidades de liquidez del banco central.** Aclarar cómo encajan los préstamos de emergencia del banco central dentro de la gestión de liquidez de un banco.",
+    "3. **Preparación operativa.** Si un banco cuenta con esas facilidades en sus planes, debe estar realmente listo para usarlas: tener los procesos, los sistemas y las garantías preparados de antemano.",
+    "4. **Capacidad de monetizar activos.** Que el banco pueda convertir en efectivo sus activos, ya sea vendiéndolos o usándolos como garantía, por ejemplo en operaciones de recompra (repos), con la rapidez necesaria.",
+    "De acuerdo con el análisis de Norton Rose Fulbright en Global Regulation Tomorrow, la consulta propone cambios a los principios 7, 10, 11 y 12, además del principio fundamental (el 1). No toca los principios 14 a 17, dedicados al papel de los supervisores, porque el Comité considera que su redacción ya es suficientemente amplia.",
+    "## La lectura de un banco central",
+    "El banco central de los Países Bajos (DNB), que participó en la revisión, respaldó la propuesta y subrayó un punto práctico: estar preparado va más allá de cumplir los requisitos de elegibilidad. Los procesos internos de decisión, los sistemas y la movilización de garantías deben permitir usar las facilidades a tiempo. El DNB explicó que mantiene conversaciones bilaterales con los bancos para probar con regularidad su acceso a las operaciones de refinanciamiento y asegurar que las garantías puedan movilizarse sin demoras.",
+    "## ¿Y Panamá?",
+    "Aquí la revisión tiene una lectura particular. Varios de los cambios propuestos giran alrededor del banco central como fuente de liquidez de respaldo, y Panamá no tiene banco central.",
+    "La nota técnica del Programa de Evaluación del Sector Financiero (FSAP) del FMI, fechada en enero de 2024 y publicada por la Superintendencia de Bancos (SBP), es explícita: Panamá no posee un seguro de depósitos, un prestamista de última instancia ni un mecanismo de asistencia de liquidez de urgencia. La facilidad creada en julio de 2020 por la pandemia era temporal y se accedía a través de un banco comercial. El FMI recomendó explorar mecanismos alternativos y advirtió que, por el estigma que implicaría que un banco comercial diera ese respaldo, probablemente se requeriría que una autoridad asumiera la función.",
+    "En su visita de octubre de 2026, según Infobae, el FMI destacó que la banca panameña está bien capitalizada y es rentable, pero señaló que los colchones de activos líquidos, aunque holgados, han disminuido respecto de sus niveles máximos. Insistió en que la gestión de liquidez de los propios bancos debe seguir siendo la primera línea de defensa, con fuentes de financiamiento diversificadas y planes de contingencia creíbles, y recomendó fortalecer los mecanismos de gestión de crisis.",
+    "La SBP reportaba una liquidez semanal del sistema de 54.98 % al 4 de diciembre de 2026. Es un nivel alto, coherente con un sistema que, al no tener a quién acudir en una emergencia, se autoasegura manteniendo mucho efectivo y activos líquidos.",
+    "## Qué conviene seguir",
+    "- **Shocks rápidos.** En Panamá, las transferencias inmediatas y la banca móvil también aceleran los movimientos de depósitos. El énfasis de Basilea en las salidas agudas aplica plenamente.",
+    "- **Monetización real.** No basta con tener bonos en el balance: hay que poder venderlos o usarlos como garantía en un día malo, con contrapartes y procesos probados.",
+    "- **La pieza que falta.** Si el estándar internacional pide a los bancos prepararse para usar el respaldo del banco central, la pregunta para Panamá es quién cumple esa función aquí. La recomendación del FMI sobre un mecanismo público de liquidez sigue pendiente.",
+    "Para el depositante, este debate no cambia nada hoy. Pero explica por qué los bancos panameños mantienen tanta liquidez y por qué los organismos internacionales insisten en completar la red de seguridad financiera.",
+    "Este artículo es educativo e informativo y no constituye asesoría legal, contable ni de inversión."
+  ]
+}

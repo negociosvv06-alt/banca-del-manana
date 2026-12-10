@@ -1,0 +1,52 @@
+{
+  "id": "australia-rba-prioriza-competencia-debito-american-express-nfc-apple-sudafrica-pagos-instantaneos-gratis-umbral-yappy-ach-xpress-panama-2026-12-10",
+  "section": "pagos",
+  "type": "analisis",
+  "title": "Australia pone la lupa en la competencia entre redes de débito, American Express y el acceso al pago sin contacto del iPhone, y Sudáfrica quiere transferencias instantáneas gratis por debajo de cierto monto: qué revelan sobre el costo de pagar y qué le falta a Panamá",
+  "date": "2026-12-10",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "Reserve Bank of Australia – Review of Payments System Regulation: Issues Prioritisation Paper (comunicado 2026-34)",
+      "url": "https://www.rba.gov.au/media-releases/2026/mr-26-34.html",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "Semafor – South Africa's central bank turns up heat on payment industry",
+      "url": "https://www.semafor.com/article/12/09/2026/south-africas-central-bank-turns-up-heat-on-payment-industry",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "Nexo – Yappy, ACH y Kuara: el puente para que se hablen ya tiene fecha",
+      "url": "https://nexo.la/interoperabilidad-pagos-riel-banco-nacional/",
+      "date": "2026-08-19"
+    }
+  ],
+  "body": [
+    "El 9 de diciembre, dos bancos centrales de lados opuestos del mundo enviaron el mismo mensaje: el costo y la competencia en los pagos ya no se dejan solo en manos del mercado. El Banco de la Reserva de Australia (RBA) publicó las prioridades de su revisión de la regulación de pagos, y el gobernador del Banco de la Reserva de Sudáfrica dijo a Semafor que quiere que las transferencias instantáneas pequeñas sean gratuitas desde el próximo año.",
+    "Ninguna de las dos medidas aplica en Panamá. Pero ambas ayudan a entender preguntas que también nos tocan: quién paga cuando usted paga, y qué pasa cuando unos pocos actores controlan la vía por la que circula el dinero.",
+    "## Australia: tres prioridades",
+    "Tras una consulta pública que comenzó en junio de 2026, el RBA dijo que se enfocará en evaluar posibles opciones regulatorias para tres temas:",
+    "- **La competencia entre las redes de tarjetas de débito.**",
+    "- **La competencia entre American Express y las redes de «cuatro partes».** En un esquema de cuatro partes, como el de Visa o Mastercard, intervienen el banco emisor de la tarjeta, el banco adquirente que atiende al comercio, el comercio y el cliente. American Express suele emitir sus tarjetas y atender a los comercios ella misma.",
+    "- **El acceso a la función de pago sin contacto (NFC) de los dispositivos Apple.** Es decir, si terceros, como bancos o billeteras, pueden usar el chip del iPhone para pagar acercando el teléfono, en igualdad de condiciones.",
+    "El RBA aclaró que priorizar un tema «no significa que necesariamente tomará medidas regulatorias». Si decide avanzar, las consultas públicas sobre opciones concretas comenzarían a partir de mediados de 2027.",
+    "Hay otros temas que los participantes plantearon y que el RBA seguirá evaluando antes de decidir si regula: las comisiones que cobran las redes de tarjetas, el futuro de los pagos de cuenta a cuenta y el «comercio agéntico», es decir, las compras que hace un agente de inteligencia artificial en nombre del cliente. Además, el RBA instó a la industria a priorizar la migración a criptografía poscuántica y advirtió que podría intervenir si los esfuerzos voluntarios no logran suficiente resiliencia ante amenazas de la IA y la computación cuántica.",
+    "## Sudáfrica: gratis por debajo de un umbral",
+    "En una entrevista en Washington, el gobernador Lesetja Kganyago dijo a Semafor que el banco central quiere avanzar el próximo año hacia pagos digitales instantáneos gratuitos: «Nos gustaría tener un umbral por debajo del cual las transacciones sean gratis. Dónde lo fijamos es una conversación que tendremos en el nuevo año».",
+    "El contexto explica la urgencia. Según Semafor, las comisiones representan más del 40 % de los ingresos de los bancos sudafricanos. En 2025 el banco central compró el 50 % de PayInc, el operador de la infraestructura de pagos, que maneja PayShap, el sistema de pagos rápidos que se busca impulsar como alternativa al efectivo. Pero PayShap solo ha procesado alrededor del 6 % de las transacciones con tarjeta desde su lanzamiento hace tres años. Kganyago habló de «intereses creados» y dijo que, sin el liderazgo del banco central, el cambio «no ocurre». Semafor añade que en Kenia el banco central ha presionado a los operadores de dinero móvil para eliminar comisiones en pagos pequeños.",
+    "## Las lecciones para Panamá",
+    "Panamá tiene una ventaja que muchos países envidian: los pagos inmediatos ya son parte de la vida diaria. Yappy, ACH Xpress y Kuara permiten mover dinero en segundos. Pero, como explicó Nexo en agosto, son tres «rieles» que no se hablan del todo entre sí. Si el destinatario está fuera de la red del remitente, la transferencia puede caer al ACH tradicional y el dinero aparecer al día hábil siguiente.",
+    "El superintendente de Bancos, Milton Ayón, dijo en agosto ante la Comisión de Presupuesto que el Banco Nacional trabaja en un riel común para que estos sistemas se transfieran dinero en tiempo real, con meta de cierre de 2026 y, en el peor caso, 2027. Según Nexo, la infraestructura de liquidación ya existe: el sistema de liquidación bruta en tiempo real del Banco Nacional ya liquida Yappy, Kuara, ACH Directo, ACH Xpress y Clave. Lo que falta es la interoperabilidad a la altura del usuario.",
+    "Los casos de Australia y Sudáfrica sugieren tres preguntas útiles para el debate local:",
+    "- **¿Quién controla el acceso?** En Australia se discute el acceso al chip de un teléfono. En Panamá, la pregunta equivalente es si cualquier banco o billetera puede conectarse a la red de pagos que usan los clientes en condiciones razonables.",
+    "- **¿Cuánto cuesta transferir poco dinero?** Sudáfrica plantea un umbral gratuito porque las comisiones frenan el uso de los pagos digitales. Para quien cobra una venta de $5 o paga su parte de una cuenta, cada cargo cuenta.",
+    "- **¿Quién empuja el cambio?** Tanto en Sudáfrica como en el riel que describe Ayón, el impulso viene del sector público. La interoperabilidad rara vez surge sola cuando cada red compite por retener a sus usuarios.",
+    "## Mientras tanto, qué puede hacer usted",
+    "- Revise en su banca en línea cuánto le cobran por transferir por ACH Xpress, por Yappy o por ACH tradicional, y si hay límites diarios.",
+    "- Antes de enviar dinero a otro banco, confirme por cuál red llegará y en cuánto tiempo, sobre todo en fines de semana y feriados.",
+    "- Si tiene un comercio, considere qué métodos de pago usan sus clientes. Aceptar una sola billetera puede costarle ventas.",
+    "- Nunca comparta su clave, código de verificación (OTP) ni PIN para «recibir» un pago. Para recibir dinero no se necesita ninguno de esos datos."
+  ]
+}
