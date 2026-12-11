@@ -3,6 +3,166 @@
     "category": "activos-digitales",
     "type": "noticia",
     "banks": [],
+    "id": "goldman-retira-etf-bitcoin-premium-income-antes-lanzamiento-2026-12-11",
+    "title": "Goldman Sachs retira su ETF de ingresos sobre bitcoin antes de lanzarlo",
+    "summary": "Goldman Sachs presentó ante la SEC un formulario AW para retirar el registro de su Bitcoin Premium Income ETF, un fondo de gestión activa inscrito en abril de 2026 que iba a invertir en productos cotizados de bitcoin al contado y usar opciones cubiertas para generar ingresos mensuales. El banco no explicó el motivo. La retirada llega días después de que Goldman cerrara, el 2 de diciembre, la compra de NEOS Investments, gestora de ETF basados en opciones que incluye fondos cripto de ingresos.",
+    "date": "2026-12-11",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/markets/2026/12/11/goldman-pulls-the-plug-on-its-bitcoin-income-etf-before-it-ever-launches",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "tags": [
+      "ETF",
+      "bitcoin",
+      "banca",
+      "Goldman Sachs",
+      "SEC"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
+    "id": "juez-washington-coinbase-staking-no-es-valor-2026-12-11",
+    "title": "Un juez de Washington dictamina que el servicio de staking de Coinbase no es una oferta de valores",
+    "summary": "Un juez administrativo de Washington dio la razón a Coinbase en el caso que el Departamento de Instituciones Financieras del estado abrió en junio de 2023, al concluir que su servicio de staking no constituye una oferta de valores según la ley estatal. La orden inicial deja sin efecto la multa propuesta de 4 millones de dólares y la orden de cese, aunque no es definitiva: las partes tienen 20 días para pedir revisión al director del DFI. El juez citó las posturas de la SEC de 2025 y 2026 sobre el staking de protocolo.",
+    "date": "2026-12-11",
+    "source": "Cointelegraph",
+    "url": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "tags": [
+      "regulación",
+      "exchanges",
+      "Coinbase",
+      "staking",
+      "SEC"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
+    "id": "fdic-aprueba-regla-final-stablecoins-ley-genius-2026-12-10",
+    "title": "La FDIC aprueba la regla final que permite a los bancos bajo su supervisión emitir stablecoins de pago bajo la ley GENIUS",
+    "summary": "La junta de la FDIC aprobó la regla final que aplica la ley GENIUS y crea el marco para que los bancos supervisados por la agencia emitan stablecoins de pago a través de filiales. Fija los procedimientos de solicitud y requisitos prudenciales sobre actividades permitidas, activos de reserva, reembolso, capital y gestión de riesgos, además de normas de custodia para las entidades que guarden reservas. La FDIC aclaró que los depósitos bancarios que respaldan stablecoins no están asegurados para los tenedores de tokens de forma indirecta, mientras que los depósitos tokenizados que cumplen la definición legal de depósito reciben el mismo trato que los demás. La regla entrará en vigor el 18 de enero de 2027.",
+    "date": "2026-12-10",
+    "source": "Federal Deposit Insurance Corporation (FDIC)",
+    "url": "https://www.fdic.gov/news/press-releases/2026/fdic-board-approves-final-rule-implementing-genius-act",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "tags": [
+      "stablecoins",
+      "regulación",
+      "banca",
+      "FDIC",
+      "ley GENIUS",
+      "seguro de depósitos"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
+    "id": "consejo-ue-parlamento-acuerdo-euro-digital-efectivo-2026-12-10",
+    "title": "El Consejo de la UE y el Parlamento Europeo alcanzan un acuerdo político sobre el euro digital y la protección del efectivo",
+    "summary": "El Consejo de la UE y el Parlamento Europeo cerraron un acuerdo político sobre el paquete de la moneda única, que incluye la creación del euro digital. Los servicios básicos de tenencia, envío y recepción serán gratuitos para los consumidores; el BCE fijará los límites de tenencia dentro de un techo que definirá el Consejo, revisable cada dos años; y las comisiones a comercios tendrán topes en dos etapas. Los comercios físicos tendrán 18 meses desde el lanzamiento para empezar a aceptar el euro digital. El paquete también obliga, salvo pocas excepciones, a aceptar efectivo y exige a los Estados garantizar su disponibilidad. Los textos aún deben adoptarse formalmente.",
+    "date": "2026-12-10",
+    "source": "Consejo de la Unión Europea",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+    "country": "Unión Europea",
+    "lang": "en",
+    "tags": [
+      "CBDC",
+      "euro digital",
+      "regulación",
+      "banca",
+      "BCE",
+      "pagos"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
+    "id": "nasdaq-latitude-ats-acciones-tokenizadas-segundo-trimestre-2027-2026-12-10",
+    "title": "Nasdaq planea lanzar en el segundo trimestre de 2027 Latitude ATS, su plataforma de negociación de acciones tokenizadas",
+    "summary": "Nasdaq anunció que planea lanzar en el segundo trimestre de 2027, sujeto a aprobación regulatoria, Latitude ATS, un sistema alternativo de negociación operado por su filial LeveL Markets para acciones tokenizadas con participación del emisor. Usará los Nasdaq Equity Tokens, diseñados para conservar los derechos de los accionistas, y aspira a liquidación en el mismo día, con BNY y Payward, matriz de Kraken, como contrapartes iniciales de liquidación tras una prueba en Canton Network. El anuncio se suma a la competencia entre bolsas de EE. UU. por llevar las acciones a redes blockchain.",
+    "date": "2026-12-10",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/tokenization/2026/12/10/nasdaq-s-tokenized-stock-market-gets-2027-launch-target-with-bny-kraken-parent-on-board",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "tags": [
+      "tokenización",
+      "acciones tokenizadas",
+      "banca",
+      "Nasdaq",
+      "BNY"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
+    "id": "nyse-elige-clear-street-compensacion-acciones-tokenizadas-avalanche-2026-12-10",
+    "title": "La Bolsa de Nueva York elige a Clear Street para compensar y liquidar las operaciones de su plataforma de acciones tokenizadas",
+    "summary": "NYSE seleccionó a Clear Street como broker de compensación de NYSE Digital ATS, su plataforma digital operada por Archipelago Trading Services, pendiente de aprobación regulatoria. Clear Street usará un libro de liquidación basado en la tecnología de Avalanche para entregar acciones tokenizadas y stablecoins en una sola transacción, lo que permite liquidación atómica. Se suma a socios de agencia de transferencia como Broadridge, Computershare, Equiniti, Superstate, Securitize y tZERO, mientras NYSE compite con Nasdaq por llevar las acciones a la cadena.",
+    "date": "2026-12-10",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/tokenization/2026/12/10/nyse-picks-clear-street-to-handle-tokenized-stock-trades-in-race-with-nasdaq",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "tags": [
+      "tokenización",
+      "acciones tokenizadas",
+      "stablecoins",
+      "NYSE",
+      "liquidación"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
+    "id": "monument-bank-depositos-minoristas-tokenizados-midnight-reino-unido-2026-12-10",
+    "title": "Monument Bank lanza en el Reino Unido los primeros depósitos minoristas tokenizados de un banco británico, sobre la red Midnight",
+    "summary": "Monument Bank empezó a ofrecer a clientes minoristas un depósito a plazo fijo de 12 meses registrado como depósito tokenizado, a través de su aplicación móvil. La primera fase tiene un tope de 250 millones de libras y se apoya en Midnight, una blockchain pública con pruebas de conocimiento cero para mantener los datos de los clientes fuera de la cadena. Cada depósito se mantiene en libras en el banco, está respaldado uno a uno y cuenta con la protección del FSCS hasta 85.000 libras por depositante, sin necesidad de billetera cripto.",
+    "date": "2026-12-10",
+    "source": "The Fintech Times",
+    "url": "https://thefintechtimes.com/banking/monument-bank-launches-uk-first-tokenised-retail-deposits-midnight",
+    "country": "Reino Unido",
+    "lang": "en",
+    "tags": [
+      "depósitos tokenizados",
+      "tokenización",
+      "banca",
+      "Reino Unido"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
+    "id": "hong-kong-aprueba-exencion-fiscal-cripto-fondos-family-offices-2026-12-10",
+    "title": "Hong Kong aprueba una exención fiscal para ganancias cripto de fondos privados y family offices",
+    "summary": "El Consejo Legislativo de Hong Kong aprobó el proyecto de ley de regímenes fiscales preferentes para fondos, vehículos de inversión familiares e intereses diferidos de 2026, que extiende la exención de impuestos sobre beneficios a inversiones cripto que califiquen realizadas por fondos privados y family offices. Las medidas se aplican de forma retroactiva desde el año fiscal iniciado el 1 de abril de 2025. Los activos digitales que califican incluyen los que cumplen la definición de activo virtual de la ley antilavado, como bitcoin y ether, y ciertos activos digitales emitidos por gobiernos o bancos centrales.",
+    "date": "2026-12-10",
+    "source": "Cointelegraph",
+    "url": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices",
+    "country": "Hong Kong",
+    "lang": "en",
+    "tags": [
+      "regulación",
+      "fiscalidad",
+      "fondos",
+      "Hong Kong"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
     "id": "occ-gould-reglas-antilavado-genius-antes-18-enero-2026-12-09",
     "title": "La OCC y el Tesoro terminarán antes del 18 de enero las reglas antilavado para emisores de stablecoins bajo la ley GENIUS",
     "summary": "El contralor de la Moneda de EE. UU., Jonathan Gould, afirmó en un evento de la Blockchain Association que la OCC completará, junto con otras áreas del Tesoro como FinCEN y OFAC, la norma que fija cómo los emisores de stablecoins deberán aplicar los controles de la Ley de Secreto Bancario antes de la entrada en vigor de la ley GENIUS el 18 de enero. Añadió que los formularios de solicitud para emisores esperan la aprobación de la Casa Blanca y que los emisores que ya operan podrán pedir una dispensa mientras se tramita su licencia. La Reserva Federal va más rezagada y aún revisa los comentarios a sus propuestas para filiales bancarias emisoras.",
