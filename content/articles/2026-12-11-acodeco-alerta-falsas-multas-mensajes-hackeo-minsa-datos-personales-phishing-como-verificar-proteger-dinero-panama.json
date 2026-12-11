@@ -1,0 +1,71 @@
+{
+  "id": "acodeco-alerta-falsas-multas-mensajes-hackeo-minsa-datos-personales-phishing-como-verificar-proteger-dinero-panama-2026-12-11",
+  "section": "educacion",
+  "type": "educativo",
+  "title": "Acodeco alerta sobre falsas multas enviadas por SMS, correo y redes sociales, días después de que el Minsa confirmara el robo de cédulas, teléfonos y direcciones: por qué un mensaje con sus datos correctos puede ser una estafa, cómo verificarlo y qué hacer si ya pagó o compartió información",
+  "date": "2026-12-11",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "Telemetro – Acodeco advierte sobre estafas en Panamá mediante mensajes falsos y supuestas multas",
+      "url": "https://www.telemetro.com/nacionales/acodeco-advierte-estafas-panama-mensajes-falsos-y-supuestas-multas-n6101051",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "Panamá América – Acodeco alerta sobre estafas con falsas multas a nombre de la institución",
+      "url": "https://www.panamaamerica.com.pa/sociedad/acodeco-alerta-sobre-estafas-con-falsas-multas-nombre-de-la-institucion-1283237",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "Nexo – Roban datos del Registro de Vacunación del Minsa: qué hacer",
+      "url": "https://nexo.la/minsa-confirma-acceso-datos-vacunacion/",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "TVN – Alertan por aumento en estafas digitales y delitos durante compras de fin de año",
+      "url": "https://www.tvn-2.com/nacionales/alertan-aumento-estafas-digitales-delitos_1_2272299.html",
+      "date": "2026-11-23"
+    },
+    {
+      "name": "Superintendencia de Bancos de Panamá – Aviso al público (SBP-2026-03212)",
+      "url": "https://www.superbancos.gob.pa/documentos/leyes_y_regulaciones/comunicados/2026/aviso7-2026.pdf",
+      "date": "2026-04-27"
+    }
+  ],
+  "body": [
+    "Un mensaje que avisa de una multa pendiente y pide pagarla por un enlace, firmado con el nombre de una institución pública, puede parecer serio. El jueves 10 de diciembre, la Autoridad de Protección al Consumidor y Defensa de la Competencia (Acodeco) advirtió que hay personas que se hacen pasar por sus funcionarios para enviar ese tipo de avisos. Y la alerta llega en una semana en que otra noticia aumenta el riesgo: el robo de datos personales de sistemas del Ministerio de Salud (Minsa).",
+    "## Lo que advirtió Acodeco",
+    "Según Telemetro y Panamá América, Acodeco alertó sobre posibles intentos de estafa mediante mensajes de texto, correos electrónicos, llamadas telefónicas y redes sociales, en los que delincuentes se hacen pasar por funcionarios de la institución para notificar supuestas multas, solicitar pagos u obtener información personal y bancaria.",
+    "La entidad fue clara: no realiza cobros de multas mediante mensajes de texto ni solicita pagos a través de enlaces enviados por SMS o redes sociales. También explicó que se trata de phishing, una técnica que consiste en suplantar la identidad de personas o instituciones para obtener información confidencial o dinero.",
+    "Las recomendaciones de Acodeco:",
+    "- No abrir enlaces sospechosos ni descargar archivos de remitentes desconocidos.",
+    "- No compartir contraseñas, códigos de verificación ni información bancaria.",
+    "- No realizar transferencias o pagos sin verificar antes que la solicitud es auténtica.",
+    "- Desconfiar de mensajes que usan amenazas o presión para exigir pagos inmediatos.",
+    "- Confirmar cualquier notificación por los canales oficiales de Acodeco.",
+    "## El robo de datos del Minsa: cuando el estafador sabe quién es usted",
+    "El 9 de diciembre, según Nexo, el Minsa confirmó que hackearon los servidores del Registro de Vacunación y de los sistemas de vigilancia epidemiológica, y que se robaron datos personales: nombres, cédulas, fechas de nacimiento, direcciones, teléfonos y correos, además de registros de vacunación. El ministerio todavía no ha informado cuántas personas están afectadas.",
+    "Nexo explica por qué esto importa para sus finanzas: con su cédula, su dirección y su teléfono correctos, un estafador puede armar una llamada o un mensaje que suene oficial. El Minsa pidió desconfiar aunque el mensaje traiga datos ciertos suyos o de su familia. Además, el ministerio informó que desde una dirección institucional se enviaron correos sin autorización, por lo que un remitente que parece oficial ya no prueba que el mensaje sea legítimo.",
+    "El Minsa dijo que no pide contraseñas, códigos de verificación ni pagos por llamada, mensaje o correo. Esa regla vale para cualquier institución: si alguien le pide esos datos en nombre de una entidad, corte el contacto.",
+    "## Por qué diciembre aumenta el riesgo",
+    "En noviembre, según TVN, el teniente Óscar Iturralde, de la División de Cibercrimen de la Dirección de Investigación Judicial (DIJ), explicó que los casos de estafas en línea habían aumentado casi 50 % en el último mes frente al período anterior. Señaló que la modalidad más frecuente es el phishing por WhatsApp: los estafadores envían enlaces o piden un código de verificación y, cuando la víctima lo comparte, pierde el control de su cuenta. También advirtió que los criminales ya usan inteligencia artificial para crear perfiles, imágenes y videos falsos que simulan comercios reales.",
+    "Con el décimo tercer mes, los bonos y las compras de fin de año, circula más dinero y llegan más mensajes. Los estafadores lo saben.",
+    "## Cómo verificar un mensaje que parece oficial",
+    "1. **Deténgase ante la urgencia.** Si el mensaje amenaza con recargos, bloqueos o acciones legales si no paga de inmediato, es una señal de alerta.",
+    "2. **No use los enlaces ni los números del propio mensaje.** Busque usted el sitio web o el teléfono oficial de la institución y consulte allí.",
+    "3. **No confíe solo en los datos.** Que el mensaje incluya su nombre, su cédula o su dirección no significa que sea verdadero.",
+    "4. **Nunca comparta códigos.** Los códigos de verificación que llegan por SMS sirven para entrar a sus cuentas. Ni su banco ni una entidad pública se los pedirán por llamada o mensaje.",
+    "5. **Revise el remitente con cuidado.** Un correo desde una dirección institucional tampoco garantiza que sea auténtico, como mostró el caso del Minsa.",
+    "La Superintendencia de Bancos de Panamá (SBP) ha advertido en el mismo sentido sobre personas que usan su nombre o su logo para pedir dinero. En un aviso al público, indicó que cualquier comunicación que invoque el nombre de la Superintendencia o de sus funcionarios para requerir fondos, gestionar «trámites urgentes» o evitar sanciones debe considerarse un posible fraude.",
+    "## Si ya pagó o compartió información",
+    "- Llame de inmediato a su banco por los números oficiales que aparecen en su tarjeta o en su aplicación, y pida bloquear tarjetas o accesos si compartió datos bancarios.",
+    "- Si compartió un código de verificación de WhatsApp o de otra cuenta, intente recuperar el acceso y avise a sus contactos que no envíen dinero si reciben mensajes suyos.",
+    "- Cambie sus contraseñas desde un dispositivo seguro y active la verificación en dos pasos cuando esté disponible.",
+    "- Guarde capturas de pantalla, números, enlaces y comprobantes de pago.",
+    "- Presente la denuncia ante el Ministerio Público.",
+    "- Revise sus estados de cuenta en las próximas semanas. Nexo recomienda reportar al banco cualquier crédito o tarjeta que usted no haya pedido, porque nombre, cédula y fecha de nacimiento pueden usarse para intentar una suplantación.",
+    "Actuar rápido ayuda a limitar el daño, aunque no garantiza recuperar el dinero. La mejor protección sigue siendo verificar antes de pagar.",
+    "Este artículo es educativo e informativo y no constituye asesoría legal."
+  ]
+}

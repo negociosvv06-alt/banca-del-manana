@@ -1,0 +1,69 @@
+{
+  "id": "india-rbi-guia-ia-responsable-avisar-cliente-habla-con-ia-explicar-decisiones-asistencia-humana-us-bank-agentes-bce-credito-ia-panama-2026-12-11",
+  "section": "fintech",
+  "type": "analisis",
+  "title": "La India publica su guía de IA responsable para bancos y fintech: avisar al cliente cuando habla con una IA, explicarle las decisiones y garantizarle atención humana; mientras, U.S. Bank ve agentes que compran pero casi no tocan los depósitos, y el BCE amplía su revisión del crédito ligado a la IA. Qué debería exigir usted en Panamá",
+  "date": "2026-12-11",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "Reserve Bank of India – Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
+      "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "Reserve Bank of India – Comunicado: Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64170",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "Moneycontrol – RBI asks banks to disclose AI interactions, explain decisions influenced by technology",
+      "url": "https://www.moneycontrol.com/news/business/banks/rbi-asks-banks-to-disclose-ai-interactions-explain-decisions-influenced-by-technology-14100914.html",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "PYMNTS – U.S. Bank Finds AI Agents Shopping but Not Moving Deposits",
+      "url": "https://www.pymnts.com/news/banking/2026/u-s-bank-finds-ai-agents-shopping-but-not-moving-deposits/",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "Bloomberg (vía Yahoo Finance) – ECB Expands Bank AI Probe as Worry Over Unseen Risks Grows",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ecb-expands-bank-ai-probe-113852208.html",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "Panamá Banking News – BAC-GPT en 2025, 36 casos de uso de IA y $25 millones en inversión en 2026: así usa BAC la inteligencia artificial",
+      "url": "https://panamabankingnews.com/banca/bac-gpt-en-2025-36-casos-de-uso-de-ia-y-25-millones-en-inversion-en-2026-asi-usa-bac-la-inteligencia-artificial/",
+      "date": "2026-09-21"
+    }
+  ],
+  "body": [
+    "La inteligencia artificial (IA) ya atiende consultas, ayuda a evaluar créditos y empieza a hacer compras en nombre de los clientes. El jueves 10 de diciembre, el Banco de la Reserva de la India (RBI) publicó su «Guía para la adopción responsable de la inteligencia artificial en el sector financiero, 2026». Ese mismo día se conocieron otras dos señales, desde Estados Unidos y Europa, sobre cómo se usa la IA frente al cliente y sobre el riesgo que representa para los propios bancos.",
+    "## Qué publicó la India",
+    "Según el comunicado del RBI, la guía parte del informe del comité FREE-AI, publicado en agosto de 2025. Es un marco «basado en principios» con buenas prácticas, no una norma obligatoria, y el banco central podrá actualizarla o emitir regulaciones específicas más adelante.",
+    "El documento se apoya en siete principios, que el RBI llama «sutras», entre ellos la confianza como base, las personas primero, la rendición de cuentas y que la IA sea comprensible por diseño. El de rendición de cuentas dice que la responsabilidad por las decisiones tomadas con IA no puede trasladarse al sistema ni a su algoritmo, y que depender de un tercero no diluye la responsabilidad de la entidad que usa la IA.",
+    "## Lo que cambia para el cliente",
+    "La parte que más interesa al usuario es la de protección al cliente. Según el texto de la guía, cuando un cliente interactúa directamente con un sistema de IA, la entidad «debería» darle información clara y transparente de que está interactuando con un sistema basado en IA. Moneycontrol resume otros puntos del documento:",
+    "- **Explicaciones.** Si la IA influyó de forma importante en una decisión que afecta al cliente, la entidad debería explicar de manera comprensible los principales factores detrás de ese resultado. El nivel de detalle debe ser proporcional a la importancia de la decisión.",
+    "- **Atención humana.** El cliente debería tener acceso a asistencia humana cuando la IA no pueda resolver su necesidad o cuando él mismo la pida, y debería poder elegir canales convencionales, sin IA.",
+    "- **Revisión con autoridad.** La guía pide que la escalación la atiendan personas con suficiente autoridad e información para revisar y, si corresponde, corregir o anular un resultado asistido por IA.",
+    "- **Reclamos.** Los mecanismos de reclamo que ya existen deberían cubrir también las quejas derivadas de procesos y decisiones asistidos por IA.",
+    "La guía dedica una parte a la IA generativa y a la «IA agéntica», sistemas capaces de planificar y ejecutar tareas con poca o ninguna intervención humana en cada paso. Para ellos pide límites claros de autonomía, mayor control humano en las acciones de mayor consecuencia y medios para suspender o apagar el sistema de forma independiente del propio agente. También recomienda que las entidades publiquen información proporcional sobre su estrategia y gobierno de IA.",
+    "## U.S. Bank: agentes que compran, pero casi no mueven depósitos",
+    "Del lado de la industria, la adopción todavía es incipiente. Según PYMNTS, la presidenta y directora ejecutiva de U.S. Bancorp, Gunjan Kedia, dijo el miércoles 9 de diciembre en la conferencia de servicios financieros de Goldman Sachs que el banco puede rastrear el tráfico que proviene de agentes de IA, ya sea por plataformas agregadoras o de forma directa, y bloquearlo o permitirlo.",
+    "En los seis meses que lleva con esa capacidad, el volumen de tráfico agéntico ha sido «muy modesto». Más de tres cuartas partes ocurrieron en el lado de las tarjetas de crédito, con agentes que hacen compras de montos pequeños. En los depósitos, la actividad ha sido «realmente mínima» y se limita a consultas de depósitos y saldos a través de agregadores aprobados. Kedia explicó por qué mover dinero es más delicado: proteger los depósitos es, dijo, «nuestro primer deber sagrado», y antes de que un agente pueda moverlos hay que resolver asuntos de responsabilidad, seguridad, identidad y autenticación. Es, añadió, «un camino largo» hasta un uso lo bastante masivo como para cambiar el modelo de negocio.",
+    "## El BCE mira el crédito ligado a la IA",
+    "La tercera señal viene de los supervisores. Según Bloomberg, el Banco Central Europeo (BCE) prepara una nueva revisión para preguntar a los bancos por préstamos respaldados por semiconductores, líneas de crédito corporativas, financiamiento comercial y otras operaciones relacionadas con la IA, además de su preparación ante ataques informáticos. La revisión probablemente se haría en el primer semestre del próximo año, aunque los planes aún no están finalizados.",
+    "De acuerdo con datos del BCE citados por Bloomberg, el crédito relacionado con la IA, en sentido estricto, sumaba 62,000 millones de euros al cierre del segundo trimestre, un 1.2 % de las exposiciones corporativas de los bancos, sin contar el crédito indirecto ni las operaciones hechas mediante vehículos de propósito especial. El ejercicio se suma a inspecciones específicas sobre préstamos para centros de datos.",
+    "## Qué significa para Panamá",
+    "En Panamá y la región, los bancos también usan IA. Según Panamá Banking News, Grupo BAC informó en septiembre que tiene 36 casos de uso de aprendizaje automático e IA en producción, y que desplegó IA en sus centros de contacto, con reducciones de hasta 14 % en los tiempos de atención en 2025.",
+    "La guía india no aplica en Panamá, pero sirve como lista de verificación para cualquier cliente:",
+    "- ¿Me dice el banco, de forma clara, cuándo estoy hablando con un asistente de IA y no con una persona?",
+    "- Si me niegan un crédito o me ofrecen una condición, ¿puedo pedir que me expliquen los motivos principales?",
+    "- ¿Puedo hablar con una persona cuando lo necesito, y esa persona puede revisar o corregir lo que decidió el sistema?",
+    "- ¿El canal de reclamos del banco atiende quejas relacionadas con decisiones tomadas con IA?",
+    "Una IA que atiende rápido es útil; una que decide sin explicar y sin dejar la puerta abierta a una persona, no.",
+    "Este artículo es informativo y no constituye asesoría legal ni financiera."
+  ]
+}

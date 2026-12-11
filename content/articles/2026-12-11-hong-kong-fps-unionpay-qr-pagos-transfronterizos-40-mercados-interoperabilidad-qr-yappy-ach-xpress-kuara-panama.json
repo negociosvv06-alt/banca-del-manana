@@ -1,0 +1,59 @@
+{
+  "id": "hong-kong-fps-unionpay-qr-pagos-transfronterizos-40-mercados-interoperabilidad-qr-yappy-ach-xpress-kuara-panama-2026-12-11",
+  "section": "pagos",
+  "type": "analisis",
+  "title": "Hong Kong conecta su sistema de pagos instantáneos FPS con los códigos QR de UnionPay desde el 14 de diciembre: pagar en comercios de más de 40 mercados directo desde la cuenta bancaria; qué es la interoperabilidad de códigos QR y qué enseña a Panamá con Yappy, ACH Xpress y Kuara",
+  "date": "2026-12-11",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "Gobierno de la RAE de Hong Kong – HKMA and UnionPay International launch \"FPS x UnionPay QR payment\" service",
+      "url": "https://www.info.gov.hk/gia/general/202612/11/P2026121100234.htm",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "Nexo – Yappy, ACH y Kuara: el puente para que se hablen ya tiene fecha",
+      "url": "https://nexo.la/interoperabilidad-pagos-riel-banco-nacional/",
+      "date": "2026-08-19"
+    },
+    {
+      "name": "Panamá Banking News – Banco Nacional impulsa interoperabilidad de pagos instantáneos y avanza hacia esquema 24/7",
+      "url": "https://panamabankingnews.com/fintech/banco-nacional-impulsa-interoperabilidad-de-pagos-instantaneos-y-avanza-hacia-esquema-24-7/",
+      "date": "2026-08-18"
+    },
+    {
+      "name": "Telered – ACH Xpress: envía y recibe dinero de forma inmediata",
+      "url": "https://www.telered.com.pa/achxpress/",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "La Prensa – Yappy amplía su alcance en el sistema bancario panameño",
+      "url": "https://www.prensa.com/economia/yappy-amplia-su-alcance-en-el-sistema-bancario-panameno/",
+      "date": "2026-10-08"
+    }
+  ],
+  "body": [
+    "Pagar en un comercio escaneando un código QR con el celular ya es común en muchos países. Lo nuevo es que, cada vez más, ese pago puede salir directamente de la cuenta bancaria del cliente a través del sistema de pagos instantáneos de su país, y no solo de una tarjeta o de una billetera cerrada. Este viernes 11 de diciembre, Hong Kong anunció un paso en esa dirección que además cruza fronteras.",
+    "## Qué anunció Hong Kong",
+    "Según un comunicado emitido en nombre de la Autoridad Monetaria de Hong Kong (HKMA), la HKMA y UnionPay International anunciaron que el servicio «FPS x UnionPay QR payment» se lanzará el 14 de diciembre de 2026. FPS es el sistema de pagos rápidos de Hong Kong.",
+    "Así funcionará: los usuarios de Hong Kong podrán usar la banca móvil o la billetera electrónica de las instituciones participantes para escanear los códigos QR que muestran los comercios de UnionPay o de sus redes asociadas, y pagar al instante directamente desde sus cuentas a través del FPS. El servicio permitirá pagar en más de 40 mercados, entre ellos China continental, Hong Kong, Macao, Corea del Sur, Malasia e Indonesia, con una cobertura de más de 100 millones de comercios. Al inicio participan nueve instituciones.",
+    "El subdirector ejecutivo de la HKMA, Howard Lee, dijo que la conexión permitirá ampliar los usos del FPS a múltiples mercados fuera de Hong Kong, para facilitar los pagos al viajar y en el consumo diario, y ofrecer «una experiencia de pago sin fronteras».",
+    "## Qué significa «interoperabilidad»",
+    "La palabra clave es interoperabilidad: que sistemas distintos puedan trabajar juntos. En este caso, una aplicación bancaria de Hong Kong puede leer un código QR de una red internacional y pagar con dinero de la cuenta del cliente usando el código QR que el comercio ya muestra.",
+    "Para el usuario, eso se traduce en menos fricción: un solo medio para pagar en más lugares. Para el comercio, significa aceptar pagos de clientes de otros bancos o países con el mismo código que ya tiene en el mostrador. Y para los sistemas de pago, implica acuerdos técnicos y comerciales para que el dinero viaje de una red a otra de forma segura y con confirmación inmediata.",
+    "## Panamá: varias redes, todavía sin puente completo",
+    "En Panamá, el pago con el celular también creció con rapidez. Según La Prensa, Yappy supera los 1.8 millones de clientes que tienen conectado su número de celular con una cuenta bancaria, registra 78 millones de transacciones al mes y suma más de 34,000 comercios, que pueden cobrar mediante códigos QR, enlaces y botones de pago. La plataforma, que nació en 2019 como servicio de un solo banco, tiene más de siete bancos conectados y otros cuatro en proceso de incorporarse.",
+    "Pero Yappy no es la única red. Nexo explicó en agosto que en el país conviven varios «rieles» de pago inmediato: el de Yappy, el de ACH y el de Kuara, y que cada billetera alcanza solo a los bancos de su propio grupo. Si el destinatario está fuera, la transferencia cae al ACH tradicional y el saldo aparece al día hábil siguiente. El mismo medio señaló que la infraestructura de fondo ya existe: el sistema de Liquidación Bruta en Tiempo Real (LBTR) del Banco Nacional liquida Yappy, Kuara, ACH Directo, ACH Xpress, Clave y transferencias inmediatas. Lo que falta, según Nexo, es que las billeteras se hablen entre sí a la altura del usuario.",
+    "ACH Xpress, operado por Telered, permite transferencias inmediatas entre cuentas de diferentes bancos las 24 horas, los 7 días de la semana, por un máximo de $5,000 por transacción. En su página figuran 21 entidades, entre bancos y la billetera Zinli. Es, según Nexo, el riel más amplio en número de entidades conectadas.",
+    "## El riel del Banco Nacional",
+    "En agosto, el gerente general del Banco Nacional de Panamá, Javier Carrizo Esquivel, explicó que la entidad trabaja en un riel público de pagos que complemente el riel privado existente, con la meta de que una persona pueda tener su cuenta en cualquier banco y su billetera en cualquier banco, y transferir de forma inmediata. Según Panamá Banking News, el objetivo es incluir también a fintechs, cooperativas y financieras, y el Banco Nacional apunta a que el LBTR opere las 24 horas, los siete días de la semana. El superintendente de Bancos, Milton Ayón, dijo ante la Comisión de Presupuesto de la Asamblea que la meta es cerrar el proyecto en 2026 y, como tope, en 2027, según Nexo.",
+    "## Qué deja la experiencia de Hong Kong",
+    "El anuncio de Hong Kong muestra una etapa siguiente de la interoperabilidad: no solo conectar bancos dentro de un país, sino conectar el sistema de pagos instantáneos local con redes de comercios en otros mercados. Panamá todavía está resolviendo la primera parte. Algunas lecciones útiles:",
+    "- **Primero lo local.** Para que un pago con QR o con el celular funcione en cualquier comercio, las redes nacionales deben poder comunicarse entre sí. Ese es el objetivo del riel anunciado por el Banco Nacional.",
+    "- **Aprovechar lo que el comercio ya tiene.** En Hong Kong, el comercio no necesita un equipo nuevo: el cliente escanea el código que ya está exhibido. En Panamá, según La Prensa, los más de 34,000 comercios de Yappy ya pueden cobrar con códigos QR.",
+    "- **Pensar en el viajero y en el comercio electrónico.** La HKMA destaca los pagos al viajar. Panamá, como centro de servicios y de tránsito, también tiene usuarios que pagan fuera y visitantes que pagan aquí.",
+    "Mientras llega la interoperabilidad plena, la recomendación práctica es sencilla: antes de pagar o transferir, confirme en qué red está el destinatario o el comercio, revise el nombre que aparece en pantalla y guarde el comprobante. Y si viaja, verifique con su banco qué medios de pago aceptan en su destino.",
+    "Este artículo es informativo y no constituye asesoría financiera."
+  ]
+}
