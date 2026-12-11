@@ -1,19 +1,19 @@
 {
- "lastRun": "2026-12-10T13:06:33.599Z",
+ "lastRun": "2026-12-11T13:00:31.212Z",
  "sources": {
   "fed": {
    "ok": true,
-   "fetchedAt": "2026-12-10T13:06:33.599Z",
+   "fetchedAt": "2026-12-11T13:00:31.212Z",
    "count": 12
   },
   "ecb": {
    "ok": true,
-   "fetchedAt": "2026-12-10T13:06:33.599Z",
+   "fetchedAt": "2026-12-11T13:00:31.212Z",
    "count": 12
   },
   "bis": {
    "ok": true,
-   "fetchedAt": "2026-12-10T13:06:33.599Z",
+   "fetchedAt": "2026-12-11T13:00:31.212Z",
    "count": 5
   }
  },
@@ -32,6 +32,22 @@
    "banks": [],
    "tags": [
     "ECB"
+   ]
+  },
+  {
+   "id": "fed-iY3JlZzIwMjYxMjEwYS5odG0",
+   "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+   "summary": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+   "date": "2026-12-10",
+   "source": "Reserva Federal de EE. UU. (Fed)",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Estados Unidos",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "FED"
    ]
   },
   {
@@ -658,22 +674,6 @@
    "date": "2026-11-18",
    "source": "Reserva Federal de EE. UU. (Fed)",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Estados Unidos",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "id": "fed-iY3JlZzIwMjYxMTEzYS5odG0",
-   "title": "Agencies extend comment period for proposed third-party risk management guidance",
-   "summary": "Agencies extend comment period for proposed third-party risk management guidance",
-   "date": "2026-11-13",
-   "source": "Reserva Federal de EE. UU. (Fed)",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
    "category": "internacional",
    "type": "noticia",
    "country": "Estados Unidos",
