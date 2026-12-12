@@ -1,0 +1,56 @@
+{
+  "id": "lhv-asistente-ia-prepara-pagos-cliente-firma-ing-banco-conversacional-truelayer-banca-abierta-panama-2026-12-12",
+  "section": "fintech",
+  "type": "analisis",
+  "title": "Su asistente de IA ya puede preparar pagos en su banco: LHV deja que Claude o ChatGPT llenen la transferencia pero exige la firma del cliente, ING anuncia un «banco conversacional» que ejecutará pagos y TrueLayer conecta la banca abierta británica con la IA; qué modelo conviene pedir en Panamá",
+  "date": "2026-12-12",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "LHV – LHV launches agentic payments and investing",
+      "url": "https://www.lhv.ee/en/news/2026/57",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "dailyfintech.eu – Estonia's LHV lets AI assistants prepare bank payments",
+      "url": "https://dailyfintech.eu/agentic-ai/estonias-lhv-lets-ai-assistants-prepare-bank-payments",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "PYMNTS – ING Plans Q1 Launch for AI Assistant That Executes Customer Payments",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/ing-plans-q1-launch-for-ai-assistant-that-executes-customer-payments/",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "Finextra (comunicado de TrueLayer) – TrueLayer brings open banking to AI agents in the UK",
+      "url": "https://www.finextra.com/pressarticle/111924/truelayer-brings-open-banking-to-ai-agents-in-europe",
+      "date": "2026-12-10"
+    }
+  ],
+  "body": [
+    "Hasta hace poco, pedirle a un asistente de inteligencia artificial que «pague la factura de la luz» era una idea de laboratorio. Esta semana tres anuncios en Europa mostraron que ya está ocurriendo, aunque con reglas muy distintas sobre quién da la última orden. La diferencia entre esos modelos es justamente lo que cualquier cliente en Panamá debería entender antes de conectar su cuenta a una herramienta de IA.",
+    "## LHV: la IA llena el formulario, usted firma",
+    "El banco estonio LHV anunció el 10 de diciembre que sus clientes ya pueden preparar pagos desde su asistente de IA. Según el comunicado del banco, el cliente conecta asistentes como Claude o ChatGPT, o cualquier aplicación compatible con el Protocolo de Contexto de Modelo (MCP, por sus siglas en inglés), directamente con el banco. El asistente rellena el formulario de pago; el cliente recibe una notificación en su teléfono y confirma la operación en la aplicación o la banca en línea de LHV con un método seguro, como Smart-ID, biometría o su documento de identidad.",
+    "LHV lo resume así: «no se transfiere un solo euro sin la firma del cliente». Antes de confirmar, la persona ve a dónde va el dinero, el monto y la descripción, y puede corregir los datos. Cada propuesta tiene una fecha de vencimiento y el cliente puede cortar la conexión del asistente en cualquier momento.",
+    "El servicio ha crecido por etapas: comenzó en julio de 2026 solo con consulta de saldos y movimientos, sumó en septiembre análisis de gastos, solicitudes de dinero y preguntas sobre préstamos y seguros, añadió órdenes de inversión a finales de noviembre y ahora la preparación de pagos. Un ejemplo que da el banco: si el cliente vinculó su correo al asistente, este detecta una factura nueva, lee los datos y prepara el pago para que la persona lo revise y lo apruebe. LHV aclara además que su asistente no da asesoría de inversión: el cliente decide y el banco verifica y ejecuta.",
+    "Según dailyfintech.eu, LHV planea extender la oferta a nuevos clientes en Europa a partir de 2027.",
+    "## ING: un banco que «hará las transacciones por usted»",
+    "El holandés ING va un paso más allá en el discurso. PYMNTS, citando una entrevista con Bloomberg publicada el 11 de diciembre, informó que el banco lanzará en el primer trimestre en Países Bajos un asistente que realizará operaciones como pagos. «Nuestro banco conversacional hará transacciones por usted: usted dirá, por ejemplo, “quiero hacer un pago”, y lo hará», dijo Pinar Abay, responsable de banca minorista.",
+    "La nota no detalla qué confirmaciones pedirá ING antes de mover el dinero, y ese es el punto clave que habrá que mirar cuando el producto salga. El mismo reporte recoge datos que ayudan a medir el apetito del público: según McKinsey, el 72 % de los clientes de banca minorista que ya usan IA permitiría que un agente del banco realice una tarea financiera, pero pondría un tope de 500 dólares a las aprobaciones autónomas. Y KPMG encontró que el 51 % de los bancos está probando agentes de IA.",
+    "## TrueLayer: ver sus datos sin entregar la contraseña",
+    "El tercer anuncio llegó desde el Reino Unido. TrueLayer, una red de pagos desde la cuenta bancaria, lanzó el 10 de diciembre un servicio que permite a cualquier persona con cuenta en un gran banco británico conectar sus movimientos reales a Claude mediante banca abierta regulada por la FCA, el supervisor financiero británico. Así, el usuario puede preguntar cuántas suscripciones paga o cuánto gasta en comida a domicilio, y pedir un presupuesto.",
+    "La empresa subraya el problema que intenta resolver: hasta ahora las opciones eran subir estados de cuenta a mano o entregar el usuario y la contraseña al agente, algo que viola los términos de la mayoría de los bancos y le da a la IA el mismo poder que al titular. Con la banca abierta, el cliente decide qué puede ver el agente, lo aprueba desde la aplicación de su banco y puede apagarlo cuando quiera. TrueLayer recuerda que en Estados Unidos bancos como JPMorgan Chase y Charles Schwab ya dijeron que no permitirán que agentes externos entren con las credenciales del cliente.",
+    "## Tres modelos, una pregunta: ¿quién aprieta el botón?",
+    "- **Preparar y confirmar (LHV):** la IA ahorra el trabajo de copiar datos, pero cada pago pasa por la autenticación fuerte del cliente.",
+    "- **Ejecutar por instrucción (ING):** más cómodo, pero exige reglas claras de límites, verificación y responsabilidad si la máquina se equivoca.",
+    "- **Solo lectura con permiso revocable (TrueLayer):** útil para entender gastos y armar presupuestos sin dar acceso para mover dinero.",
+    "## Qué significa para usted en Panamá",
+    "En Panamá todavía no hay un servicio bancario equivalente anunciado, pero muchas personas ya usan asistentes de IA para ordenar sus finanzas. Mientras llega, conviene aplicar estas reglas básicas:",
+    "- Nunca entregue a una aplicación de IA, ni a nadie, su usuario, contraseña, PIN o códigos de verificación (OTP). Ningún banco serio necesita que lo haga para ofrecerle un servicio legítimo.",
+    "- Si su banco lanza un asistente, pregunte si la IA solo prepara las operaciones o si puede ejecutarlas, qué límites de monto tiene y cómo se confirma cada pago.",
+    "- Pida poder revocar el acceso en cualquier momento y ver un registro de lo que hizo el asistente.",
+    "- Pregunte quién responde si el asistente paga a la cuenta equivocada o cae en una factura falsa. Recuerde que una factura fraudulenta que llega al correo es una de las trampas más comunes; que la prepare una IA no la vuelve legítima.",
+    "La lección de esta semana es que la IA puede hacerle la banca más fácil sin quitarle el control. El estándar que conviene exigir es sencillo: la máquina propone, usted decide."
+  ]
+}

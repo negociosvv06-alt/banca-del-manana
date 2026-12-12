@@ -1,0 +1,65 @@
+{
+  "id": "euro-digital-acuerdo-pagos-10-euros-sin-comision-efectivo-no-se-puede-rechazar-mastercard-debito-costo-pagar-panama-2026-12-12",
+  "section": "pagos",
+  "type": "analisis",
+  "title": "Europa cierra el acuerdo político del euro digital: pagos de hasta 10 euros sin comisión para el comercio, tarifas medidas contra las de la tarjeta de débito y prohibición de rechazar efectivo; mientras, Mastercard advierte que pagar con débito costará más en Países Bajos. Qué revela sobre el costo de pagar y qué cambia en Panamá desde enero",
+  "date": "2026-12-12",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "Eunews – European Parliament and Council reach agreement on the digital euro",
+      "url": "https://www.eunews.it/en/2026/12/10/european-parliament-and-council-reach-agreement-on-the-digital-euro/",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "Euronews – EU agrees digital euro in push to break reliance on Visa and Mastercard",
+      "url": "https://www.euronews.com/2026/12/10/eu-agrees-digital-euro-in-push-to-break-reliance-on-visa-and-mastercard",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "Gems Economy – EU negotiators agree to benchmark digital euro merchant fees against debit cards",
+      "url": "https://gemseconomy.com/2026/12/11/eu-negotiators-agree-to-benchmark-digital-euro-merchant-fees-against-debit-cards/",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "NL Times – Debit card costs set to rise to cover cybercrime impact, Mastercard says",
+      "url": "https://nltimes.nl/2026/12/11/debit-card-costs-set-rise-cover-cybercrime-impact-mastercard-says",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "Nexo Capital – La Superintendencia de Bancos aplaza a marzo de 2027 la regla de abonos extra al capital (Acuerdos 7-2026 y 12-2026)",
+      "url": "https://nexocapital.pa/articulo/superintendencia-bancos-acuerdo-12-2026-vigencia-abonos-capital-comisiones",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "Nexo – Yappy en Panamá: los bancos conectados y el tope de envío",
+      "url": "https://nexo.la/yappy-bancos-conectados-comisiones/",
+      "date": "2026-10-08"
+    }
+  ],
+  "body": [
+    "Pagar parece gratis para quien compra, pero casi nunca lo es para quien vende. Detrás de cada tarjeta, transferencia o billetera hay comisiones que alguien cubre. Esta semana Europa tomó una decisión política sobre cuánto debería costar pagar con dinero público digital y cómo proteger el efectivo, y casi al mismo tiempo Mastercard advirtió que pagar con débito en Países Bajos costará más. Las dos noticias ayudan a entender un tema que en Panamá también está en movimiento.",
+    "## Qué acordó Europa el 10 de diciembre",
+    "El Parlamento Europeo y el Consejo de la Unión Europea alcanzaron un acuerdo político provisional sobre el marco legal del euro digital, la versión electrónica de la moneda común que emitiría el Banco Central Europeo (BCE). Según Eunews, todavía falta la aprobación formal de ambas instituciones y será el BCE quien decida cuándo emitirlo. Euronews informó que el BCE apunta a tenerlo disponible en 2029, con una prueba piloto en la segunda mitad de 2027. Gems Economy precisa que el informe de avance del BCE del 2 de diciembre describe un piloto de 12 meses con 36 proveedores de pago.",
+    "Los puntos principales, según Eunews y Gems Economy:",
+    "- **Distribución amplia:** bancos, entidades de dinero electrónico, oficinas postales y proveedores cripto regulados podrán ofrecerlo.",
+    "- **Aceptación obligatoria:** la mayoría de los comercios tendrá que aceptarlo, en un plazo de 18 meses desde el lanzamiento. Se exceptúa a trabajadores independientes y microempresas que solo aceptan efectivo.",
+    "- **Servicios básicos gratis:** abrir la cuenta, mantener fondos y tener al menos un medio de pago no tendrá costo, y se prohíben los cobros indirectos como cargos por mantenimiento o inactividad.",
+    "- **Pagos entre personas y micropagos sin costo:** los pagos de hasta 10 euros no tendrán comisión para el comercio ni cargo entre proveedores. Los pagos sin conexión estarán exentos de esas comisiones por al menos dos años.",
+    "- **Tope por persona:** cada individuo tendrá un límite de tenencia. La presidenta del BCE, Christine Lagarde, mencionó unos 3,000 euros, aunque Gems Economy aclara que esa cifra no está en el acuerdo.",
+    "## La comisión del comercio, comparada con el débito",
+    "Lo más interesante para entender el costo de pagar es cómo se fijará lo que paga el comercio. Según Gems Economy, el acuerdo prevé un tope promedio único para la zona euro y, durante una transición, una prueba de «no quedar peor» que compara esos cargos con lo que pagan los comercios por aceptar tarjetas de débito internacionales. La misma fuente recuerda que, desde 2015, la ley europea limita la comisión de intercambio a 0.2 % en débito y 0.3 % en crédito, pero esa es solo una parte de lo que paga el comercio.",
+    "Una encuesta del BCE citada por Gems Economy muestra por qué importa el umbral de 10 euros: en tiendas físicas, las tarjetas representaron 45 % de los pagos y el efectivo 44 %, y el efectivo siguió siendo la opción más común en compras menores de 20 euros. Euronews añade el trasfondo político: Lagarde dijo que el euro digital daría «soberanía» a la zona euro frente a canales de pago dominados por empresas estadounidenses.",
+    "## El efectivo no se puede rechazar",
+    "El acuerdo incluye un reglamento sobre el curso legal de billetes y monedas. Según Eunews, los países deberán garantizar que el efectivo siga accesible, y los comercios no podrán rechazarlo, por ejemplo con letreros de «no se acepta efectivo»; solo entre empresas podrán pactar no usarlo. Además, los Estados deberán evaluar periódicamente el acceso al efectivo, con atención a adultos mayores, personas de bajos ingresos y quienes no tienen cuenta bancaria.",
+    "## Mastercard: la seguridad también se cobra",
+    "El mismo 11 de diciembre, NL Times, citando a De Telegraaf, informó que el jefe de Mastercard en Países Bajos advirtió que los usuarios tendrán que compartir el costo de las inversiones en ciberseguridad y que el pago con débito se encarecerá. Según la Asociación Holandesa de Pagos, una transacción de débito promedio le costaba al comercio 17 centavos de euro en 2023, mientras que un estudio del Bundesbank de 2025 calculó cerca de 70 centavos en Alemania. El ejecutivo argumentó que la inteligencia artificial vuelve los ciberataques más fáciles y rápidos.",
+    "## ¿Y en Panamá?",
+    "Panamá no tiene banco central ni moneda propia, así que no habrá un «balboa digital» comparable. Pero los temas de fondo, el costo de pagar y el acceso al efectivo, sí están en la agenda local:",
+    "- **Efectivo en ventanilla sin cargo:** según Nexo Capital, desde el 4 de enero de 2027 el Acuerdo 7-2026 de la Superintendencia de Bancos prohíbe cobrar por retiros y depósitos de efectivo hechos en persona en cuentas de ahorro o corrientes, salvo depósitos que sumen más de 10,000 dólares al mes o 5,000 dólares en monedas.",
+    "- **Billeteras y transferencias:** según Nexo, Yappy no le cobra a la persona por enviar, aunque cada banco puede fijar cargos en sus canales, y tiene un tope de 1,000 dólares por envío a otra persona; en la app de Banistmo, por ejemplo, Xpress costaba 0.50 dólares más ITBMS en octubre. Vale la pena revisar el tarifario de su banco.",
+    "- **Comercios:** si tiene un negocio, pregunte a su banco o procesador cuánto le cuesta realmente cada medio de cobro, no solo la comisión anunciada, e incluya cargos fijos, alquiler de terminal y tiempos de acreditación.",
+    "La discusión europea deja una idea útil: un sistema de pagos sano necesita opciones digitales baratas y seguras, pero también un efectivo que siga disponible para quien lo necesita. Ninguna de las dos cosas ocurre sola; ambas dependen de reglas claras."
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "opinion-principal-nueve-dias-sin-acceso-ahorro-retiro-incidente-ciberseguridad-derecho-saber-plan-contingencia-panama-2026-12-12",
+  "section": "opinion",
+  "type": "opinion",
+  "title": "Opinión: millones de estadounidenses llevan más de una semana sin poder ver ni mover su ahorro para el retiro tras una «actividad sospechosa» en Principal; en un Panamá donde cada entidad financiera recibe en promedio más de 3,700 ciberataques por semana, el derecho del cliente a saber qué pasa y qué puede hacer debe quedar escrito antes de la crisis",
+  "date": "2026-12-12",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "NPR – For nine days, millions of Americans have been locked out of their retirement accounts",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "Principal Financial Group – A message from our Chair, President, and CEO Deanna Strable",
+      "url": "https://www.principal.com/letter-from-our-ceo",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "KCCI – Principal outage in Des Moines leads to multiple lawsuits",
+      "url": "https://www.kcci.com/article/principal-outage-des-moines-leads-multiple-lawsuits/74682289",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "La Estrella de Panamá – Ciberataques en Panamá se disparan 145% y golpean más a la banca",
+      "url": "https://www.laestrella.com.pa/economia/ciberataques-en-panama-se-disparan-145-y-golpean-mas-a-la-banca-CG27740288",
+      "date": "2026-12-01"
+    }
+  ],
+  "body": [
+    "Imagine que necesita retirar dinero de su fondo para pagar el alquiler o una emergencia médica y que, al entrar a la aplicación, no puede ni ver su saldo. No por un día, sino por más de una semana, y sin que nadie le diga cuándo volverá a tener acceso. Eso es lo que viven en Estados Unidos los clientes de Principal Financial Group, una de las grandes administradoras de planes de retiro de ese país. Su caso merece atención en Panamá, no por alarma, sino por prevención.",
+    "## Lo que pasó",
+    "Según la carta publicada el 11 de diciembre por su presidenta ejecutiva, Deanna Strable, la empresa identificó «actividad sospechosa» en su entorno tecnológico a última hora del 2 de diciembre y desconectó sus sistemas de forma preventiva. La compañía asegura que los ahorros para el retiro están seguros y siguen invertidos, que sus centros de contacto están abiertos, que ciertos pagos electrónicos se están procesando y que las coberturas de seguros siguen vigentes. También reconoció la frustración de sus clientes y dijo que no sacrificará la seguridad por la rapidez.",
+    "NPR informó que Principal administraba más de 625,000 millones de dólares para unos 11.3 millones de participantes al cierre de 2025, y que la empresa no respondió a sus preguntas. Según KCCI, al viernes por la noche no había fecha para restablecer el servicio y ya se habían presentado varias demandas colectivas; los demandantes alegan que no pudieron acceder a sus cuentas y que la empresa no tenía un plan de contingencia para un apagón así.",
+    "## El problema no es solo técnico",
+    "Desconectar los sistemas ante una amenaza puede ser la decisión correcta. Un experto en ciberseguridad de la Universidad Estatal de Iowa explicó a KCCI que aislar los sistemas es la mejor manera de identificar un problema antes de que se propague, y que en una organización de ese tamaño revisar todo toma tiempo. No discuto eso.",
+    "Lo que preocupa es lo que vive el cliente mientras tanto. NPR recogió la crítica de Karen Friedman, del Pension Rights Center: decir que el dinero está seguro no consuela a quien lo necesita ya. Sally Greenberg, de la National Consumers League, reclamó falta de transparencia. Y una profesora de derecho de Vanderbilt explicó a NPR que, si no hay filtración de datos, la empresa tiene pocas obligaciones de responder a cada titular; sus deberes son principalmente con empleadores, inversionistas y reguladores. Según NPR, ni siquiera estaba claro si los aportes automáticos desde la planilla seguían ocurriendo.",
+    "Es decir, existe un vacío: el cliente puede quedar sin acceso a su dinero, sin fecha y sin un derecho claro a recibir información, mientras el incidente no se convierta formalmente en una fuga de datos.",
+    "## Por qué importa en Panamá",
+    "Panamá no es inmune a este riesgo. Según datos de Check Point Research presentados en un seminario de Soluciones Seguras y publicados por La Estrella de Panamá, cada organización en el país enfrentó en promedio 2,454 ciberataques por semana entre abril y septiembre de 2026, 145 % más que en 2023. El sector financiero concentró 3,718 ataques semanales por organización, 52 % por encima del promedio nacional. El mismo informe advierte que la inteligencia artificial ya actúa como operadora de ataques y reduce el tiempo disponible para defenderse, y recuerda que no toda interrupción es un ciberataque: también hay caídas por errores de software o cambios de red.",
+    "Nada de esto significa que un caso como el de Principal vaya a repetirse aquí. Significa que la pregunta no es si una entidad financiera panameña tendrá algún día que apagar sistemas, sino qué recibirá el cliente cuando eso ocurra.",
+    "## Lo que propongo",
+    "- **Un derecho mínimo de información durante la interrupción.** Si un banco, aseguradora o administradora de fondos deja a sus clientes sin acceso por más de un plazo razonable, debería informar por canales oficiales, con actualizaciones periódicas, qué servicios funcionan, cuáles no y cuándo será la próxima actualización, aunque todavía no sepa la causa.",
+    "- **Una vía alterna para lo urgente.** El plan de continuidad no solo debe proteger los servidores; debe prever cómo atender pagos críticos, retiros por emergencia o pagos de pensiones mientras el sistema principal está apagado.",
+    "- **Claridad sobre qué sigue corriendo.** Cobros automáticos, descuentos de planilla, intereses y fechas de pago: el cliente debe saber si se mantienen, se suspenden o se recalculan, y que no se le cobrarán recargos por atrasos causados por la propia entidad.",
+    "- **Alerta contra estafadores.** Los expertos consultados por NPR recomiendan desconfiar de quien llame en nombre de la institución pidiendo mover dinero o compartir contraseñas. Las entidades deberían decirlo en cada comunicado, porque los delincuentes aprovechan la confusión.",
+    "- **Preparación personal.** Como recomienda NPR, guardar copias físicas o descargadas de sus estados de cuenta y no depender de un solo medio de acceso a su dinero son hábitos sencillos que reducen el impacto de cualquier caída.",
+    "## La confianza se juega en el silencio",
+    "La seguridad informática es indispensable y a veces obliga a decisiones incómodas. Pero la confianza en el sistema financiero no se pierde solo cuando roban datos; también se desgasta cuando el cliente queda días sin acceso y sin respuestas. Las reglas sobre qué se le debe al usuario en esas horas difíciles se escriben mejor con calma, antes de que llegue la crisis.",
+    "Opinión editorial de Banca del Mañana. No representa a ninguna institución financiera ni constituye asesoría legal, financiera o de inversión."
+  ]
+}
