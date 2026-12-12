@@ -3,6 +3,85 @@
     "category": "activos-digitales",
     "type": "noticia",
     "banks": [],
+    "id": "brasil-relator-pl-4308-stablecoins-categoria-propia-banco-central-2026-12-11",
+    "title": "Brasil: el relator del PL 4.308/2024 propone sacar las stablecoins de la definición de activo virtual y ponerlas bajo supervisión del Banco Central",
+    "summary": "Un borrador de sustitutivo del diputado Jadyel Alencar, relator en la Comisión de Desarrollo Económico de la Cámara, crearía una categoría jurídica propia para las stablecoins: las ligadas al real se regirían por la ley de instituciones de pago y las ligadas a monedas extranjeras, como USDT y USDC, por el marco cambiario, con el Banco Central como regulador y supervisor de su emisión. El texto exige reservas de al menos el 100 %, segregación patrimonial, derecho de rescate para todos los tenedores, prohíbe las stablecoins algorítmicas y el pago de rendimientos por parte del emisor, y pide a los emisores extranjeros requisitos equivalentes y representación legal en Brasil. Las exchanges seguirían sujetas al Marco Legal de los Criptoactivos. El relator busca votarlo al inicio de la sesión legislativa de 2027.",
+    "date": "2026-12-11",
+    "source": "Portal do Bitcoin (UOL)",
+    "url": "https://portaldobitcoin.uol.com.br/projeto-de-lei-propoe-retirar-stablecoins-da-definicao-de-ativos-virtuais-no-brasil/",
+    "country": "Brasil",
+    "lang": "es",
+    "tags": [
+      "stablecoins",
+      "regulación",
+      "banco central",
+      "Brasil"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
+    "id": "bce-cipollone-euro-digital-criptoagilidad-cuantica-2026-12-11",
+    "title": "El BCE estudia dotar al euro digital de «criptoagilidad» frente a nuevas amenazas cibernéticas",
+    "summary": "Piero Cipollone, miembro del Comité Ejecutivo del BCE, dijo en una conferencia en Milán que el euro digital será resistente a la computación cuántica desde su inicio y que el banco central estudia una arquitectura que permita cambiar con frecuencia y facilidad sus algoritmos criptográficos, ante el riesgo de que los avances en inteligencia artificial hagan recurrentes las vulneraciones. Cipollone estimó que la legislación acordada esta semana por las instituciones de la UE tardará entre cuatro y seis meses en entrar en vigor, por la revisión jurídica y lingüística previa a su aprobación formal. El BCE prevé una fase piloto en septiembre de 2027 y el lanzamiento completo en 2029.",
+    "date": "2026-12-11",
+    "source": "Reuters (vía Euronext)",
+    "url": "https://live.euronext.com/en/financial-news/ecb-considers-cryptographic-agility-protect-digital-euro",
+    "country": "Unión Europea",
+    "lang": "en",
+    "tags": [
+      "CBDC",
+      "euro digital",
+      "BCE",
+      "ciberseguridad",
+      "banca"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
+    "id": "regla-capital-basilea-eeuu-excluye-criptoactivos-tokenizados-2026-12-11",
+    "title": "La nueva regla de capital de Basilea III en EE. UU. deja fuera el tratamiento de criptoactivos y activos tokenizados",
+    "summary": "Al finalizar el 10 de diciembre la reforma de los requerimientos de capital bancario de Basilea III, un texto de 1.728 páginas que entrará en vigor el 1 de enero de 2028, la OCC, la Reserva Federal y la FDIC consideraron fuera de su alcance la petición de varios comentaristas de definir el tratamiento de los criptoactivos, los activos tokenizados y otras operaciones con activos digitales. Según las estimaciones de los reguladores, la regla reduce un 5,4 % el capital ordinario de nivel 1 exigido a las filiales bancarias de las mayores entidades y cerca de un 8 % a los bancos más pequeños, y baja la ponderación de riesgo de las exposiciones corporativas del 100 % al 95 %. La cuestión del capital para exposiciones cripto sigue así pendiente.",
+    "date": "2026-12-11",
+    "source": "PYMNTS",
+    "url": "https://www.pymnts.com/blockchain/2026/new-basel-rules-leave-cryptos-capital-question-unanswered/",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "tags": [
+      "Basilea",
+      "capital bancario",
+      "regulación",
+      "tokenización",
+      "Fed",
+      "banca"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
+    "id": "sec-nigeria-registro-pleno-quidax-luno-blockchain-com-2026-12-11",
+    "title": "La SEC de Nigeria otorga registro pleno a sus primeras tres exchanges de activos digitales",
+    "summary": "La Comisión de Valores de Nigeria concedió registro completo como exchanges de activos digitales a Quidax, Luno FinTech Nigeria y BC Access (Nigeria), tras cumplir los requisitos de la Ley de Inversiones y Valores de 2025, que trata los activos virtuales y digitales como valores. Las tres formaban parte de las 11 entidades con aprobación de principio dentro de su programa acelerado de incubación regulatoria y seguirán bajo supervisión, reporte e inspección continuos. El regulador aclaró que las aprobaciones no avalan ningún activo ni prometen rendimientos y advirtió que operar sin registro es ilegal.",
+    "date": "2026-12-11",
+    "source": "Securities and Exchange Commission, Nigeria",
+    "url": "https://sec.gov.ng/for-investors/keep-track-of-circulars/sec-nigeria-grants-approvals-to-digital-asset-exchanges-and-other-virtual-asset-service-providers/",
+    "country": "Nigeria",
+    "lang": "en",
+    "tags": [
+      "exchanges",
+      "regulación",
+      "licencias",
+      "Nigeria"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
     "id": "goldman-retira-etf-bitcoin-premium-income-antes-lanzamiento-2026-12-11",
     "title": "Goldman Sachs retira su ETF de ingresos sobre bitcoin antes de lanzarlo",
     "summary": "Goldman Sachs presentó ante la SEC un formulario AW para retirar el registro de su Bitcoin Premium Income ETF, un fondo de gestión activa inscrito en abril de 2026 que iba a invertir en productos cotizados de bitcoin al contado y usar opciones cubiertas para generar ingresos mensuales. El banco no explicó el motivo. La retirada llega días después de que Goldman cerrara, el 2 de diciembre, la compra de NEOS Investments, gestora de ETF basados en opciones que incluye fondos cripto de ingresos.",
@@ -37,6 +116,46 @@
       "Coinbase",
       "staking",
       "SEC"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
+    "id": "figure-bonos-aaa-on-chain-titulizacion-wilmington-trust-2026-12-10",
+    "title": "Figure emite bonos con calificación AAA directamente en blockchain dentro de una titulización de 261 millones de dólares",
+    "summary": "Figure Technology Solutions anunció que el tramo sénior AAA de su titulización FIGRE Trust 2026-HE13, respaldada por líneas de crédito sobre el valor de viviendas y calificada por Moody's y Morningstar DBRS, se liquidó directamente en billeteras digitales sobre Provenance Blockchain, además de por la vía convencional de DTC. Los inversores pueden pasar de un formato a otro uno a uno y usar los bonos tokenizados como colateral. Wilmington Trust, de M&T Bank, actuó como fiduciario de la emisión y Cantor como colocador principal. Se trata de colocaciones privadas para inversores elegibles.",
+    "date": "2026-12-10",
+    "source": "Figure Technology Solutions (GlobeNewswire)",
+    "url": "https://www.globenewswire.com/news-release/2026/12/10/3419392/0/en/figure-issues-first-aaa-rated-bonds-on-chain-as-part-of-latest-securitization-establishing-path-toward-fully-tokenized-issuance.html",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "tags": [
+      "tokenización",
+      "bonos",
+      "titulización",
+      "banca",
+      "M&T Bank"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
+    "id": "amina-bank-fondos-mercado-monetario-tokenizados-clientes-2026-12-10",
+    "title": "El banco suizo AMINA ofrece a clientes elegibles fondos del mercado monetario tokenizados de gestoras externas",
+    "summary": "AMINA Bank, entidad con licencia bancaria y de intermediario de valores supervisada por FINMA, lanzó una plataforma de valores tokenizados que empieza con fondos del mercado monetario de gestoras independientes. Los clientes elegibles podrán acceder a instrumentos respaldados por bonos soberanos desde el mismo banco donde custodian activos digitales, operar en algunos casos fuera del horario tradicional, pignorarlos como garantía de préstamos con AMINA y, cuando el emisor lo permita, transferirlos a billeteras autocustodiadas autorizadas. El banco prevé ampliar la oferta a otras clases de activos.",
+    "date": "2026-12-10",
+    "source": "AMINA Bank",
+    "url": "https://aminagroup.com/press/amina-brings-tokenised-money-market-funds-from-leading-asset-managers-directly-to-eligible-clients/",
+    "country": "Suiza",
+    "lang": "en",
+    "tags": [
+      "tokenización",
+      "fondos del mercado monetario",
+      "custodia",
+      "banca",
+      "FINMA"
     ]
   },
   {
