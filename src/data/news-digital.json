@@ -2,6 +2,132 @@
   {
     "category": "activos-digitales",
     "type": "noticia",
+    "banks": [
+      "Banco Popular de China"
+    ],
+    "id": "iso-13133-estandar-billeteras-hardware-cbdc-2026-12-12",
+    "title": "ISO publica la primera norma internacional para billeteras de hardware de monedas digitales de banco central",
+    "summary": "El Banco Popular de China informó que la Organización Internacional de Normalización publicó la ISO 13133:2026, un modelo de referencia de seguridad para billeteras físicas de moneda digital fiduciaria que define su clasificación, arquitectura y requisitos de seguridad. Participaron expertos de más de 20 países y la norma servirá de guía a bancos centrales, operadores y empresas que diseñen estos dispositivos, útiles incluso para pagos sin conexión o durante cortes de energía.",
+    "date": "2026-12-12",
+    "source": "Xinhua",
+    "url": "https://english.news.cn/20261212/9838405a866e40ddb1265ac892eda703/c.html",
+    "country": "China / Internacional",
+    "lang": "en",
+    "tags": [
+      "CBDC",
+      "estándares",
+      "seguridad",
+      "banca central",
+      "banca"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [
+      "Citi"
+    ],
+    "id": "citi-depositos-stablecoins-base-coinbase-2026-12-12",
+    "title": "Citi habría activado depósitos en stablecoins sobre la red Base, según el responsable de Base en Coinbase",
+    "summary": "Jesse Pollak, director de la red Base de Coinbase, afirmó el 12 de diciembre que Citi lanzó depósitos en stablecoins a través de la plataforma para desarrolladores de Coinbase. La documentación de Coinbase describe cuentas bancarias virtuales en Citi que convierten los dólares recibidos en USDC y pueden enviarlos a Base. Ni Citi ni Coinbase han publicado un anuncio formal del lanzamiento; la alianza entre ambas se había dado a conocer en septiembre.",
+    "date": "2026-12-12",
+    "source": "OnchainBeat",
+    "url": "https://onchainbeat.com/news/2026/12/citi-has-launched-stablecoin-deposits-on-base-says-base-head-jesse-pollak/",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "tags": [
+      "stablecoins",
+      "USDC",
+      "depósitos",
+      "banca"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
+    "id": "cftc-selig-desarrolladores-software-sin-registro-intermediarios-2026-12-12",
+    "title": "El presidente de la CFTC afirma que no exigirá a los desarrolladores de software registrarse como intermediarios",
+    "summary": "Michael Selig, presidente de la Comisión de Comercio de Futuros de Materias Primas de EE. UU., dijo que la agencia no pretende perseguir a los desarrolladores de software ni obligarlos a registrarse como intermediarios, y que las reglas deben distinguir entre quienes operan plataformas de negociación y quienes solo aportan servicios técnicos. La postura se suma a los planes de crear un marco de exención para desarrolladores de blockchain.",
+    "date": "2026-12-12",
+    "source": "TokenPost",
+    "url": "https://www.tokenpost.com/news/regulation/73850",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "tags": [
+      "CFTC",
+      "regulación",
+      "DeFi",
+      "desarrolladores"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [
+      "Fidelity",
+      "BlackRock"
+    ],
+    "id": "etf-bitcoin-entradas-semanales-fin-racha-salidas-2026-12-12",
+    "title": "Los ETF de bitcoin al contado en EE. UU. cortan seis semanas de salidas con entradas netas de unos USD 571 millones",
+    "summary": "Según el análisis de The Block con datos de SoSoValue, los ETF de bitcoin al contado registraron entradas netas de USD 570,9 millones en la semana, su primera semana positiva desde finales de octubre, tras seis semanas de salidas que sumaron USD 7.780 millones. El FBTC de Fidelity captó unos USD 606,1 millones, mientras los ETF de ether al contado acumularon su undécima semana consecutiva de salidas.",
+    "date": "2026-12-12",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "tags": [
+      "ETF",
+      "bitcoin",
+      "mercados"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [
+      "Itaú",
+      "Bradesco",
+      "BTG Pactual"
+    ],
+    "id": "banco-central-brasil-listas-psav-autorizacion-cripto-2026-12-12",
+    "title": "El Banco Central de Brasil publica las listas de empresas cripto que piden autorización y de instituciones habilitadas",
+    "summary": "El Banco Central de Brasil publicó una página con dos listas: 120 proveedores de activos virtuales que declararon operar en el país y solicitaron autorización, entre ellos Mercado Bitcoin, Coinbase y OKX, y 25 instituciones ya autorizadas que pueden prestar estos servicios, como Itaú, Bradesco y BTG Pactual. El regulador aclaró que figurar en la primera lista no equivale a estar autorizado y que quien vea su solicitud rechazada tendrá 30 días para cesar operaciones.",
+    "date": "2026-12-12",
+    "source": "Let's Money",
+    "url": "https://www.letsmoney.com.br/banco-central/bc-lista-empresas-cripto-pedido-autorizacao/",
+    "country": "Brasil",
+    "lang": "es",
+    "tags": [
+      "regulación",
+      "banca central",
+      "proveedores de activos virtuales",
+      "banca"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [
+      "Bradesco"
+    ],
+    "id": "bradesco-abre-negociacion-cripto-todos-clientes-minoristas-2026-12-11",
+    "title": "Bradesco abre la negociación de criptomonedas a todos sus clientes minoristas en Brasil",
+    "summary": "Bradesco habilitó para toda su base de clientes minoristas la compraventa de criptomonedas como bitcoin, ether, solana y XRP desde la pestaña cripto de su aplicación, con una comisión de corretaje de 1,19 %. El servicio estaba disponible desde febrero para unos 5.000 clientes seleccionados; el banco vinculó la ampliación al proceso de auditoría entregado al Banco Central.",
+    "date": "2026-12-11",
+    "source": "Exame",
+    "url": "https://exame.com/future-of-money/bradesco-libera-negociacao-de-criptomoedas-para-o-varejo/",
+    "country": "Brasil",
+    "lang": "es",
+    "tags": [
+      "banca minorista",
+      "criptomonedas",
+      "banca"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
     "banks": [],
     "id": "brasil-relator-pl-4308-stablecoins-categoria-propia-banco-central-2026-12-11",
     "title": "Brasil: el relator del PL 4.308/2024 propone sacar las stablecoins de la definición de activo virtual y ponerlas bajo supervisión del Banco Central",
