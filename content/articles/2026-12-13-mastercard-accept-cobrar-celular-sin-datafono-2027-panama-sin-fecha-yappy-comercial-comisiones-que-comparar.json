@@ -1,0 +1,51 @@
+{
+  "id": "mastercard-accept-cobrar-celular-sin-datafono-2027-panama-sin-fecha-yappy-comercial-comisiones-que-comparar-2026-12-13",
+  "section": "pagos",
+  "type": "analisis",
+  "title": "Mastercard Accept promete convertir la app del banco en un cobrador sin datáfono: arranca en 2027 por Costa Rica y Guatemala y en Panamá aún no tiene fecha, banco ni tarifa; cómo funcionaría, qué cuesta hoy cobrar con Yappy o con un datáfono y qué comparar antes de cambiar",
+  "date": "2026-12-13",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "Nexo – Mastercard Accept: cobrar sin POS arranca en 2027; Panamá, sin fecha",
+      "url": "https://nexo.la/mastercard-accept-cobrar-celular-panama/",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "Infobae – Cómo cobrar con el celular sin datáfono: qué es Mastercard Accept y cómo funcionará en América Latina",
+      "url": "https://www.infobae.com/tecno/2026/12/03/como-cobrar-con-el-celular-sin-datafono-que-es-mastercard-accept-y-como-funcionara-en-america-latina/",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "Yappy – ¿Cuánto cuesta cobrar por Yappy Comercial?",
+      "url": "https://www.yappy.com.pa/faq-items/cuanto-cuesta-cobrar-por-yappy-comercial/",
+      "date": "2022-03-03"
+    }
+  ],
+  "body": [
+    "La tutora que cobra por clases particulares, el técnico que repara aires acondicionados a domicilio o quien vende ropa por Instagram tienen un problema común: muchos clientes quieren pagar con tarjeta, pero instalar un datáfono o afiliarse como comercio no siempre compensa para quien vende de vez en cuando. Mastercard presentó una propuesta para ese hueco, Mastercard Accept, y el medio panameño Nexo le preguntó cuándo llegará al país. La respuesta corta: todavía no hay fecha.",
+    "## Qué es Mastercard Accept",
+    "Según Infobae, que conversó con Guida Sousa, vicepresidenta ejecutiva de Core Payments de Mastercard para América Latina y el Caribe, Accept es una función que se activa dentro de la aplicación del banco de quien vende. La tarjeta que debe ser elegible es la de quien cobra: una tarjeta de débito o prepago de una entidad participante. El vendedor abre su app, elige recibir un pago y escribe el monto. El comprador puede acercar su tarjeta o su celular al teléfono del vendedor, escanear un código QR en la pantalla o, si no tiene la tecnología, pagar mediante un enlace de pago. El dinero entra a la cuenta que el vendedor ya usa, sin abrir otra cuenta ni descargar otra aplicación.",
+    "Mastercard incluyó a América Latina entre las regiones prioritarias. Entre los socios mencionados están BAC Latam, Davivienda, Banco de Costa Rica, Banco Nacional de Costa Rica, Banco Industrial, G&T Continental y Getnet, según Infobae. La propia vocera aclaró que figurar como socio no significa que la función ya esté disponible, y que aún no hay detalles de fechas por país, comisiones, límites por operación ni plazos de acreditación.",
+    "## ¿Y Panamá?",
+    "Nexo informó el 11 de diciembre que Mastercard le respondió que el despliegue en América Latina será progresivo durante 2027 y comenzará en Costa Rica y Guatemala en el primer semestre. Panamá «forma parte de los mercados contemplados», pero sin fecha: depende de cuándo estén listos los bancos. Tampoco hay banco local confirmado. BAC y Davivienda, socios en la región, operan en Panamá, pero ninguno ha anunciado fecha. Sobre el costo, Mastercard dijo que a quien paga no le cuesta nada adicional y que la tarifa para quien cobra la fijará cada banco; asegura que será menor que la de los métodos tradicionales, pero no dio cifra.",
+    "Nexo cita además un dato de un estudio de la propia Mastercard: el 62 % de los panameños termina pagando en efectivo cada mes porque el negocio no acepta pagos digitales. Es una cifra de la empresa interesada, pero ilustra el espacio que intentan ocupar.",
+    "## Lo que cuesta hoy cobrar en Panamá",
+    "Para decidir si Accept conviene cuando llegue, hay que compararlo con lo que ya existe:",
+    "- **Yappy Comercial:** según el sitio de Yappy, cobra una comisión de 1 % más ITBMS por cada pago recibido, con un mínimo de $0.02, descontada en un solo débito diario. Con el ITBMS de 7 %, equivale a 1.07 % por venta. El cliente que paga no asume esa comisión.",
+    "- **Yappy personal:** de acuerdo con Nexo, no cobra comisión a quien recibe hasta que supera 50 cobros y $10,000 al mes durante dos meses seguidos; a partir de ahí paga 1 % más ITBMS, como un comercio. La limitación es que el cliente debe tener cuenta en uno de los bancos conectados a la app.",
+    "- **Datáfono tradicional:** Nexo reporta que el de Banco General cobra entre 1 % y 3 % según la tarjeta, más el alquiler del equipo. Alternativas como HIT, la app de BAC Panamá que convierte el celular en datáfono, piden contrato de afiliación, cuenta en el banco y documentos del negocio.",
+    "La ventaja potencial de Accept es que permitiría cobrar a clientes con tarjeta de cualquier banco, sin equipo adicional. La incógnita, como resume Nexo, es la tarifa: ese dato decidirá si conviene frente al 1.07 % de Yappy o al datáfono.",
+    "## Qué revisar antes de cambiar su forma de cobrar",
+    "Cuando Accept u otra solución similar llegue a Panamá, haga estas preguntas a su banco:",
+    "- **Costo total:** comisión por venta, cargos fijos mensuales, costo por contracargos y cualquier ITBMS adicional.",
+    "- **Tiempo de acreditación:** ¿el dinero está disponible al instante, al día siguiente o en varios días? Para un negocio pequeño, la liquidez importa tanto como la comisión.",
+    "- **Límites:** montos máximos por operación, por día o por mes, y qué pasa si los supera.",
+    "- **Reclamos y devoluciones:** cómo se gestiona una devolución o un cargo que el cliente desconoce, y quién asume la pérdida en caso de fraude.",
+    "- **Registro de ventas:** si la app entrega un reporte útil para su contabilidad y sus impuestos.",
+    "## Recomendaciones de seguridad",
+    "Cobrar con el celular es cómodo, pero también atrae estafas. Nunca comparta su PIN, contraseña ni códigos de verificación (OTP) para «activar» un servicio de cobro: ningún banco ni red de tarjetas los pide por llamada, mensaje o redes sociales. Active la función solo desde la app oficial de su banco, desconfíe de enlaces que lleguen por WhatsApp y verifique en su cuenta que el pago entró antes de entregar la mercancía; una captura de pantalla no es prueba de pago.",
+    "La competencia por el cobro digital de los pequeños vendedores está llegando a la región. Para quien vende, la mejor estrategia es comparar con números en la mano y no cambiar por el anuncio, sino por las condiciones reales."
+  ]
+}

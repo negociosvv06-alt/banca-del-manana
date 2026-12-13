@@ -1,0 +1,58 @@
+{
+  "id": "ia-ayuda-pedir-tarjeta-credito-no-decide-clearscore-lloyds-xp-expert-ai-itau-renegociar-deudas-emirates-nbd-panama-2026-12-13",
+  "section": "fintech",
+  "type": "analisis",
+  "title": "La IA ya le ayuda a pedir una tarjeta de crédito, armar su primera inversión o renegociar una deuda, pero no decide por usted: lo que muestran ClearScore y Lloyds en el Reino Unido, XP e Itaú en Brasil y Emirates NBD en el Golfo, y qué preguntar en Panamá",
+  "date": "2026-12-13",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "FF News (incluye comunicado de ClearScore) – ClearScore and Lloyds Banking Group Launch UK's First AI-Driven Credit Card Application Journey",
+      "url": "https://ffnews.com/news/clearscore-becomes-first-uk-credit-broker-to-enable-regulated-credit-broking-thr-59288071",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "Disrupts – ClearScore and Lloyds complete UK's first agentic credit-broking journey",
+      "url": "https://disrupts.disruptsmedia.com/fintech/clearscore-and-lloyds-complete-uks-first-agentic-credit-broking-journey",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "O Globo – XP lança 'ChatGPT dos investimentos' para clientes que não têm assessoria humana",
+      "url": "https://oglobo.globo.com/economia/noticia/2026/12/11/xp-lanca-chatgpt-dos-investimentos-para-clientes-que-nao-tem-assessoria-humana.ghtml",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "Estadão – Itaú adota IA para renegociar dívidas e ampliar recuperação de crédito",
+      "url": "https://www.estadao.com.br/economia/negocios/itau-adota-ia-para-renegociar-dividas-e-ampliar-recuperacao-de-credito/",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "Arabian Fintech – Emirates NBD accelerates AI-native software engineering with Anthropic",
+      "url": "https://www.arabianfintech.com/emirates-nbd-accelerates-ai-native-software-engineering-anthropic/",
+      "date": "2026-12-12"
+    }
+  ],
+  "body": [
+    "Durante años, el «chatbot» del banco servía para consultar un saldo o para mandarlo a otra página. Esta semana se acumularon anuncios que muestran un cambio de fondo: la inteligencia artificial empieza a acompañar al cliente hasta el momento de solicitar un crédito, armar una inversión o renegociar una deuda. La buena noticia es que, en los casos más cuidadosos, la última palabra sigue en manos de una persona o de los sistemas de evaluación de siempre. La pregunta para el cliente es cómo distinguir una cosa de la otra.",
+    "## Reino Unido: una tarjeta de crédito solicitada desde una conversación",
+    "ClearScore, una plataforma británica de reportes de crédito y comparación de productos financieros, anunció el 1 de diciembre que su asistente de IA, Caisey, completó las primeras solicitudes reales de tarjetas de crédito de Lloyds Banking Group, en una prueba privada. Según el comunicado recogido por FF News, es la primera vez en el Reino Unido que un usuario pasa de conversar sobre sus finanzas con una IA a encontrar un producto para el que es elegible y empezar la solicitud formal, todo en la misma conversación. El medio Disrupts informó el 12 de diciembre que el despliegue a usuarios elegibles será gradual entre diciembre de 2026 y enero de 2027.",
+    "Lo más interesante no es lo que la IA hace, sino lo que no puede hacer. El sistema se apoya en un protocolo abierto que la empresa llama ACBP (Protocolo de Intermediación de Crédito con Agentes). Según ClearScore, la IA no toma decisiones de crédito ni de elegibilidad: esas siguen en los sistemas de calificación y aprobación del prestamista. Además, cada conversación genera un expediente que se puede reproducir, con los datos entregados, los avisos legales mostrados, los consentimientos del cliente y sus decisiones, y el proceso no avanza si no se cumplen los controles regulatorios. ClearScore afirma que mantuvo informada a la FCA, el supervisor británico, durante el desarrollo.",
+    "«El reto no es simplemente lograr que una IA presente opciones de crédito; es crear la infraestructura que le permita participar en un proceso regulado sin saltarse las protecciones del mercado de crédito», explicó Mark Reid, arquitecto jefe de ClearScore.",
+    "## Brasil: un asesor de inversiones con IA y una renegociación de deudas por chat",
+    "En Brasil, la casa de inversiones XP presentó el jueves 10 de diciembre Expert AI, un asistente para clientes del segmento digital que no tienen un asesor humano exclusivo. Según O Globo, puede orientar al cliente para hacer su primera inversión, analizar carteras y simular opciones de crédito, por texto o por voz. Entró en prueba para 50,000 clientes hace dos semanas y la meta es llegar a 2 millones. La empresa combina modelos de OpenAI, de Anthropic y de código abierto.",
+    "El mismo reportaje describe la versión para empleados: cruza datos de Open Finance, avisa al asesor cuando un cliente tiene inversiones por vencer en un banco competidor y sugiere automáticamente el producto de la casa más adecuado a su perfil. Es un detalle que conviene no pasar por alto: una IA de este tipo también es una herramienta comercial.",
+    "Itaú, por su parte, anunció el 11 de diciembre, según Estadão, que su copiloto de IA generativa ia.i permitirá a clientes con deudas de 15 días o más de atraso consultar la composición de lo que deben, los intereses, los contratos y el período de atraso, comparar alternativas elegibles y cerrar la renegociación en la misma conversación. La función se ampliará de forma gradual.",
+    "## La IA que el cliente no ve",
+    "No toda la IA bancaria es un asistente. Emirates NBD, uno de los grandes grupos bancarios de Oriente Medio, anunció el 12 de diciembre una colaboración con Anthropic para integrar los modelos Claude y la herramienta Claude Code en todo su ciclo de desarrollo de software. Según el banco, su plataforma interna ya la usan más de 2,500 ingenieros en más de 200 equipos, con cerca de 95 % de uso diario, y le permite entregar software hasta tres veces más rápido. Para el cliente, eso puede traducirse en nuevas funciones antes; para el supervisor, en más preguntas sobre cómo se prueba ese código.",
+    "## Qué significa para usted en Panamá",
+    "Ninguno de estos servicios opera hoy en Panamá, pero el modelo llegará tarde o temprano a la región. Estas son las preguntas que conviene hacer cuando un banco o una plataforma le ofrezca un asistente que «le ayuda» con crédito, inversiones o deudas:",
+    "- **¿Quién decide?** Pregunte si la IA solo le orienta o si interviene en la aprobación. Lo deseable es lo que describe ClearScore: la aprobación queda en los sistemas y políticas de crédito del banco, no en la conversación.",
+    "- **¿Qué queda registrado?** Pida que la conversación, los avisos y lo que usted aceptó queden guardados y que pueda obtener una copia. Si después hay un reclamo, ese expediente es su prueba.",
+    "- **¿A quién recomienda?** Si el asistente sugiere un producto, pregunte si compara opciones de otras entidades o solo las de la casa. La versión de XP para empleados muestra que la IA también puede usarse para vender.",
+    "- **¿Entiende lo que firma?** En una renegociación, antes de aceptar revise la tasa, el plazo, el total a pagar y cualquier cargo. Que el proceso sea rápido no lo hace más barato.",
+    "- **¿Puede hablar con una persona?** Exija siempre una vía humana para dudas o reclamos.",
+    "Y una regla que no cambia: ningún asistente legítimo necesita su contraseña, su PIN ni los códigos de verificación (OTP) que le llegan al celular. Si se los piden, desconfíe.",
+    "La tendencia de esta semana es clara: la IA ya no solo responde preguntas, también acompaña decisiones. El estándar que conviene exigir es el mismo para cualquier banco: que la máquina facilite el camino, pero que las reglas, los registros y la decisión final sigan siendo verificables."
+  ]
+}
