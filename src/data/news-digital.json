@@ -1,5 +1,127 @@
 [
   {
+    "id": "cuba-ley-inversion-extranjera-activos-virtuales-aporte-capital-2026-12-14",
+    "title": "Cuba llevará a la Asamblea una ley de inversión extranjera que admite activos virtuales como aporte de capital",
+    "summary": "Tras cerrar la consulta popular, el proyecto de nueva Ley de la Inversión Extranjera será tratado en las sesiones de la Asamblea Nacional que inician el 17 de diciembre. Su artículo 33 incluye los activos virtuales entre las formas de aporte para constituir empresas con capital extranjero, mientras el Banco Central de Cuba mantendría el control sobre las operaciones empresariales con criptoactivos.",
+    "date": "2026-12-14",
+    "source": "CriptoNoticias",
+    "url": "https://www.criptonoticias.com/regulacion/cuba-debatira-ley-atraer-inversiones-criptomonedas/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Cuba",
+    "lang": "es",
+    "banks": [
+      "Banco Central de Cuba"
+    ],
+    "tags": [
+      "regulación",
+      "inversión extranjera",
+      "banco central",
+      "América Latina"
+    ]
+  },
+  {
+    "id": "corea-fiu-aprueba-primer-corretaje-otc-activos-digitales-kdac-2026-12-14",
+    "title": "Corea del Sur aprueba por primera vez un servicio de corretaje OTC de activos digitales para el custodio KDAC",
+    "summary": "La Unidad de Inteligencia Financiera, adscrita a la FSC, aceptó la modificación del registro de Korea Digital Asset Custody para añadir corretaje a sus clientes de custodia, mediante una mesa OTC y un tablero de ofertas. La empresa y su personal no podrán actuar como contraparte de las operaciones que intermedien ni compartir información de órdenes.",
+    "date": "2026-12-14",
+    "source": "Digital Asset (digitalasset.works)",
+    "url": "https://www.digitalasset.works/news/articleView.html?idxno=44963",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Corea del Sur",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "regulación",
+      "custodia",
+      "corretaje",
+      "supervisión"
+    ]
+  },
+  {
+    "id": "corea-expertos-piden-aprobar-ley-basica-activos-digitales-tope-propiedad-2026-12-14",
+    "title": "Expertos surcoreanos piden acelerar la Ley Básica de Activos Digitales, frenada por el tope de propiedad en exchanges",
+    "summary": "En un foro de emergencia en la Asamblea Nacional de Seúl, investigadores, académicos y la asociación de exchanges DAXA advirtieron que el debate sobre el límite del 20 % a la participación accionaria en plataformas cripto retrasa la ley. La propuesta también exige que los bancos tengan en conjunto la mayoría de los emisores de stablecoins.",
+    "date": "2026-12-14",
+    "source": "crypto.news",
+    "url": "https://crypto.news/south-korea-digital-asset-law-crypto-exchange-ownership-cap/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Corea del Sur",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "regulación",
+      "stablecoins",
+      "exchanges",
+      "banca"
+    ]
+  },
+  {
+    "id": "japon-41-bancos-tokens-deposito-liquidacion-interbancaria-enero-2027-2026-12-13",
+    "title": "41 bancos japoneses llevarán a operación real en enero de 2027 la liquidación interbancaria con tokens de depósito",
+    "summary": "El piloto, liderado por DCP, GMO Aozora Net Bank y ABeam Consulting, permitirá que cada banco abra una cuenta de tokens en el banco coordinador para procesar remesas y liquidaciones interbancarias íntegramente en tokens. Se espera además que el Gobierno de Japón presente en enero una hoja de ruta para impulsar los tokens de depósito.",
+    "date": "2026-12-13",
+    "source": "DigitalToday (con base en Nikkei)",
+    "url": "https://www.digitaltoday.co.kr/en/view/138586/japan-banks-41-test-deposit-tokens-interbank-settlements-from-jan-2027",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Japón",
+    "lang": "en",
+    "banks": [
+      "GMO Aozora Net Bank"
+    ],
+    "tags": [
+      "banca",
+      "tokens de depósito",
+      "tokenización",
+      "pagos"
+    ]
+  },
+  {
+    "id": "n3xt-banco-blockchain-reserva-total-coindesk-2026-12-13",
+    "title": "N3XT, banco de Wyoming basado en blockchain, defiende un modelo de reserva total ante el riesgo de corridas aceleradas por IA",
+    "summary": "Sus fundadores, Scott Shay y Jeffrey Wallis, explicaron a CoinDesk que el banco no otorga préstamos, respalda cada dólar depositado con efectivo o letras del Tesoro de corto plazo y liquida pagos las 24 horas en blockchain. Sostienen que agentes de IA podrían acelerar retiros y presionar a la banca de reserva fraccionaria.",
+    "date": "2026-12-13",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [
+      "N3XT"
+    ],
+    "tags": [
+      "banca",
+      "depósitos",
+      "pagos",
+      "tokenización"
+    ]
+  },
+  {
+    "id": "fed-waller-tokenizacion-requiere-confianza-cbdc-2026-12-12",
+    "title": "Waller (Fed): los activos tokenizados no escapan a la necesidad de confianza y la mayoría de países se alejó de las CBDC",
+    "summary": "En el Transatlantic Forum on GeoEconomics del Atlantic Council, el gobernador de la Reserva Federal afirmó que, al llegar a las finanzas tradicionales, la tokenización exige confianza en el marco legal, en la tecnología y en las contrapartes. Sobre las monedas digitales de banco central, dijo que casi todos los países que las exploraban han retrocedido, salvo el BCE.",
+    "date": "2026-12-12",
+    "source": "Fueled Crypto",
+    "url": "https://www.fueledcrypto.com/news/2026-12-12-fed-waller-tokenized-assets-need-trust-cbdc-interest-faded",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [
+      "Reserva Federal"
+    ],
+    "tags": [
+      "banca",
+      "tokenización",
+      "CBDC",
+      "banco central"
+    ]
+  },
+  {
     "category": "activos-digitales",
     "type": "noticia",
     "banks": [
