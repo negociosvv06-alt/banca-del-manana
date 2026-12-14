@@ -1,23 +1,43 @@
 {
- "lastRun": "2026-12-13T13:09:52.214Z",
+ "lastRun": "2026-12-14T13:04:18.691Z",
  "sources": {
   "fed": {
    "ok": true,
-   "fetchedAt": "2026-12-13T13:09:52.214Z",
+   "fetchedAt": "2026-12-14T13:04:18.691Z",
    "count": 12
   },
   "ecb": {
    "ok": true,
-   "fetchedAt": "2026-12-13T13:09:52.214Z",
+   "fetchedAt": "2026-12-14T13:04:18.691Z",
    "count": 12
   },
   "bis": {
    "ok": true,
-   "fetchedAt": "2026-12-13T13:09:52.214Z",
+   "fetchedAt": "2026-12-14T13:04:18.691Z",
    "count": 5
   }
  },
  "items": [
+  {
+   "id": "bloomberg-g7-alzas-bce-boe-boj-2026-12",
+   "title": "El BCE, el Banco de Inglaterra y el Banco de Japón cerrarían 2026 con nuevas alzas de tasas, completando el giro restrictivo del G7",
+   "summary": "Según un adelanto de Bloomberg publicado el 13 de diciembre, el BCE y el Banco de Inglaterra decidirían el jueves y el Banco de Japón el viernes, y en los tres casos se esperan subidas, después de que la Fed y el Banco de Canadá elevaran sus tasas la semana pasada. El objetivo común es contener la inflación impulsada por la energía tras el conflicto en Oriente Medio; Bloomberg Economics considera muy reñida la decisión del Banco de Inglaterra. La semana incluye unas dos docenas de decisiones de bancos centrales en todo el mundo.",
+   "date": "2026-12-13",
+   "source": "The Edge Malaysia (Bloomberg)",
+   "url": "https://theedgemalaysia.com/node/829506",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Internacional",
+   "lang": "es",
+   "banks": [],
+   "tags": [
+    "BCE",
+    "Banco de Inglaterra",
+    "Banco de Japón",
+    "tasas de interés"
+   ],
+   "manual": true
+  },
   {
    "id": "fed-lbWVudDIwMjYxMjExYS5odG0",
    "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",

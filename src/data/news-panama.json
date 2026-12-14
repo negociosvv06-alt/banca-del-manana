@@ -1,5 +1,42 @@
 [
   {
+    "id": "economiapanama-seguro-depositos-2026-12",
+    "title": "Análisis: el dilema del seguro de depósitos y qué camino podría tomar Panamá",
+    "summary": "Economía Panamá retoma el debate sobre la protección de los ahorros tras la quiebra del banco Ueno en Paraguay. El análisis repasa estudios del FMI y el Banco Mundial según los cuales los fondos de garantía reducen el riesgo de corridas y pueden abaratar la captación, y cita el caso del FGC de Brasil, que ayudó a la competencia de los bancos medianos. También advierte del riesgo moral si la supervisión es débil y plantea la disyuntiva para Panamá, que no tiene seguro de depósitos: proteger al pequeño ahorrador sin restar competitividad al centro financiero internacional.",
+    "date": "2026-12-13",
+    "source": "Economía Panamá",
+    "url": "https://economiapanama.com/panama-seguro-depositos-centros-financieros/",
+    "category": "sistema",
+    "type": "analisis",
+    "country": "Panamá",
+    "lang": "es",
+    "banks": [],
+    "tags": [
+      "seguro de depósitos",
+      "estabilidad financiera",
+      "centro bancario"
+    ]
+  },
+  {
+    "id": "leap-financial-kyc360-uaf-2026-12",
+    "title": "Leap Financial propone a la UAF una plataforma obligatoria de verificación de identidad para la banca, financiada con USD 5 millones del sector",
+    "summary": "Según Reporte de la Economía, la tecnológica estadounidense Leap Financial presentó a la Unidad de Análisis Financiero (UAF) la iniciativa KYC360: una plataforma común y de uso obligatorio para bancos y otros sujetos regulados, con inteligencia artificial, biometría y controles de identidad para prevenir el blanqueo de capitales, el financiamiento del terrorismo, el fraude y la evasión de sanciones. La implementación inicial costaría USD 5 millones aportados por la banca. La propuesta, enviada por carta del 7 de octubre, se apoya en la orden ejecutiva estadounidense 14406 sobre integridad del sistema financiero; por ahora es solo una propuesta y no una decisión de la UAF.",
+    "date": "2026-12-13",
+    "source": "Reporte de la Economía",
+    "url": "https://reportedelaeconomia.com/panama/firma-estadounidense-propone-a-panama-una-plataforma-bancaria-obligatoria-de-us5-millones-para-combatir-el-lavado-de-dinero/",
+    "category": "regulacion",
+    "type": "noticia",
+    "country": "Panamá",
+    "lang": "es",
+    "banks": [],
+    "tags": [
+      "UAF",
+      "prevención de blanqueo",
+      "KYC",
+      "biometría"
+    ]
+  },
+  {
     "id": "snip-abp-boyd-solidez-crecimiento-2026-12",
     "title": "Presidente de la Asociación Bancaria: el reto de la banca panameña en 2027 es convertir su solidez en crecimiento",
     "summary": "En una columna de opinión, Ernesto Boyd Garcia de Paredes, presidente de MetroBank y de la junta directiva de la Asociación Bancaria de Panamá, recuerda que a septiembre de 2026 los activos del Centro Bancario Internacional sumaban USD 171,816 millones y los nuevos créditos del sistema nacional USD 21,413 millones (+8.2 %). Plantea tres prioridades para 2027: dirigir más financiamiento a sectores productivos, avanzar en digitalización, interoperabilidad y nuevos medios de pago, y crecer sin descuidar la gestión de riesgos, el capital, la liquidez y la prevención del fraude digital.",
