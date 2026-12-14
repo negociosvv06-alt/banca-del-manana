@@ -1,0 +1,66 @@
+{
+  "id": "peru-tapp-piloto-23-diciembre-banco-central-alias-billeteras-mexico-spei-cuatro-pasos-interoperabilidad-yappy-ach-xpress-panama-2026-12-14",
+  "section": "pagos",
+  "type": "analisis",
+  "title": "Perú arranca el 23 de diciembre el piloto de Tapp, la plataforma de su banco central para pagar desde cualquier billetera con un solo alias, y México exige desde hoy que una transferencia tome como máximo cuatro pasos y muestre a quién le paga: qué es la interoperabilidad, qué gana el usuario y qué mirar en Panamá con Yappy y ACH Xpress",
+  "date": "2026-12-14",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "Bloomberg Línea – Perú prepara un cambio en su sistema de pagos digitales que desafía el dominio de Yape",
+      "url": "https://www.bloomberglinea.com/latinoamerica/peru/peru-prepara-un-cambio-en-su-sistema-de-pagos-digitales-que-desafia-el-dominio-de-yape/",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "El Comercio (Perú) – Piloto oficial de Tapp, la plataforma de pagos del BCR, inicia el 23 de diciembre: así funcionará",
+      "url": "https://elcomercio.pe/economia/peru/bcr-piloto-oficial-de-tapp-inicia-el-23-de-diciembre-como-funcionara-y-que-debe-tener-en-cuenta-el-futuro-usuario-noticia/",
+      "date": "2026-11-04"
+    },
+    {
+      "name": "Milenio – Entran en vigor cambios del SPEI el 14 de diciembre: hasta 4 pasos, verificación y envío con celular",
+      "url": "https://www.milenio.com/negocios/cambios-spei-banxico-14-de-diciembre-cuatro-pasos-numero-celular",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "Expansión – Vence plazo para que bancos faciliten el uso de CoDi en sus apps",
+      "url": "https://expansion.mx/economia/2026/12/12/vence-plazo-para-que-bancos-faciliten-el-uso-de-codi-en-sus-apps",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "Telered – ACH Xpress: envía y recibe dinero de forma inmediata",
+      "url": "https://www.telered.com.pa/achxpress/",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "Yappy – Yappy Comercial (comisión de 1 % + ITBMS)",
+      "url": "https://www.yappy.com.pa/comercial/",
+      "date": "2026-12-14"
+    }
+  ],
+  "body": [
+    "Dos países de la región dan esta semana un paso en la misma dirección: que pagar o transferir desde el celular no dependa de tener cuenta en el mismo banco o en la misma billetera que la otra persona. A eso se le llama interoperabilidad, y es una de las discusiones más importantes del mundo de los pagos en América Latina.",
+    "## Perú: una plataforma del banco central para todas las billeteras",
+    "En Perú, casi todo el mundo conoce Yape, la billetera creada por el Banco de Crédito del Perú. Según Bloomberg Línea, Yape concentró el año pasado más del 80 % de los pagos inmediatos hechos con número de celular o código QR, y el auge de Yape y de su rival Plin contribuyó a que los pagos electrónicos crecieran 2,200 % en cinco años. Aun así, cerca de un tercio de la población todavía no tiene cuenta bancaria ni billetera digital, según el banco central.",
+    "El Banco Central de Reserva del Perú quiere ampliar ese alcance con Tapp, una infraestructura común sobre la que puedan operar bancos, billeteras y fintech, basada en la tecnología detrás de la Interfaz Unificada de Pagos (UPI) de la India. Según explicó Niubiz a El Comercio, el piloto oficial comienza el 23 de diciembre, con unas ocho entidades si completan su certificación, y el primer trimestre de 2027 sería de estabilización. Bloomberg Línea reporta que 19 empresas buscan certificarse para conectarse.",
+    "¿Cómo funcionará para el usuario? Según la descripción de Niubiz:",
+    "- Desde una aplicación participante, el usuario registra su línea móvil y recibe un alias, el «Tapp ID», asociado a su número de celular.",
+    "- Puede vincular hasta siete cuentas de distintos bancos o entidades, con autenticación de doble factor, y elegir una cuenta principal.",
+    "- Crea un PIN para autorizar sus operaciones; las aplicaciones no podrán guardar datos de tarjeta ni esa clave.",
+    "- Podrá enviar dinero a personas, pagar con QR en comercios y, después, en comercio electrónico. Los comercios podrán enviar solicitudes de cobro que el cliente autoriza en su billetera, algo que no se permitirá entre personas por seguridad.",
+    "Los límites anunciados son de 1,000 soles por transferencia entre personas, 500 para comercios no verificados y 5,000 para comercios verificados. No todos lo verán de inmediato: el alcance dependerá de qué bancos y billeteras se conecten.",
+    "No todos son optimistas. Un analista de Santander citado por Bloomberg Línea recordó que iniciativas similares en México no han despegado porque bancos y usuarios necesitan incentivos para adoptarlas.",
+    "## México: menos pasos y una pantalla para verificar",
+    "Precisamente en México, desde este lunes 14 de diciembre entran en funcionamiento las reglas que el Banco de México publicó en junio para homologar las aplicaciones de los participantes del SPEI, su sistema de transferencias. Según Milenio, las transferencias deberán hacerse en un máximo de cuatro pasos, con una pantalla de verificación que muestre el monto, el nombre del beneficiario, la institución que recibe y la cuenta de origen; además, se habilita el envío con número de celular. Expansión agrega que la opción de transferir debe estar visible en la pantalla principal de la app, sin buscarla en menús, y que el pago con QR de CoDi debe abrir directamente la cámara.",
+    "El Banco de México estima que el cambio beneficia a más de 80 millones de usuarios y 4.4 millones de pequeños comercios. Un ejecutivo de la empresa de transferencias STP advirtió que la pantalla de verificación ayuda, pero «ninguna pantalla sustituye el hábito de revisar con calma a quién y cuánto se envía».",
+    "## ¿Y Panamá?",
+    "Panamá ya tiene piezas importantes. ACH Xpress, operado por Telered, permite transferencias inmediatas entre cuentas de distintos bancos las 24 horas, los 365 días del año, por un máximo de $5,000 por transacción; su página lista 21 participantes, entre ellos los principales bancos y la billetera Zinli. Yappy permite pagar y enviar dinero con el número de celular y hoy se ofrece en varios bancos; a los comercios les cobra 1 % más ITBMS por pago recibido, con mínimo de $0.02, sin costo para el cliente.",
+    "Lo que muestran Perú y México es que la siguiente discusión no es solo tecnológica: es de diseño y de reglas. ¿Se puede pagar a cualquier persona con un alias sin importar su banco o billetera? ¿La app muestra siempre el nombre del beneficiario antes de confirmar? ¿Cuántos pasos toma? ¿Quién fija los límites y las comisiones? Son preguntas que vale la pena seguir en Panamá a medida que crece el uso de pagos inmediatos.",
+    "## Qué puede hacer usted hoy",
+    "- **Revise el nombre antes de confirmar.** Si su app le muestra el titular de la cuenta o del número, compárelo con la persona o el comercio al que quiere pagar.",
+    "- **Conozca sus límites.** Pregunte a su banco cuánto puede enviar por día por ACH Xpress o por Yappy y ajústelo si no necesita montos altos.",
+    "- **Si cobra en un negocio, compare costos.** Calcule cuánto le cuesta cada forma de cobro sobre sus ventas reales, no solo la comisión anunciada.",
+    "- **Las transferencias inmediatas no se devuelven solas.** Si se equivocó o fue víctima de engaño, avise a su banco de inmediato.",
+    "Recuerde: ningún banco ni billetera le pedirá su PIN, su contraseña ni los códigos que le llegan por mensaje."
+  ]
+}

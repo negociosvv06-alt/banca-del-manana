@@ -1,0 +1,58 @@
+{
+  "id": "ia-bancaria-necesita-permiso-kuwait-kib-copilot-foundry-banco-central-emirates-nbd-claude-code-india-modelos-pequenos-datos-panama-2026-12-14",
+  "section": "fintech",
+  "type": "analisis",
+  "title": "La IA bancaria también pide permiso: Kuwait autoriza a KIB a usar Copilot y Foundry tras revisar su gobernanza, Emirates NBD lleva un agente de programación a todo su desarrollo de software y la banca india apuesta por modelos pequeños que no sacan los datos del banco; qué significa para usted como cliente en Panamá",
+  "date": "2026-12-14",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "Zawya (comunicado de KIB) – KIB receives Central Bank of Kuwait approval to implement three advanced AI solutions from Microsoft",
+      "url": "https://www.zawya.com/en/press-release/companies-news/kib-receives-central-bank-of-kuwait-approval-to-implement-three-advanced-ai-solutions-from-microsoft-2940718",
+      "date": "2026-12-13"
+    },
+    {
+      "name": "Crowdfund Insider – Kuwait International Bank Gets Central Bank Approval For AI Deployment",
+      "url": "https://www.crowdfundinsider.com/2026/12/329553-kuwait-international-bank-gets-central-bank-approval-for-ai-deployment/",
+      "date": "2026-12-13"
+    },
+    {
+      "name": "Nakoda News – Emirates NBD Signs Anthropic Deal to Run Claude Code Across Software Lifecycle",
+      "url": "https://news.nakoda.ai/article/emirates-nbd-anthropic-claude-code-software-engineering-2",
+      "date": "2026-12-13"
+    },
+    {
+      "name": "The Hindu BusinessLine – India's banks turn to SLMs to power next phase of AI growth",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/indias-banks-turn-to-slms-to-power-next-phase-of-ai-growth/article71810354.ece",
+      "date": "2026-12-13"
+    },
+    {
+      "name": "Superintendencia de Bancos de Panamá – Panamá avanza hacia una supervisión bancaria digital y basada en riesgos",
+      "url": "https://www.superbancos.gob.pa/node/1694",
+      "date": "2026-04-27"
+    }
+  ],
+  "body": [
+    "Cuando se habla de inteligencia artificial en la banca, casi siempre se piensa en el asistente que responde en la app. Pero tres noticias de este fin de semana muestran otra cara, menos visible y quizás más importante: la IA que trabaja dentro del banco, en los correos, los documentos, el código de los sistemas y los procesos de cumplimiento. Y muestran algo más: antes de usarla a gran escala, los bancos están teniendo que demostrar que la controlan.",
+    "## Kuwait: primero la revisión del supervisor, después la herramienta",
+    "El Kuwait International Bank (KIB), un banco islámico fundado en 1973, informó el 13 de diciembre que el Banco Central de Kuwait le aprobó desplegar tres soluciones de IA de Microsoft en toda la entidad: Microsoft 365 Copilot, Copilot Chat y la plataforma Microsoft Foundry, sobre la nube Azure. Según el comunicado del banco, la autorización llegó después de que el supervisor revisara la iniciativa propuesta.",
+    "El detalle que más interesa al cliente no es la marca del software, sino lo que el banco dice que tuvo que tener listo antes: un marco integral de gobernanza de IA y políticas para su uso «seguro y responsable», con énfasis en protección de datos, seguridad de la información y uso responsable de la tecnología, alineados con los requisitos del banco central. El despliegue, agrega, irá acompañado de programas de capacitación para los empleados y de mediciones de impacto.",
+    "¿Para qué la usarán? Copilot se integra a Outlook, Word, Excel, PowerPoint y Teams para redactar y resumir documentos, analizar datos y preparar informes. Foundry es un entorno para que el propio banco construya, pruebe y administre sus soluciones de IA, por ejemplo para automatizar procesos manuales con grandes volúmenes de documentos en operaciones, cumplimiento y riesgo.",
+    "## Emirates NBD: la IA también escribe el código del banco",
+    "En Dubái, Emirates NBD acordó con Anthropic integrar sus modelos Claude y su agente de programación Claude Code en todas las etapas de su desarrollo de software, según recogió Nakoda News a partir de un reporte de TradeArabia del 11 de diciembre. Ingenieros de Anthropic trabajarán con los equipos del banco en casos de uso seleccionados.",
+    "El banco afirma que más de 2,500 ingenieros y arquitectos usan su plataforma interna de desarrollo, con una adopción diaria de alrededor de 95 %, y que esa plataforma le permite entregar software hasta tres veces más rápido. Conviene leer esas cifras con cuidado: son del propio banco, que no ha explicado cómo mide la velocidad ni contra qué la compara. Tampoco se divulgaron montos, duración del acuerdo ni fechas para que los primeros casos lleguen a producción. El banco sí aclaró que sus requisitos de seguridad, arquitectura y regulación siguen vigentes, algo clave porque ese código termina en sistemas que mueven cuentas y pagos.",
+    "## India: modelos pequeños para que los datos no salgan del banco",
+    "El tercer caso viene de la India. Según The Hindu BusinessLine, bancos y financieras miran cada vez más los «modelos de lenguaje pequeños» (SLM, por sus siglas en inglés): modelos más compactos, entrenados para tareas específicas, que pueden correr dentro de la infraestructura del propio banco. «En la banca, la IA tiene que ganarse la confianza antes de ganar escala», dijo Nilesh Chaudhari, director de tecnología de Kotak Mahindra Bank, quien explicó que estos modelos permiten que los datos sensibles de los clientes no salgan del control del banco y que pueden ajustarse para resolver consultas de servicio o señalar transacciones sospechosas a menor costo.",
+    "Bajaj Finance anunció que en los próximos 18 a 24 meses quiere desarrollar su propio modelo pequeño. Un analista citado por el diario recordó que entre 8 % y 11 % del gasto operativo de un banco va a tecnología y digitalización, pero que eso no siempre se traduce en retornos medibles.",
+    "## Lo que tienen en común",
+    "Las tres noticias apuntan a la misma idea: la IA en la banca está pasando de la prueba al uso diario, y eso obliga a responder preguntas de control. ¿Dónde se procesan los datos? ¿Quién aprueba el uso de la herramienta? ¿Cómo se capacita al personal? ¿Quién revisa lo que la máquina produce?",
+    "En Panamá, la Superintendencia de Bancos ha dicho que avanza hacia una supervisión más remota, continua y basada en riesgos, apoyada en herramientas SupTech, analítica avanzada y análisis predictivo, según expuso en abril su director de Gestión de Riesgo, Bilardo De La Victoria. Es razonable esperar que, a medida que los bancos locales incorporen IA en sus procesos internos, la conversación sobre gobernanza y protección de datos gane peso también aquí.",
+    "## Qué puede preguntar usted como cliente",
+    "- **¿Mis datos se procesan con IA y dónde?** Usted puede pedir a su banco información sobre cómo trata sus datos personales.",
+    "- **¿Hay una persona responsable si algo sale mal?** La IA puede acelerar una respuesta, pero un error en su cuenta debe poder reclamarse ante una persona y, si no se resuelve, ante la Superintendencia de Bancos.",
+    "- **¿La respuesta del asistente es oficial?** Pida que los compromisos importantes (tasas, cargos, plazos) le lleguen por escrito por los canales del banco.",
+    "- **Una regla que no cambia:** ninguna herramienta legítima del banco, con o sin IA, necesita que usted entregue su contraseña, su PIN ni los códigos de un solo uso (OTP) que le llegan al celular.",
+    "La IA dentro del banco no se ve, pero se nota en la rapidez y en la calidad del servicio. Que el supervisor revise antes, que el banco mida después y que el cliente pueda preguntar siempre es la combinación que conviene exigir."
+  ]
+}
