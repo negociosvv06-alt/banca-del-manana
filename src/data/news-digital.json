@@ -1,5 +1,152 @@
 [
   {
+    "id": "esma-advierte-usuarios-verificar-autorizacion-mica-proveedores-2026-12-15",
+    "title": "ESMA pide a los usuarios de cripto verificar que su proveedor esté autorizado bajo MiCA",
+    "summary": "La Autoridad Europea de Valores y Mercados recomendó consultar su registro público y comprobar la autorización de la entidad jurídica concreta que presta el servicio, ya que empresas de una misma marca pueden tener estatus distintos. Desde el 1 de julio los proveedores necesitan licencia MiCA para atender clientes en la UE; quienes usan plataformas no autorizadas quedan sin esas salvaguardas. ESMA dijo que coordina con los supervisores nacionales acciones contra los no autorizados.",
+    "date": "2026-12-15",
+    "source": "Cointelegraph",
+    "url": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Unión Europea",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "regulación",
+      "MiCA",
+      "ESMA",
+      "protección al consumidor",
+      "Europa"
+    ]
+  },
+  {
+    "id": "dcp-openassets-depositos-tokenizados-dcjpy-transfronterizos-2026-12-15",
+    "title": "DCP y OpenAssets se alían para llevar al exterior los depósitos bancarios tokenizados DCJPY de Japón",
+    "summary": "DCP, operadora de la red japonesa de depósitos tokenizados DCJPY —en la que cada token sigue siendo un depósito en el banco emisor—, anunció una alianza con OpenAssets para desarrollar flujos transfronterizos de pagos, comercio e inversión. Los casos incluyen liquidación entre stablecoins y depósitos tokenizados y financiamiento de facturas, con un lanzamiento comercial previsto para 2027 que busca abrir oportunidades a los bancos miembros.",
+    "date": "2026-12-15",
+    "source": "DCP / OpenAssets (PR Newswire)",
+    "url": "https://www.prnewswire.com/news-releases/dcp-and-openassets-partner-to-take-japans-tokenized-bank-deposits-cross-border-302967318.html",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Japón",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "banca",
+      "depósitos tokenizados",
+      "pagos transfronterizos",
+      "Asia"
+    ]
+  },
+  {
+    "id": "occ-abre-solicitudes-exenciones-emisores-stablecoins-genius-2026-12-14",
+    "title": "La OCC abre la ventanilla de licencias y exenciones para emisores de stablecoins bajo la ley GENIUS",
+    "summary": "La Oficina del Contralor de la Moneda publicó un capítulo de su manual de licencias para emisores de stablecoins de pago y empezó a recibir solicitudes y pedidos de exención. Pidió a los emisores que ya operan en EE. UU. presentarlos cuanto antes para poder resolverlos antes del 18 de enero de 2027, fecha de entrada en vigor de la ley; según el regulador, se exigirá contar con respaldo de reservas, reembolso y gestión de riesgos.",
+    "date": "2026-12-14",
+    "source": "Office of the Comptroller of the Currency (OCC)",
+    "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [
+      "OCC"
+    ],
+    "tags": [
+      "banca",
+      "regulación",
+      "stablecoins",
+      "GENIUS Act",
+      "licencias"
+    ]
+  },
+  {
+    "id": "reguladores-estatales-piden-cftc-retirar-propuesta-mercados-spot-cripto-2026-12-14",
+    "title": "Supervisores bancarios estatales de EE. UU. piden a la CFTC retirar su propuesta sobre mercados spot de cripto",
+    "summary": "La Conferencia de Supervisores Bancarios Estatales (CSBS) y la asociación de reguladores de transmisores de dinero (MTRA) enviaron una carta conjunta en la que sostienen que la CFTC pretende una autoridad exclusiva sobre las transacciones spot de criptoactivos que el Congreso no le otorgó y que desplazaría la supervisión estatal. En paralelo, California, Nueva York, Illinois y Washington presentaron una objeción similar.",
+    "date": "2026-12-14",
+    "source": "Conference of State Bank Supervisors (CSBS)",
+    "url": "https://www.csbs.org/newsroom/cftc-should-withdraw-crypto-asset-proposal-0",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "banca",
+      "regulación",
+      "CFTC",
+      "supervisión estatal",
+      "exchanges"
+    ]
+  },
+  {
+    "id": "circle-solicita-licencia-vasp-banco-central-brasil-oficina-sao-paulo-2026-12-14",
+    "title": "Circle solicita al Banco Central de Brasil licencia de proveedor de activos virtuales y abrirá oficina en São Paulo",
+    "summary": "El emisor de USDC informó que presentó su solicitud de licencia VASP ante el Banco Central do Brasil, requisito para atender clientes en el país como proveedor regulado, y que abrirá a inicios de 2027 una oficina en el distrito financiero de Faria Lima. La empresa dijo que seguirá trabajando con socios locales mientras el banco central evalúa la solicitud.",
+    "date": "2026-12-14",
+    "source": "Circle",
+    "url": "https://www.circle.com/es/pressroom/circle-deepens-its-presence-and-institutional-commitment-to-brazil",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Brasil",
+    "lang": "es",
+    "banks": [
+      "Banco Central do Brasil"
+    ],
+    "tags": [
+      "banca",
+      "stablecoins",
+      "licencias",
+      "banco central",
+      "América Latina"
+    ]
+  },
+  {
+    "id": "banco-de-japon-prueba-tokenizar-depositos-cuenta-corriente-bancos-2026-12-14",
+    "title": "El Banco de Japón estudiaría tokenizar los depósitos que los bancos mantienen en el banco central",
+    "summary": "Según reportes recogidos por The Paypers, el Banco de Japón inició una revisión técnica para convertir en tokens transferibles en blockchain los depósitos en cuenta corriente de los bancos comerciales, con tres usos posibles: liquidación interbancaria local, pagos transfronterizos y liquidación de bonos del gobierno tokenizados. El banco central no ha hecho un anuncio formal; la iniciativa complementa el piloto de 41 bancos privados con depósitos tokenizados previsto para enero de 2027.",
+    "date": "2026-12-14",
+    "source": "The Paypers",
+    "url": "https://thepaypers.com/crypto-web3-and-cbdc/news/bank-of-japan-reportedly-tests-tokenised-current-account-deposits",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Japón",
+    "lang": "en",
+    "banks": [
+      "Banco de Japón"
+    ],
+    "tags": [
+      "banca",
+      "banco central",
+      "tokenización",
+      "dinero mayorista",
+      "Asia"
+    ]
+  },
+  {
+    "id": "sbi-kbank-prueba-transferencias-stablecoins-japon-corea-2026-12-14",
+    "title": "SBI y el banco digital Kbank estudiarán transferencias con stablecoins entre Japón y Corea del Sur",
+    "summary": "SBI Holdings y Kbank firmaron un acuerdo básico para examinar pagos y remesas transfronterizas con stablecoins. SBI Shinsei Bank y Kbank harán una prueba de concepto en red de pruebas con la stablecoin en yenes JPYSC, evaluando conexión con los sistemas bancarios, liquidez de tokens y controles antilavado y de conocimiento del cliente. Aún no hay fecha para la prueba.",
+    "date": "2026-12-14",
+    "source": "EconoTimes",
+    "url": "https://econotimes.com/SBI-Kbank-Agree-to-Test-Stablecoin-Transfers-as-BOJ-Meeting-Nears-1786594",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Japón / Corea del Sur",
+    "lang": "en",
+    "banks": [
+      "SBI Shinsei Bank",
+      "Kbank"
+    ],
+    "tags": [
+      "banca",
+      "stablecoins",
+      "pagos transfronterizos",
+      "Asia"
+    ]
+  },
+  {
     "id": "cuba-ley-inversion-extranjera-activos-virtuales-aporte-capital-2026-12-14",
     "title": "Cuba llevará a la Asamblea una ley de inversión extranjera que admite activos virtuales como aporte de capital",
     "summary": "Tras cerrar la consulta popular, el proyecto de nueva Ley de la Inversión Extranjera será tratado en las sesiones de la Asamblea Nacional que inician el 17 de diciembre. Su artículo 33 incluye los activos virtuales entre las formas de aporte para constituir empresas con capital extranjero, mientras el Banco Central de Cuba mantendría el control sobre las operaciones empresariales con criptoactivos.",
