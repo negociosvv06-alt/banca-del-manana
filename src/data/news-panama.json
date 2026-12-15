@@ -1,5 +1,63 @@
 [
   {
+    "id": "sbp-junta-directiva-presidenta-marengo-2026-12",
+    "title": "La Junta Directiva de la SBP designa a María de Lourdes Marengo como presidenta para 2026-2027",
+    "summary": "La Superintendencia de Bancos de Panamá informó que su Junta Directiva, máximo órgano regulador y de formulación de políticas del supervisor, será presidida por María de Lourdes Marengo entre el 16 de diciembre de 2026 y el 15 de diciembre de 2027. El nombramiento se formalizó con la Resolución SBP-JD-R-2026-00808, del 13 de noviembre. La Junta define los lineamientos normativos del sector bancario y fija, en el ámbito administrativo, el alcance e interpretación de las normas que rigen la actividad bancaria.",
+    "date": "2026-12-14",
+    "source": "Superintendencia de Bancos de Panamá",
+    "url": "https://www.superbancos.gob.pa/node/1842",
+    "category": "regulacion",
+    "type": "noticia",
+    "country": "Panamá",
+    "lang": "es",
+    "banks": [],
+    "tags": [
+      "SBP",
+      "junta directiva",
+      "gobierno corporativo"
+    ]
+  },
+  {
+    "id": "panamabankingnews-caja-ahorros-proyeccion-internacional-2026-12",
+    "title": "Caja de Ahorros repasa su participación en cinco foros internacionales de banca y tecnología en 2026",
+    "summary": "En una nota de prensa, Caja de Ahorros informó que durante 2026 participó en cinco encuentros de banca, inversión y tecnología en Colombia, República Dominicana, Argentina y Estados Unidos, entre ellos la conferencia de Santander para Centroamérica y el Caribe y un foro de pagos y comercio internacional de Deutsche Bank. El banco estatal destaca además que su gerente general, Andrés Farrugia, subió al puesto 20 del ranking Merco Líderes Panamá 2026. Es contenido institucional publicado tal como lo envió la entidad.",
+    "date": "2026-12-14",
+    "source": "Panamá Banking News",
+    "url": "https://panamabankingnews.com/notas-de-prensa/caja-de-ahorros-fortalece-su-proyeccion-internacional-con-una-vision-de-liderazgo-innovacion-y-transformacion/",
+    "category": "bancos",
+    "type": "noticia",
+    "country": "Panamá",
+    "lang": "es",
+    "banks": [
+      "caja-de-ahorros"
+    ],
+    "tags": [
+      "banca estatal",
+      "nota de prensa",
+      "innovación"
+    ]
+  },
+  {
+    "id": "laestrella-banistmo-remate-limajo-2026-12",
+    "title": "Piden anular un remate hipotecario de Banistmo en San Miguelito por un avalúo presuntamente erróneo",
+    "summary": "La Estrella de Panamá informa que el propietario del PH Comerciales Limajo presentó un incidente de nulidad contra el remate convocado por Banistmo dentro de un proceso ejecutivo hipotecario, alegando que el avalúo usado como base corresponde a una finca vecina. El caso llegó antes a la SBP, que en 2025 admitió parcialmente un recurso del cliente por fallas de transparencia y atención de reclamos, aunque sus resoluciones no suspenden los procesos civiles. Banistmo respondió que actúa conforme al marco legal y que no comenta casos particulares.",
+    "date": "2026-12-14",
+    "source": "La Estrella de Panamá",
+    "url": "https://www.laestrella.com.pa/panama/nacional/incidentan-nulidad-de-remate-de-banistmo-por-avaluo-en-limajo-HF27990997",
+    "category": "credito",
+    "type": "noticia",
+    "country": "Panamá",
+    "lang": "es",
+    "banks": [
+      "banistmo"
+    ],
+    "tags": [
+      "hipotecas",
+      "protección al consumidor",
+      "tribunales"
+    ]
+  },
+  {
     "id": "economiapanama-seguro-depositos-2026-12",
     "title": "Análisis: el dilema del seguro de depósitos y qué camino podría tomar Panamá",
     "summary": "Economía Panamá retoma el debate sobre la protección de los ahorros tras la quiebra del banco Ueno en Paraguay. El análisis repasa estudios del FMI y el Banco Mundial según los cuales los fondos de garantía reducen el riesgo de corridas y pueden abaratar la captación, y cita el caso del FGC de Brasil, que ayudó a la competencia de los bancos medianos. También advierte del riesgo moral si la supervisión es débil y plantea la disyuntiva para Panamá, que no tiene seguro de depósitos: proteger al pequeño ahorrador sin restar competitividad al centro financiero internacional.",
