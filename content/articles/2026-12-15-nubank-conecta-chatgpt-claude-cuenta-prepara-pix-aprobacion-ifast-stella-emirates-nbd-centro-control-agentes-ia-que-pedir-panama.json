@@ -1,0 +1,63 @@
+{
+  "id": "nubank-conecta-chatgpt-claude-cuenta-prepara-pix-aprobacion-ifast-stella-emirates-nbd-centro-control-agentes-ia-que-pedir-panama-2026-12-15",
+  "section": "fintech",
+  "type": "analisis",
+  "title": "Nubank abre la cuenta a ChatGPT, Claude y otras IA para consultar saldos y preparar pagos, pero cada compra se aprueba con contraseña; iFAST lanza un copiloto que arma transferencias desde la foto de una factura y Emirates NBD crea un centro de control para los agentes de compra: qué enseñan estos tres modelos y qué preguntar en Panamá",
+  "date": "2026-12-15",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "Nubank – Nubank customers can now use AI agents to check their accounts and prepare online payments",
+      "url": "https://nu.com/en/newsroom/company/nubank-customers-can-now-use-ai-agents-to-check-their-accounts-and-prepare-online-payments",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "Nubank – Nubank para IAs (página del servicio y preguntas frecuentes)",
+      "url": "https://nu-mcp.nubank.com.br/",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "Tecnoblog – Nubank libera ChatGPT, Claude e outros agentes de IA direto na conta",
+      "url": "https://tecnoblog.net/noticias/nubank-libera-chatgpt-claude-e-outros-agentes-de-ia-direto-na-conta/",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "iFAST Global Bank (GlobeNewswire) – iFAST Global Bank Advances Conversational Banking with Enhanced AI Stella",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420457/0/en/ifast-global-bank-advances-conversational-banking-with-enhanced-ai-stella.html",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "Emirates NBD – Emirates NBD becomes first bank in the region to launch agentic commerce capabilities and payment passkeys",
+      "url": "https://www.emiratesnbd.com/en/media-center/emirates-nbd-becomes-first-bank-in-the-region-to-launch-agentic-commerce-capabilities",
+      "date": "2026-12-14"
+    }
+  ],
+  "body": [
+    "El lunes 14 de diciembre, tres bancos en tres continentes anunciaron versiones distintas de una misma idea: que el cliente pueda pedirle a una inteligencia artificial (IA) que revise sus cuentas o prepare un pago. Nubank, el banco digital brasileño, abrió la conexión a asistentes externos como ChatGPT o Claude; iFAST Global Bank, un banco británico, renovó su asistente AI Stella; y Emirates NBD, en Dubái, creó un panel para controlar a los «agentes» de compra conectados a sus tarjetas. Las tres propuestas tienen algo en común que vale la pena entender: ninguna deja que la IA mueva dinero sin que el cliente lo confirme o sin límites definidos de antemano.",
+    "## Nubank: su IA consulta y prepara, usted aprueba",
+    "Según el comunicado de Nubank, el servicio, llamado «Nubank para IAs», permite conectar a la cuenta un asistente de IA que el cliente ya usa. El cliente decide en la app qué puede hacer: consultar información, preparar pagos o ambas cosas. Con permiso de consulta, la IA puede ver saldos, movimientos, estados de cuenta, compras y límites de la tarjeta de crédito, y con eso resumir entradas y salidas, verificar si llegó una transferencia o agrupar gastos por categoría.",
+    "Para compras en línea, la IA busca opciones (un regalo, un libro, una entrada) y prepara una solicitud de pago por Pix, el sistema de pagos instantáneos de Brasil, en comercios participantes. El cliente revisa el comercio y el monto y aprueba cada pago en la app. «El agente no puede completar un pago por sí solo», dice el banco.",
+    "La página del servicio agrega límites concretos. El cliente fija cuánto puede pedir la IA por pago y por día, pero «estar dentro del límite no sustituye su aprobación», que se hace con contraseña. Por ahora, la IA no puede enviar Pix a personas, no paga con tarjeta y no puede pedir préstamos. Si algo sale mal, el pago se puede reclamar en la app como cualquier otro Pix, y la conexión se puede cortar en cualquier momento. Según Tecnoblog, el servicio funciona con MCP, un estándar abierto para conectar asistentes de IA con otros sistemas, es gratuito y arranca de forma gradual con una parte de los clientes de los segmentos Croma y Ultravioleta, con lista de espera.",
+    "## iFAST: un copiloto dentro del propio banco",
+    "El modelo de iFAST Global Bank es distinto: la IA no viene de afuera, sino que está integrada en la app. Según el banco, AI Stella entiende instrucciones por texto o voz, ayuda a identificar destinatarios y prepara pagos y transferencias, e incluso puede extraer los datos de pago de la foto de una factura para ahorrar la digitación. También responde consultas sobre comisiones y tasas, ayuda a abrir cuentas o activar tarjetas de débito y genera resúmenes de gastos.",
+    "Aquí también el cliente revisa y confirma cada transacción antes de que se autorice, y siguen aplicando las medidas de seguridad existentes: token digital, límites por transacción y controles antifraude. El uso es opcional y el cliente debe activarlo expresamente.",
+    "## Emirates NBD: un tablero para vigilar a los agentes",
+    "Emirates NBD apunta a un escenario más avanzado, el del «comercio agéntico», en el que un agente de IA puede completar compras en nombre del cliente dentro de controles predefinidos. Para eso creó en su app un «centro de control agéntico» donde el tarjetahabiente ve qué agentes de IA están conectados a sus tarjetas, fija límites de gasto mensuales y por transacción y monitorea las compras hechas en su nombre. El banco lo acompañó con llaves de acceso de pago (passkeys) de Visa y Mastercard, que reemplazan el código por SMS con la huella o el rostro.",
+    "## Tres modelos, una misma lección",
+    "Vistos juntos, estos lanzamientos muestran el abanico de opciones que la banca está probando:",
+    "- **IA externa con permisos acotados** (Nubank): el cliente usa el asistente que prefiera, pero el banco define qué puede ver y qué puede preparar.",
+    "- **IA propia del banco** (iFAST): todo ocurre dentro de la app, con la seguridad y las condiciones del banco.",
+    "- **Agentes que compran con límites** (Emirates NBD): más autonomía, compensada con un panel de control y topes de gasto.",
+    "En los tres casos se repiten cuatro elementos que cualquier cliente debería exigir: permisos que se eligen uno por uno, límites de monto, un registro visible de todo lo que hizo la IA y la posibilidad de desconectarla al instante. Y en los dos primeros, una regla clave: la IA prepara, pero la persona aprueba.",
+    "## Qué preguntar en Panamá",
+    "Estos servicios no están disponibles en Panamá y no encontramos anuncios de bancos locales con funciones equivalentes. Pero la tendencia avanza rápido y conviene saber qué preguntar cuando llegue:",
+    "- **¿Qué datos ve la IA y puedo elegirlos?** Compartir el saldo no es lo mismo que compartir todo el historial de la tarjeta.",
+    "- **¿Puede pagar sola o solo preparar?** Si puede pagar, ¿con qué límites por operación y por día?",
+    "- **¿A quién puede pagarle?** Que no pueda transferir a personas, como en el caso de Nubank, reduce el riesgo de que un estafador la manipule para enviar dinero a una cuenta «mula».",
+    "- **¿Dónde veo lo que hizo y cómo la desconecto?** El registro y el botón de apagado deben estar en la app del banco, no solo en la herramienta de IA.",
+    "- **¿Cómo reclamo un pago que no reconozco?** Debe existir un canal claro, igual que para cualquier otra operación.",
+    "Mientras tanto, una regla no cambia: ningún banco legítimo le pedirá su contraseña, PIN o código de verificación por chat, ni siquiera a través de un asistente de IA. Si un «asistente» se lo pide, es una estafa.",
+    "Contenido informativo y educativo. No constituye recomendación de usar ningún producto o servicio financiero en particular."
+  ]
+}

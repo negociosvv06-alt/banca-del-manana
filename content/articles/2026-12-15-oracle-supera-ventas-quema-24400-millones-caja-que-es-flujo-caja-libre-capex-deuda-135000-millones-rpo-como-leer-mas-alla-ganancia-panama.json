@@ -1,0 +1,50 @@
+{
+  "id": "oracle-supera-ventas-quema-24400-millones-caja-que-es-flujo-caja-libre-capex-deuda-135000-millones-rpo-como-leer-mas-alla-ganancia-panama-2026-12-15",
+  "section": "inversiones",
+  "type": "educativo",
+  "title": "Oracle vende 38 % más y supera lo esperado, pero su flujo de caja libre fue de −24,400 millones de dólares en un trimestre y su deuda ronda los 135,000 millones: qué es el flujo de caja libre, por qué la inversión en centros de datos y la cartera de contratos pesan tanto como la ganancia, y cómo usar este caso para revisar sus fondos desde Panamá",
+  "date": "2026-12-15",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "CNBC – Oracle (ORCL) Q2 earnings report 2027",
+      "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "Yahoo Finance (Stocktwits) – ORCL Pares Some After-Hours Gains On Heavy Capex, Rising Debt: CFO Warns Margins Will Face Near-Term Pressure Despite Strong Demand",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/orcl-pares-hours-gains-heavy-000750414.html",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "Investing.com – Oracle stock jumps as Q2 earnings and revenue beat estimates",
+      "url": "https://www.investing.com/news/stock-market-news/oracle-stock-climbs-as-q2-earnings-and-revenue-top-estimates-5085911",
+      "date": "2026-12-14"
+    }
+  ],
+  "body": [
+    "Ayer les contamos que Oracle presentaba resultados con el Nasdaq en corrección. Los números ya salieron y son un buen ejemplo de por qué un informe trimestral no se lee solo por la ganancia. A primera vista, el trimestre fue muy bueno; pero en la letra menuda aparecen cifras que explican por qué la reacción del mercado fue más tibia de lo que sugerían los titulares.",
+    "## Lo que reportó Oracle",
+    "Según CNBC, en su segundo trimestre fiscal (cerrado en noviembre), Oracle tuvo ingresos de 22,100 millones de dólares, 38 % más que un año antes y por encima de los 21,320 millones que esperaban los analistas. La ganancia ajustada por acción fue de 2.04 dólares, frente a 1.89 esperados. Los ingresos de la nube crecieron 80 %, hasta 14,300 millones, impulsados por un salto de 146 % en infraestructura en la nube, el negocio de alquilar capacidad de cómputo para inteligencia artificial (IA).",
+    "Para el trimestre actual, la empresa proyecta un crecimiento de ingresos de 36 % a 40 % y una ganancia ajustada por acción de 2.03 a 2.11 dólares, algo por encima de lo que esperaba el mercado. Según Yahoo Finance, la acción llegó a subir 3 % en las operaciones posteriores al cierre del lunes, pero luego recortó buena parte del avance. CNBC recuerda que la acción acumula una caída de 28 % en el cuarto trimestre del año, frente a cerca de 13 % del Nasdaq.",
+    "## La cifra que enfrió el ánimo: el flujo de caja libre",
+    "Según Yahoo Finance, el flujo de caja operativo de Oracle subió 210 %, a 6,400 millones de dólares, pero su flujo de caja libre fue negativo en 24,400 millones, después de invertir unos 31,000 millones en el trimestre.",
+    "¿Qué significa? El **flujo de caja operativo** es el efectivo que genera el negocio en su día a día. El **flujo de caja libre** es lo que queda después de restar las inversiones en activos físicos, como edificios, servidores y chips, conocidas como *capex* (gasto de capital). Si es negativo, la empresa gastó más efectivo del que generó y tuvo que cubrir la diferencia con caja acumulada, deuda o emisión de acciones.",
+    "Un flujo negativo no es, por sí solo, una mala noticia: puede reflejar una inversión que dará frutos después. Pero sí significa que el negocio depende, por ahora, de financiamiento externo. Según la directora financiera, Hilary Maxson, citada por Yahoo Finance, el trimestre no tuvo grandes pagos anticipados de clientes y además se adelantó gasto por entregas más rápidas de centros de datos; la empresa espera un capex menor en los dos trimestres siguientes y mantiene su previsión de 90,000 a 95,000 millones de dólares para todo el año fiscal. Según CNBC, Oracle prevé un flujo de caja libre de unos −5,000 millones en la segunda mitad del año fiscal.",
+    "## La deuda y el costo de los intereses",
+    "Según CNBC, la deuda de Oracle se acerca a los 135,000 millones de dólares, y la empresa ha tenido que endeudarse en un momento de tasas de interés al alza. Yahoo Finance agrega que el gasto en intereses subió 45 % en un año, a 1,500 millones en el trimestre, y que hay otros 37,800 millones en obligaciones de arrendamiento. En el trimestre, la empresa completó emisiones por 20,000 millones y asegura que ya tiene financiado su ciclo de inversión hasta el año fiscal 2030, sin contar la refinanciación de la deuda existente.",
+    "Para quien invierte, la lección es clara: cuando una empresa crece a punta de deuda, importa cuánto le cuesta esa deuda y si podrá pagarla con el efectivo que generen sus inversiones. Por eso los mercados miran tanto a las tasas de la Reserva Federal.",
+    "## La «cartera de contratos» o RPO",
+    "Otra cifra clave son las **obligaciones de desempeño pendientes** (RPO, por sus siglas en inglés): ingresos ya contratados que todavía no se han reconocido. Según CNBC, sumaron 638,000 millones de dólares, unos 4 % menos que el trimestre anterior y por debajo de lo que esperaban los analistas. La empresa explicó que retiró algunos contratos por una regla temporal del Gobierno de EE. UU. que restringe el acceso a capacidad de cómputo para IA, y según Yahoo Finance aseguró haber reemplazado la mayoría de ese valor con nuevos contratos. Investing.com reporta 42,000 millones en nuevos contratos de infraestructura con clientes como Google y Meta.",
+    "Una cartera grande da visibilidad sobre ingresos futuros, pero esos contratos se cumplen a lo largo de años y dependen de que la empresa construya la capacidad a tiempo.",
+    "## Ganancia ajustada no es igual a ganancia neta",
+    "Un detalle más: según CNBC, la utilidad neta contable bajó a 4,960 millones de dólares, desde 6,140 millones un año antes, aunque la ganancia «ajustada» por acción superó lo esperado. Las cifras ajustadas excluyen ciertas partidas que la empresa considera extraordinarias. Son útiles, pero conviene mirar ambas.",
+    "## Qué hacer con esto si invierte desde Panamá",
+    "- **Lea más allá del titular.** Ingresos, ganancia neta, flujo de caja libre, deuda y cartera de contratos cuentan historias distintas.",
+    "- **Revise su exposición indirecta.** Muchos fondos indexados y ETF de EE. UU. tienen un peso alto en empresas ligadas a la IA. Consulte la ficha de su fondo para saber cuánto.",
+    "- **No decida por un solo trimestre.** Las reacciones a un informe pueden revertirse en días.",
+    "- **Use intermediarios autorizados.** Verifique que su casa de valores esté autorizada por la Superintendencia del Mercado de Valores (SMV).",
+    "Descargo: este artículo es educativo e informativo y no constituye asesoría de inversión personalizada ni una recomendación de compra o venta de valores. Los rendimientos pasados no garantizan resultados futuros. Antes de invertir, evalúe su perfil de riesgo y, si lo necesita, consulte a un asesor autorizado por la Superintendencia del Mercado de Valores (SMV) de Panamá."
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "adios-codigo-sms-llaves-acceso-pago-passkeys-visa-mastercard-huella-rostro-emirates-nbd-egipto-fraude-otp-que-preguntar-banco-panama-2026-12-15",
+  "section": "pagos",
+  "type": "analisis",
+  "title": "¿Adiós al código por SMS? Emirates NBD activa las «llaves de acceso de pago» de Visa y Mastercard y Egipto las lleva a Android: cómo funciona pagar en línea con la huella o el rostro, por qué Visa reporta la mitad de fraude que con el código por mensaje, qué no resuelven y qué preguntarle a su banco en Panamá",
+  "date": "2026-12-15",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "Emirates NBD – Emirates NBD becomes first bank in the region to launch agentic commerce capabilities and payment passkeys",
+      "url": "https://www.emiratesnbd.com/en/media-center/emirates-nbd-becomes-first-bank-in-the-region-to-launch-agentic-commerce-capabilities",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "The Paypers – Mastercard enables Android issuer wallets in Egypt",
+      "url": "https://thepaypers.com/payments/news/mastercard-enables-android-issuer-wallets-in-egypt",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "Visa – Visa Payment Passkey",
+      "url": "https://www.visa.com/en-us/products/visa-payment-passkey",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "Mastercard – Mastercard Payment Passkeys",
+      "url": "https://www.mastercard.com/global/en/personal/ways-to-pay/payment-passkeys.html",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "Business Standard – Going OTP-less: Mastercard, Visa rolling out passkeys for card transactions",
+      "url": "https://www.business-standard.com/finance/news/going-otp-less-mastercard-visa-rolling-out-passkeys-for-card-transactions-126021601202_1.html",
+      "date": "2026-02-17"
+    },
+    {
+      "name": "Checkout.com – Checkout.com at the forefront of bringing Visa Payment Passkey to merchants globally",
+      "url": "https://www.checkout.com/newsroom/checkout-com-brings-visa-payment-passkey-to-merchants-globally",
+      "date": "2026-10-29"
+    },
+    {
+      "name": "Telemetro – Acodeco advierte sobre estafas en Panamá mediante mensajes falsos y supuestas multas",
+      "url": "https://www.telemetro.com/nacionales/acodeco-advierte-estafas-panama-mensajes-falsos-y-supuestas-multas-n6101051",
+      "date": "2026-12-10"
+    }
+  ],
+  "body": [
+    "Casi todos lo hemos vivido: compramos en línea con la tarjeta, la tienda nos pide confirmar y llega un código por mensaje de texto que hay que copiar en pocos minutos. Ese código, conocido como OTP (contraseña de un solo uso), ha sido durante años la barrera estándar contra el fraude en pagos por internet. Pero las redes de tarjetas están empujando un reemplazo: las «llaves de acceso de pago» o *payment passkeys*, que permiten confirmar la compra con la huella, el rostro o el PIN del celular.",
+    "## Lo nuevo de esta semana",
+    "El 14 de diciembre, Emirates NBD anunció que es el primer banco de Emiratos Árabes Unidos en permitir que sus clientes creen llaves de acceso de pago de Visa y de Mastercard para sus tarjetas de crédito. Según el banco, la tecnología combina la tokenización (el número real de la tarjeta se sustituye por un código digital) con la verificación biométrica del dispositivo, y reemplaza las contraseñas y los códigos por SMS.",
+    "Días antes, el 11 de diciembre, The Paypers informó que Mastercard habilitó en Egipto, por indicación del banco central de ese país, las llaves de acceso de pago y el servicio Click to Pay en teléfonos Android, junto con los pagos sin contacto desde billeteras de los bancos. El mismo reporte indica que en diciembre una empresa de pagos de Baréin, Eazy Pay, lanzó Click to Pay con llave de acceso para sus comercios.",
+    "No son casos aislados. Según Business Standard, en febrero Visa y Mastercard comenzaron a desplegar esta tecnología en la India de forma gradual, con la opción de seguir usando el código mientras tanto. Y según Checkout.com, desde octubre la llave de acceso de Visa se ofrece por fases a comercios del Reino Unido y Europa.",
+    "## Cómo funciona",
+    "La llave de acceso se basa en los estándares FIDO, desarrollados por un consorcio de grandes empresas tecnológicas del que Visa forma parte. En lugar de enviarle un código, el sistema guarda una credencial en su propio dispositivo. Según la explicación de Business Standard, al pagar, su huella o su rostro desbloquea una clave privada guardada en el teléfono, que «firma» un desafío enviado por el banco emisor; el banco lo verifica con una clave pública antes de autorizar la compra.",
+    "En la práctica, según Visa, basta con registrar el dispositivo una sola vez. Después, en los comercios participantes, la confirmación se hace con el mismo gesto que usa para desbloquear el celular. Mastercard indica que los datos biométricos no salen del dispositivo ni se comparten con la red ni con el comercio.",
+    "## Por qué importa: el código se puede robar; la huella, mucho menos",
+    "El problema del código por SMS no es técnico, sino humano: se puede engañar a la persona para que lo entregue. En la India, un ejecutivo de Mastercard explicó a Business Standard que los códigos expusieron al sistema al *phishing* y a la ingeniería social, porque a la gente se le engaña para que los revele pese a toda la inversión en seguridad. La llave de acceso elimina ese paso: no hay un código que dictar por teléfono ni que copiar en un enlace falso.",
+    "Visa afirma en su página que la autenticación biométrica registró tasas de fraude 50 % más bajas que la verificación con código por SMS, según un análisis de su red entre julio y diciembre de 2023. También hay un beneficio práctico: según la misma fuente india, eliminar el SMS mejoraría entre 2 % y 3 % la tasa de compras completadas, porque muchas fallan cuando el mensaje se demora.",
+    "El tema es muy panameño. El 10 de diciembre, según Telemetro, Acodeco alertó sobre mensajes, correos y llamadas de delincuentes que se hacen pasar por la institución para cobrar supuestas multas, y pidió no compartir contraseñas, códigos de verificación ni información bancaria. Cuantos menos códigos existan que un estafador pueda pedir, menos puertas tiene para entrar.",
+    "## Lo que no resuelve",
+    "Conviene no exagerar. La llave de acceso protege la confirmación de una compra con tarjeta en línea, pero:",
+    "- **No impide que usted mismo autorice un pago engañado.** Si un estafador lo convence de comprar algo o de enviar dinero, su huella confirmará igual.",
+    "- **No reemplaza la vigilancia de su estado de cuenta.** Revise movimientos y active las notificaciones de su banco.",
+    "- **Depende de su teléfono.** Si lo pierde, avise de inmediato al banco y proteja el desbloqueo del equipo con un PIN que nadie conozca.",
+    "- **No está en todas partes.** Según Checkout.com, cuando la llave no está disponible, la compra sigue con los métodos de verificación existentes.",
+    "## Qué preguntarle a su banco en Panamá",
+    "No encontramos anuncios de bancos panameños que ofrezcan hoy llaves de acceso de pago de Visa o Mastercard. Si le interesa, puede preguntar a su banco: ¿mis tarjetas permiten confirmar compras en línea con biometría?, ¿qué pasa si cambio de teléfono?, ¿cómo desactivo la función si pierdo el equipo? Y, mientras tanto, la regla de oro sigue vigente: su banco nunca le pedirá por llamada, mensaje o WhatsApp el código que le llega por SMS. Quien se lo pida, aunque tenga sus datos correctos, no es su banco.",
+    "Contenido informativo y educativo. No constituye recomendación de ningún producto o proveedor de pagos."
+  ]
+}
