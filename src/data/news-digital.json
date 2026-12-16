@@ -1,5 +1,93 @@
 [
   {
+    "id": "banque-de-france-euroclear-papel-comercial-tokenizado-pontes-2026-12-15",
+    "title": "Banque de France y Euroclear lanzan la infraestructura para emitir papel comercial tokenizado en el mercado NEU CP",
+    "summary": "El banco central francés y Euroclear pusieron en marcha la plataforma del proyecto Pythagore para emitir papel comercial negociable europeo (NEU CP) sobre tecnología de registro distribuido, un mercado de unos 300.000 millones de euros. Las primeras emisiones están previstas esta semana con ocho emisores, entre ellos Crédit Agricole, BRED, Bpifrance y Caisse des Dépôts. La liquidación se conectará con Pontes, la solución del Eurosistema para liquidar operaciones DLT en dinero de banco central, en la primera aplicación de sus funciones de tokenización.",
+    "date": "2026-12-15",
+    "source": "Banque de France",
+    "url": "https://www.banque-france.fr/en/press-release/banque-de-france-and-euroclear-bring-tokenised-commercial-paper-market",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Francia",
+    "lang": "en",
+    "banks": [
+      "Banque de France",
+      "Crédit Agricole",
+      "BRED Banque Populaire"
+    ],
+    "tags": [
+      "banca",
+      "tokenización",
+      "banco central",
+      "dinero mayorista",
+      "Europa"
+    ]
+  },
+  {
+    "id": "banco-de-inglaterra-regimen-final-stablecoins-sistemicas-tope-40000-millones-2026-12-15",
+    "title": "El Banco de Inglaterra publica su marco final para stablecoins sistémicas en libras y mantiene un tope de 40.000 millones por moneda",
+    "summary": "El Banco de Inglaterra completó los requisitos para emisores de stablecoins sistémicas denominadas en libras, que serán supervisados junto con la FCA. Conserva un límite temporal de emisión de 40.000 millones de libras por producto y exige mantener al menos el 30 % de las reservas en depósitos no remunerados en el banco central y el resto en deuda pública británica de corto plazo. Los emisores deberán reembolsar a la par en 24 horas y no podrán pagar intereses por mantener las monedas, aunque sí ofrecer incentivos ligados a pagos.",
+    "date": "2026-12-15",
+    "source": "Bank of England",
+    "url": "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Reino Unido",
+    "lang": "en",
+    "banks": [
+      "Bank of England"
+    ],
+    "tags": [
+      "banca",
+      "stablecoins",
+      "regulación",
+      "banco central",
+      "Reino Unido"
+    ]
+  },
+  {
+    "id": "senado-eeuu-cuestiona-occ-carta-bancaria-world-liberty-financial-2026-12-15",
+    "title": "Senadoras demócratas cuestionan al jefe de la OCC por la carta bancaria condicional de World Liberty Financial",
+    "summary": "En una audiencia de supervisión del Comité Bancario del Senado, Elizabeth Warren, que presidirá el comité desde enero, criticó al contralor Jonathan Gould por la aprobación condicional del banco fiduciario vinculado a World Liberty Financial y anticipó un examen más profundo. Angela Alsobrooks preguntó si la volatilidad reciente de la stablecoin USD1 justificaría retirar la carta. Gould defendió el proceso de diligencia de su personal y afirmó que USD1, emitida por otra entidad, siempre mantuvo reservas suficientes para reembolsos uno a uno.",
+    "date": "2026-12-15",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-warren-previews-next-year-grilling-trump-banking-chief-over-world-liberty",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [
+      "OCC"
+    ],
+    "tags": [
+      "banca",
+      "regulación",
+      "stablecoins",
+      "OCC",
+      "licencias"
+    ]
+  },
+  {
+    "id": "onyze-autorizacion-cnmv-casp-mica-infraestructura-banca-2026-12-15",
+    "title": "Onyze obtiene la autorización de la CNMV como proveedor de criptoactivos bajo MiCA orientado a la banca",
+    "summary": "La empresa española recibió la licencia CASP del supervisor de valores para prestar custodia y administración de criptoactivos, ejecución y transmisión de órdenes y transferencias, con pasaporte para operar en los 27 Estados de la UE. Onyze ofrece tecnología para que bancos incorporen servicios de activos digitales con su propia marca, sin competir en el canal minorista. La licencia no cubre gestión de carteras ni asesoramiento.",
+    "date": "2026-12-15",
+    "source": "Merca2",
+    "url": "https://www.merca2.es/2026/12/15/onyze-autorizacion-cnmv-criptoactivos-banca-2577213/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "España",
+    "lang": "es",
+    "banks": [],
+    "tags": [
+      "banca",
+      "MiCA",
+      "licencias",
+      "custodia",
+      "Europa"
+    ]
+  },
+  {
     "id": "esma-advierte-usuarios-verificar-autorizacion-mica-proveedores-2026-12-15",
     "title": "ESMA pide a los usuarios de cripto verificar que su proveedor esté autorizado bajo MiCA",
     "summary": "La Autoridad Europea de Valores y Mercados recomendó consultar su registro público y comprobar la autorización de la entidad jurídica concreta que presta el servicio, ya que empresas de una misma marca pueden tener estatus distintos. Desde el 1 de julio los proveedores necesitan licencia MiCA para atender clientes en la UE; quienes usan plataformas no autorizadas quedan sin esas salvaguardas. ESMA dijo que coordina con los supervisores nacionales acciones contra los no autorizados.",
@@ -36,6 +124,28 @@
       "depósitos tokenizados",
       "pagos transfronterizos",
       "Asia"
+    ]
+  },
+  {
+    "id": "banco-central-brasil-resolucion-615-reportes-prudenciales-spsav-2026-12-14",
+    "title": "El Banco Central de Brasil exigirá desde 2027 reportes prudenciales periódicos a las empresas de activos virtuales",
+    "summary": "La Resolución BCB n.º 615, del 10 de diciembre, pone fin a partir de enero de 2027 a la dispensa que tenían las sociedades prestadoras de servicios de activos virtuales para enviar información sobre patrimonio de referencia, requerimientos mínimos de capital, exposición cambiaria y concentración de riesgos. La norma complementa la Resolución 580, que aplica reglas prudenciales a estas firmas desde el 1 de enero, y no modifica los capitales mínimos exigidos.",
+    "date": "2026-12-14",
+    "source": "Portal do Bitcoin (UOL)",
+    "url": "https://portaldobitcoin.uol.com.br/banco-central-anuncia-novas-exigencias-de-informacoes-financeiras-para-empresas-de-criptomoedas/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Brasil",
+    "lang": "es",
+    "banks": [
+      "Banco Central do Brasil"
+    ],
+    "tags": [
+      "banca",
+      "regulación",
+      "banco central",
+      "proveedores de activos virtuales",
+      "América Latina"
     ]
   },
   {
