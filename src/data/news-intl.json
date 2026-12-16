@@ -1,23 +1,63 @@
 {
- "lastRun": "2026-12-15T13:07:10.851Z",
+ "lastRun": "2026-12-16T13:06:27.997Z",
  "sources": {
   "fed": {
    "ok": true,
-   "fetchedAt": "2026-12-15T13:07:10.851Z",
+   "fetchedAt": "2026-12-16T13:06:27.997Z",
    "count": 12
   },
   "ecb": {
    "ok": true,
-   "fetchedAt": "2026-12-15T13:07:10.851Z",
+   "fetchedAt": "2026-12-16T13:06:27.997Z",
    "count": 12
   },
   "bis": {
    "ok": true,
-   "fetchedAt": "2026-12-15T13:07:10.851Z",
+   "fetchedAt": "2026-12-16T13:06:27.997Z",
    "count": 6
   }
  },
  "items": [
+  {
+   "id": "chile-bcch-ipom-diciembre-2026-12",
+   "title": "El Banco Central de Chile prevé ahora una contracción del 0,5 % de la economía en 2026",
+   "summary": "En su Informe de Política Monetaria de diciembre, el Banco Central de Chile recortó su previsión para 2026 a una contracción del 0,5 %, frente a un crecimiento de entre 0,25 % y 0,75 % estimado en septiembre, principalmente por una caída de cerca del 7,5 % en la minería. Elevó la inflación esperada a un cierre del 5 % en diciembre y rebajó el crecimiento de 2027 a un rango de 1,75 % a 2,75 %. El informe llega un día después de la subida de la tasa al 4,75 %.",
+   "date": "2026-12-16",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/es/mundo/ZVJCNYXDPJOJBNMCGP2F277KSU-2026-12-16/",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Chile",
+   "lang": "es",
+   "banks": [],
+   "tags": [
+    "Banco Central de Chile",
+    "IPoM",
+    "crecimiento",
+    "inflación"
+   ],
+   "manual": true
+  },
+  {
+   "id": "chile-bcch-sube-tpm-475-2026-12",
+   "title": "El Banco Central de Chile sorprende con su primera subida de tasas en cuatro años, hasta el 4,75 %",
+   "summary": "El Consejo del Banco Central de Chile elevó la tasa de política monetaria en 25 puntos básicos, hasta el 4,75 %, cuando el mercado esperaba que se mantuviera en 4,5 %. La decisión no fue unánime: el vicepresidente votó por un alza de 50 puntos. El organismo justificó el movimiento en una inflación que llegó al 4,8 % interanual en noviembre y que prevé en torno al 5 % en los próximos meses, con retorno a la meta del 3 % hasta mediados de 2028, pese a la debilidad de la actividad.",
+   "date": "2026-12-15",
+   "source": "El País",
+   "url": "https://elpais.com/chile/2026-12-15/el-banco-central-de-chile-sorprende-y-sube-la-tasa-de-interes-en-25-puntos-base-hasta-el-475.html",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Chile",
+   "lang": "es",
+   "banks": [],
+   "tags": [
+    "Banco Central de Chile",
+    "tasas de interés",
+    "política monetaria",
+    "inflación"
+   ],
+   "manual": true
+  },
   {
    "id": "bis-9uYWwtcmlzay13ZWlnaHRlZA",
    "title": "Basel Committee finds Hong Kong SAR compliant with the Basel III credit and operational risk weighted asset standards",

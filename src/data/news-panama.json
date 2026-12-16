@@ -1,5 +1,65 @@
 [
   {
+    "id": "gabinete-caja-ahorros-prestamo-mupa-2026-12",
+    "title": "El Gabinete autoriza al Municipio de Panamá a tomar un préstamo de hasta B/.32 millones con la Caja de Ahorros",
+    "summary": "El Consejo de Gabinete aprobó el Decreto 23-26, que permite al Municipio de Panamá firmar con la Caja de Ahorros un préstamo de hasta B/.32 millones a una tasa de 7.50 % anual y un plazo de 37 meses. Los fondos se destinarán a pagar una deuda reconocida con Multibank Inc., que asumió como contratista el antiguo contrato de gestión de cobro de tasas y tributos municipales. La Alcaldía deberá incluir en sus presupuestos las partidas para cubrir capital, intereses y comisiones durante la vigencia del crédito.",
+    "date": "2026-12-15",
+    "source": "Eco TV",
+    "url": "https://www.ecotvpanama.com/nacionales/gabinete-autoriza-prestamo-b32-millones-sanear-las-finanzas-del-municipio-panama-n6101541",
+    "category": "credito",
+    "type": "noticia",
+    "country": "Panamá",
+    "lang": "es",
+    "banks": [
+      "caja-de-ahorros"
+    ],
+    "tags": [
+      "Caja de Ahorros",
+      "Multibank",
+      "Municipio de Panamá",
+      "Consejo de Gabinete"
+    ]
+  },
+  {
+    "id": "gabinete-bnp-transaccion-seguros-2026-12",
+    "title": "El Banco Nacional cerrará con un acuerdo de B/.5 millones un litigio de más de dos décadas con una aseguradora",
+    "summary": "El Consejo de Gabinete aprobó la Resolución 162-26, que autoriza al gerente del Banco Nacional de Panamá a firmar una transacción extrajudicial con la Compañía Internacional de Seguros, S.A., que pagará B/.5 millones al banco. El litigio se originó en un reclamo del BNP en 2002 y había llegado a casación ante la Corte Suprema, donde está suspendido. Como el Estado es parte del proceso, el acuerdo requería la autorización previa del Gabinete.",
+    "date": "2026-12-15",
+    "source": "Panamá América",
+    "url": "https://www.panamaamerica.com.pa/judicial/banco-nacional-cerrar-con-un-acuerdo-de-5-millones-un-litigio-con-compania-internacional-de-seguros-1283447",
+    "category": "bancos",
+    "type": "noticia",
+    "country": "Panamá",
+    "lang": "es",
+    "banks": [
+      "banco-nacional"
+    ],
+    "tags": [
+      "Banco Nacional de Panamá",
+      "seguros",
+      "Consejo de Gabinete"
+    ]
+  },
+  {
+    "id": "estrella-smv-latinex-perspectiva-2027-12",
+    "title": "SMV y Latinex prevén un 2027 positivo para el mercado de valores tras un alza de 129 % en los registros",
+    "summary": "La superintendente del Mercado de Valores, Maruquel Murgas de González, afirmó que los registros de valores crecieron 129 % en 2026, impulsados en parte por emisores de Costa Rica, República Dominicana y El Salvador, y que espera que la tendencia continúe en 2027. La presidenta ejecutiva de Latinex, Olga Cantillo, indicó que la bolsa reúne 310 emisores, 31 de ellos internacionales, y que prevé cerrar 2026 con cerca de USD 11,000 millones negociados, aunque vigilará las tasas de interés y las decisiones económicas de Estados Unidos.",
+    "date": "2026-12-14",
+    "source": "La Estrella de Panamá",
+    "url": "https://www.laestrella.com.pa/economia/panama-proyecta-un-2027-positivo-para-el-mercado-de-valores-EE27989481",
+    "category": "sistema",
+    "type": "noticia",
+    "country": "Panamá",
+    "lang": "es",
+    "banks": [],
+    "tags": [
+      "SMV",
+      "Latinex",
+      "mercado de valores",
+      "perspectivas 2027"
+    ]
+  },
+  {
     "id": "sbp-junta-directiva-presidenta-marengo-2026-12",
     "title": "La Junta Directiva de la SBP designa a María de Lourdes Marengo como presidenta para 2026-2027",
     "summary": "La Superintendencia de Bancos de Panamá informó que su Junta Directiva, máximo órgano regulador y de formulación de políticas del supervisor, será presidida por María de Lourdes Marengo entre el 16 de diciembre de 2026 y el 15 de diciembre de 2027. El nombramiento se formalizó con la Resolución SBP-JD-R-2026-00808, del 13 de noviembre. La Junta define los lineamientos normativos del sector bancario y fija, en el ámbito administrativo, el alcance e interpretación de las normas que rigen la actividad bancaria.",
