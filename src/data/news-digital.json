@@ -1,5 +1,137 @@
 [
   {
+    "id": "mufg-mizuho-smbc-registro-negociacion-stablecoins-fsa-japon-2026-12-17",
+    "title": "MUFG, Mizuho y SMBC piden registro para negociar y custodiar stablecoins en Japón, con la FSA cerca de aprobarlo",
+    "summary": "Según NADA News, citada por crypto.news, los tres mayores bancos japoneses solicitaron registrarse para ofrecer compraventa y custodia de stablecoins a sus clientes, y la Agencia de Servicios Financieros se inclina a aprobarlo. Serían los primeros bancos inscritos en ese régimen, donde hoy solo figuran SBI VC Trade y Coincheck. Los bancos preparan una stablecoin conjunta emitida mediante un fideicomiso, respaldada con depósitos bancarios y limitada a usuarios verificados, con operaciones reales previstas antes de marzo de 2027.",
+    "date": "2026-12-17",
+    "source": "crypto.news",
+    "url": "https://crypto.news/japan-three-major-banks-stablecoin-trading-approval/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Japón",
+    "lang": "en",
+    "banks": [
+      "MUFG Bank",
+      "Mizuho Bank",
+      "Sumitomo Mitsui Banking Corporation (SMBC)"
+    ],
+    "tags": [
+      "banca",
+      "stablecoins",
+      "regulación",
+      "custodia",
+      "Asia"
+    ]
+  },
+  {
+    "id": "robinhood-solicita-occ-banco-fiduciario-nacional-custodia-cripto-2026-12-16",
+    "title": "Robinhood solicita a la OCC una licencia de banco fiduciario nacional para custodiar criptoactivos",
+    "summary": "Robinhood presentó ante la Oficina del Contralor de la Moneda (OCC) de EE. UU. una solicitud para constituir el Robinhood National Trust Bank, según confirmó un portavoz a Reuters. De aprobarse, la entidad ofrecería custodia fiduciaria de criptoactivos y servicios transaccionales dirigidos por los clientes. La solicitud se suma a la ola de empresas fintech y cripto que han buscado este tipo de licencias bancarias federales durante el último año.",
+    "date": "2026-12-16",
+    "source": "Reuters (vía The Star)",
+    "url": "https://www.thestar.com.my/tech/tech-news/2026/12/17/robinhood-seeks-us-regulatory-approval-for-national-trust-bank",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [
+      "Robinhood National Trust Bank (en solicitud)"
+    ],
+    "tags": [
+      "banca",
+      "custodia",
+      "OCC",
+      "licencias bancarias",
+      "Estados Unidos"
+    ]
+  },
+  {
+    "id": "senado-brasil-aprueba-segregacion-patrimonio-clientes-exchanges-cripto-2026-12-16",
+    "title": "El Senado de Brasil aprueba separar por ley el patrimonio de los clientes del de las plataformas cripto",
+    "summary": "El Senado brasileño aprobó el proyecto que endurece las reglas para corretoras de criptomonedas y lo envió a sanción presidencial. El texto obliga a segregar los activos de los clientes de los de las empresas, de modo que no puedan usarse para pagar deudas ni incluirse en una quiebra, y exige que los movimientos en reales o divisas pasen por cuentas individualizadas en instituciones autorizadas por el Banco Central. Las infracciones quedarían sujetas a sanciones del Banco Central y de la CVM.",
+    "date": "2026-12-16",
+    "source": "g1 (Globo)",
+    "url": "https://g1.globo.com/politica/noticia/2026/12/16/senado-aprova-projeto-que-endurece-regras-para-empresas-de-criptomoedas-no-brasil.ghtml",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Brasil",
+    "lang": "es",
+    "banks": [
+      "Banco Central do Brasil"
+    ],
+    "tags": [
+      "banca",
+      "regulación",
+      "exchanges",
+      "protección al consumidor",
+      "Latinoamérica"
+    ]
+  },
+  {
+    "id": "banco-central-brasil-resolucion-629-prueba-reservas-exchanges-2026-12-16",
+    "title": "El Banco Central de Brasil exigirá pruebas de reservas y datos individualizados de clientes a los proveedores cripto",
+    "summary": "La Resolución BCB 629, vigente desde el 1 de enero de 2027, obliga a los proveedores de servicios de activos virtuales a demostrar por cada criptomoneda que tienen los activos que deben a sus clientes, conciliando registros internos con las carteras en blockchain. Las pruebas serán mensuales hasta julio y diarias desde agosto de 2027. También deberán informar de forma individual las posiciones de clientes con saldos o movimientos de al menos 10.000 dólares, las operaciones de staking y las transferencias hacia carteras de autocustodia o plataformas extranjeras.",
+    "date": "2026-12-16",
+    "source": "Portal do Bitcoin (UOL)",
+    "url": "https://portaldobitcoin.uol.com.br/banco-central-publica-novas-regras-para-monitorar-reservas-e-investidores-de-criptomoedas/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Brasil",
+    "lang": "es",
+    "banks": [
+      "Banco Central do Brasil"
+    ],
+    "tags": [
+      "banca",
+      "banco central",
+      "supervisión",
+      "exchanges",
+      "stablecoins",
+      "Latinoamérica"
+    ]
+  },
+  {
+    "id": "colombia-proyecto-ley-crypto-ya-registro-psav-superfinanciera-2026-12-16",
+    "title": "Colombia: radican la Ley Crypto Ya para registrar plataformas cripto y ponerlas bajo vigilancia de la Superfinanciera",
+    "summary": "Un grupo multipartidista radicó en la Cámara de Representantes el proyecto 545 de 2026, que crearía un registro nacional de proveedores de servicios de activos virtuales a cargo de la Superintendencia Financiera, con facultades de inspección y sanción. Las plataformas que custodien activos de terceros deberían mantenerlos separados de sus recursos propios. El texto excluye la moneda digital que pudiera emitir el Banco de la República, los NFT y los tokens de utilidad, y apenas inicia su trámite legislativo.",
+    "date": "2026-12-16",
+    "source": "El Colombiano",
+    "url": "https://www.elcolombiano.com/negocios/ley-crypto-ya-colombia-abc-regulacion-criptomonedas-plataformas-AJ44905674",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Colombia",
+    "lang": "es",
+    "banks": [
+      "Banco de la República"
+    ],
+    "tags": [
+      "regulación",
+      "supervisión",
+      "protección al consumidor",
+      "Latinoamérica"
+    ]
+  },
+  {
+    "id": "sec-carta-no-accion-wisdomtree-etf-acciones-tokenizadas-2026-12-15",
+    "title": "La SEC da una carta de no acción a WisdomTree para un ETF con acciones tradicionales y tokenizadas en el mismo fondo",
+    "summary": "El personal de la SEC concedió a WisdomTree una carta de no acción para su propuesto WisdomTree 500 Digital ETF, que emitiría acciones tradicionales y digitales con el mismo valor liquidativo y los mismos derechos, convertibles una a una. La carta aborda cómo podrían negociarse las acciones tokenizadas fuera de las bolsas, incluso en plataformas acogidas a la exención de innovación de la SEC. El alivio es específico para este caso, aunque la gestora lo plantea como posible modelo para la industria de ETF estadounidense.",
+    "date": "2026-12-15",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "tokenización",
+      "ETF",
+      "SEC",
+      "regulación",
+      "Estados Unidos"
+    ]
+  },
+  {
     "id": "banque-de-france-euroclear-papel-comercial-tokenizado-pontes-2026-12-15",
     "title": "Banque de France y Euroclear lanzan la infraestructura para emitir papel comercial tokenizado en el mercado NEU CP",
     "summary": "El banco central francés y Euroclear pusieron en marcha la plataforma del proyecto Pythagore para emitir papel comercial negociable europeo (NEU CP) sobre tecnología de registro distribuido, un mercado de unos 300.000 millones de euros. Las primeras emisiones están previstas esta semana con ocho emisores, entre ellos Crédit Agricole, BRED, Bpifrance y Caisse des Dépôts. La liquidación se conectará con Pontes, la solución del Eurosistema para liquidar operaciones DLT en dinero de banco central, en la primera aplicación de sus funciones de tokenización.",
@@ -2868,68 +3000,6 @@
       "depósitos tokenizados",
       "interoperabilidad",
       "pagos"
-    ]
-  },
-  {
-    "id": "dbs-kinexys-jpmorgan-interoperabilidad-24-7-depositos-tokenizados-2026-11-16",
-    "title": "DBS y Kinexys by J.P. Morgan lanzan interoperabilidad 24/7 para transferencias de depósitos tokenizados en dólares",
-    "summary": "DBS y la división Kinexys de J.P. Morgan activaron una solución comercial que permite transferencias instantáneas en USD las 24 horas entre cuentas basadas en blockchain en Estados Unidos y Singapur, utilizando Partior para orquestar la liquidación. Ant International es el primer cliente corporativo en usarla para gestión de tesorería.",
-    "date": "2026-11-16",
-    "source": "DBS Bank",
-    "url": "https://www.dbs.com/newsroom/DBS_and_Kinexys_by_JP_Morgan_launch_industry_first_247_interoperability_solution_for_cross_border_tokenised_deposit_transfers",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Internacional",
-    "lang": "en",
-    "banks": [
-      "DBS",
-      "J.P. Morgan"
-    ],
-    "tags": [
-      "banca",
-      "depósitos tokenizados",
-      "USD",
-      "pagos"
-    ]
-  },
-  {
-    "id": "banco-central-brasil-debate-stablecoins-lavado-efx-2026-11-16",
-    "title": "Declaraciones del Banco Central de Brasil sobre stablecoins y lavado generan debate legislativo y gremial",
-    "summary": "Legisladores brasileños y la asociación ABToken pidieron aclaraciones al Banco Central de Brasil tras declaraciones de un jefe de división que comparó operaciones con stablecoins con el mercado informal de divisas, en medio de la aplicación de la Resolución 561 que prohíbe liquidar con criptoactivos ciertos pagos internacionales eFX.",
-    "date": "2026-11-16",
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/es/business/2026/11/16/brazil-s-central-bank-faces-backlash-over-stablecoin-money-laundering-remarks",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Brasil",
-    "lang": "es",
-    "banks": [],
-    "tags": [
-      "banca",
-      "stablecoins",
-      "Brasil",
-      "regulación",
-      "prevención de lavado"
-    ]
-  },
-  {
-    "id": "eba-supervision-dual-usdc-contraste-panama-2026-11-16",
-    "title": "La EBA asume la supervisión dual de reservas de USDC bajo MiCA mientras Panamá sigue sin ley de activos virtuales",
-    "summary": "Desde el 12 de noviembre de 2026, la Autoridad Bancaria Europea (EBA) asumió la supervisión directa de fondos propios, reservas y liquidez de USDC como primer token de dinero electrónico significativo en la UE. En contraste, Panamá continúa sin ley de activos virtuales en vigor y la SMV reiteró en su Opinión 06-26 que carece de competencia general sobre ese mercado.",
-    "date": "2026-11-16",
-    "source": "Stablecoin.com.pa",
-    "url": "https://stablecoin.com.pa/noticias/eba-asume-supervision-reservas-usdc-union-europea-12-noviembre",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Panamá",
-    "lang": "es",
-    "banks": [],
-    "tags": [
-      "banca",
-      "stablecoins",
-      "Panamá",
-      "MiCA",
-      "regulación"
     ]
   }
 ]
