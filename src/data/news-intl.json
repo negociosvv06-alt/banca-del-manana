@@ -1,23 +1,59 @@
 {
- "lastRun": "2026-12-16T13:06:27.997Z",
+ "lastRun": "2026-12-17T13:16:56.217Z",
  "sources": {
   "fed": {
    "ok": true,
-   "fetchedAt": "2026-12-16T13:06:27.997Z",
+   "fetchedAt": "2026-12-17T13:16:56.217Z",
    "count": 12
   },
   "ecb": {
    "ok": true,
-   "fetchedAt": "2026-12-16T13:06:27.997Z",
+   "fetchedAt": "2026-12-17T13:16:56.217Z",
    "count": 12
   },
   "bis": {
    "ok": true,
-   "fetchedAt": "2026-12-16T13:06:27.997Z",
+   "fetchedAt": "2026-12-17T13:16:56.217Z",
    "count": 6
   }
  },
  "items": [
+  {
+   "id": "boe-bank-rate-diciembre-2026-12",
+   "title": "El Banco de Inglaterra mantiene su tasa en 4 % por un ajustado 5-4 y deja abierta una subida en febrero",
+   "summary": "El Comité de Política Monetaria del Banco de Inglaterra votó 5-4 mantener la Bank Rate en 4 %; cuatro miembros pedían subirla a 4,25 %. La inflación del Reino Unido se mantuvo en 3,6 % en noviembre y el banco prevé que suba a cerca del 4 % a mediados de 2027 por el traslado de los precios de la energía a las facturas, aunque con un pico menor al previsto. Tras el alza de noviembre, el comité consideró que no se justificaba otra subida consecutiva, pero advirtió que podría actuar ya en febrero. La decisión sorprendió a parte del mercado, que esperaba un aumento.",
+   "date": "2026-12-17",
+   "source": "Banco de Inglaterra",
+   "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Reino Unido",
+   "lang": "es",
+   "banks": [],
+   "tags": [
+    "Banco de Inglaterra",
+    "tasas de interés",
+    "inflación",
+    "política monetaria"
+   ],
+   "manual": true
+  },
+  {
+   "id": "ecb-k3YjgzNGMxOTIuZW4uaHRtbA",
+   "title": "Monetary policy decisions",
+   "summary": "",
+   "date": "2026-12-17",
+   "source": "Banco Central Europeo (BCE)",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Zona euro",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "ECB"
+   ]
+  },
   {
    "id": "chile-bcch-ipom-diciembre-2026-12",
    "title": "El Banco Central de Chile prevé ahora una contracción del 0,5 % de la economía en 2026",
@@ -39,6 +75,22 @@
    "manual": true
   },
   {
+   "id": "bis-9uYWwtcmlzay13ZWlnaHRlZA",
+   "title": "Basel Committee finds Hong Kong SAR compliant with the Basel III credit and operational risk weighted asset standards",
+   "summary": "The Basel Committee on Banking Supervision today published assessment report on Hong Kong SAR’s implementation of the Basel III credit and operational risk weighted assets standards. Hong Kong SAR was assessed as compliant, which is the highest overall grade.",
+   "date": "2026-12-15",
+   "source": "Banco de Pagos Internacionales (BIS)",
+   "url": "https://www.bis.org/media-releases/20261215-basel-committee-finds-hong-kong-sar-compliant-basel-iii-credit-and-operational-risk-weighted",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Internacional",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "BIS"
+   ]
+  },
+  {
    "id": "chile-bcch-sube-tpm-475-2026-12",
    "title": "El Banco Central de Chile sorprende con su primera subida de tasas en cuatro años, hasta el 4,75 %",
    "summary": "El Consejo del Banco Central de Chile elevó la tasa de política monetaria en 25 puntos básicos, hasta el 4,75 %, cuando el mercado esperaba que se mantuviera en 4,5 %. La decisión no fue unánime: el vicepresidente votó por un alza de 50 puntos. El organismo justificó el movimiento en una inflación que llegó al 4,8 % interanual en noviembre y que prevé en torno al 5 % en los próximos meses, con retorno a la meta del 3 % hasta mediados de 2028, pese a la debilidad de la actividad.",
@@ -57,22 +109,6 @@
     "inflación"
    ],
    "manual": true
-  },
-  {
-   "id": "bis-9uYWwtcmlzay13ZWlnaHRlZA",
-   "title": "Basel Committee finds Hong Kong SAR compliant with the Basel III credit and operational risk weighted asset standards",
-   "summary": "The Basel Committee on Banking Supervision today published assessment report on Hong Kong SAR’s implementation of the Basel III credit and operational risk weighted assets standards. Hong Kong SAR was assessed as compliant, which is the highest overall grade.",
-   "date": "2026-12-15",
-   "source": "Banco de Pagos Internacionales (BIS)",
-   "url": "https://www.bis.org/media-releases/20261215-basel-committee-finds-hong-kong-sar-compliant-basel-iii-credit-and-operational-risk-weighted",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Internacional",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "BIS"
-   ]
   },
   {
    "id": "ecb-I1NzNhYWYyZjIuZW4uaHRtbA",
@@ -550,22 +586,6 @@
    "date": "2026-12-02",
    "source": "Banco Central Europeo (BCE)",
    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Zona euro",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "ECB"
-   ]
-  },
-  {
-   "id": "ecb-zMjVjZjlmNjk1LmVuLmh0bWw",
-   "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
-   "summary": "",
-   "date": "2026-12-02",
-   "source": "Banco Central Europeo (BCE)",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
    "category": "internacional",
    "type": "noticia",
    "country": "Zona euro",
