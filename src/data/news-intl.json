@@ -1,23 +1,55 @@
 {
- "lastRun": "2026-12-17T13:16:56.217Z",
+ "lastRun": "2026-12-18T13:10:18.124Z",
  "sources": {
   "fed": {
    "ok": true,
-   "fetchedAt": "2026-12-17T13:16:56.217Z",
+   "fetchedAt": "2026-12-18T13:10:18.124Z",
    "count": 12
   },
   "ecb": {
    "ok": true,
-   "fetchedAt": "2026-12-17T13:16:56.217Z",
+   "fetchedAt": "2026-12-18T13:10:18.124Z",
    "count": 12
   },
   "bis": {
    "ok": true,
-   "fetchedAt": "2026-12-17T13:16:56.217Z",
-   "count": 6
+   "fetchedAt": "2026-12-18T13:10:18.124Z",
+   "count": 7
   }
  },
  "items": [
+  {
+   "id": "bis-MtZXVyb3BlYW4tY2VudHJhbA",
+   "title": "Statement from Fabio Panetta, Chair of the BIS Board, on the confirmation of Pablo Hernández de Cos as European Central Bank President",
+   "summary": "The European Council has confirmed the appointment of Pablo Hernández de Cos as the next President of the European Central Bank (ECB).",
+   "date": "2026-12-18",
+   "source": "Banco de Pagos Internacionales (BIS)",
+   "url": "https://www.bis.org/media-releases/20261218-statement-fabio-panetta-chair-bis-board-confirmation-pablo-hernandez-de-cos-european-central",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Internacional",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "BIS"
+   ]
+  },
+  {
+   "id": "ecb-kzYTVmMjczNDQuZW4uaHRtbA",
+   "title": "ECB wage tracker at 2.7% in 2027",
+   "summary": "",
+   "date": "2026-12-18",
+   "source": "Banco Central Europeo (BCE)",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Zona euro",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "ECB"
+   ]
+  },
   {
    "id": "boe-bank-rate-diciembre-2026-12",
    "title": "El Banco de Inglaterra mantiene su tasa en 4 % por un ajustado 5-4 y deja abierta una subida en febrero",
@@ -52,6 +84,70 @@
    "banks": [],
    "tags": [
     "ECB"
+   ]
+  },
+  {
+   "id": "ecb-NmVjOGFiYjA3MC5lbi5odG1s",
+   "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+   "summary": "",
+   "date": "2026-12-17",
+   "source": "Banco Central Europeo (BCE)",
+   "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Zona euro",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "ECB"
+   ]
+  },
+  {
+   "id": "fed-iY3JlZzIwMjYxMjE3YS5odG0",
+   "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+   "summary": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+   "date": "2026-12-17",
+   "source": "Reserva Federal de EE. UU. (Fed)",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Estados Unidos",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "id": "fed-lbWVudDIwMjYxMjE3Yi5odG0",
+   "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "summary": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "date": "2026-12-17",
+   "source": "Reserva Federal de EE. UU. (Fed)",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Estados Unidos",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "id": "fed-lbWVudDIwMjYxMjE3YS5odG0",
+   "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+   "summary": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+   "date": "2026-12-17",
+   "source": "Reserva Federal de EE. UU. (Fed)",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Estados Unidos",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "FED"
    ]
   },
   {
@@ -548,38 +644,6 @@
    ]
   },
   {
-   "id": "ecb-hkM2FmZDJhMDUuZW4uaHRtbA",
-   "title": "ECB publishes new digital euro progress report",
-   "summary": "",
-   "date": "2026-12-02",
-   "source": "Banco Central Europeo (BCE)",
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Zona euro",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "ECB"
-   ]
-  },
-  {
-   "id": "ecb-I5OTM2ZDA3NTQuZW4uaHRtbA",
-   "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
-   "summary": "",
-   "date": "2026-12-02",
-   "source": "Banco Central Europeo (BCE)",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Zona euro",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "ECB"
-   ]
-  },
-  {
    "id": "ecb-UxNWNkNjhjYWYuZW4uaHRtbA",
    "title": "Philip R. Lane: Interview with Die Zeit",
    "summary": "",
@@ -706,54 +770,6 @@
    "date": "2026-11-24",
    "source": "Reserva Federal de EE. UU. (Fed)",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Estados Unidos",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "id": "fed-vdGhlcjIwMjYxMTIwYi5odG0",
-   "title": "Federal Reserve announces College Fed Challenge winners",
-   "summary": "Federal Reserve announces College Fed Challenge winners",
-   "date": "2026-11-20",
-   "source": "Reserva Federal de EE. UU. (Fed)",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Estados Unidos",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "id": "fed-vdGhlcjIwMjYxMTIwYS5odG0",
-   "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
-   "summary": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
-   "date": "2026-11-20",
-   "source": "Reserva Federal de EE. UU. (Fed)",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Estados Unidos",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "id": "fed-lbWVudDIwMjYxMTE5YS5odG0",
-   "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
-   "summary": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
-   "date": "2026-11-19",
-   "source": "Reserva Federal de EE. UU. (Fed)",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
    "category": "internacional",
    "type": "noticia",
    "country": "Estados Unidos",
