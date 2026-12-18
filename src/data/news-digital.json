@@ -1,5 +1,109 @@
 [
   {
+    "id": "bis-encuesta-2025-tokenizacion-cbdc-cripto-104-bancos-centrales-2026-12-18",
+    "title": "Encuesta del BIS: el 79 % de 104 bancos centrales explora CBDC o dinero mayorista tokenizado",
+    "summary": "El Banco de Pagos Internacionales publicó los resultados de su encuesta 2025 sobre tokenización, CBDC minoristas y cripto. De los 104 bancos centrales participantes, 82 trabajan en dinero de banco central mayorista tokenizado, en una CBDC minorista o en ambos, con un giro creciente hacia la versión mayorista. El informe señala que los bancos comerciales evalúan emitir stablecoins o depósitos tokenizados, que los marcos regulatorios para stablecoins siguen ampliándose y que las operaciones con activos tokenizados todavía se liquidan sobre todo en depósitos bancarios y dinero de banco central, mientras el uso de stablecoins en pagos sigue siendo limitado.",
+    "date": "2026-12-18",
+    "source": "Bank for International Settlements (BIS)",
+    "url": "https://www.bis.org/publications/cpmi-brief-14-setting-foundation---results-2025-bis-survey-tokenisation--retail-central-bank-digital",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Internacional",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "banca",
+      "CBDC",
+      "tokenización",
+      "stablecoins",
+      "bancos centrales",
+      "BIS"
+    ]
+  },
+  {
+    "id": "japon-reforma-tributaria-stablecoins-tipo-fideicomiso-circulacion-on-chain-2026-12-18",
+    "title": "Japón propone eliminar obligaciones de reporte fiscal que frenan la circulación abierta de stablecoins en yenes tipo fideicomiso",
+    "summary": "Los partidos gobernantes de Japón cerraron el esquema de reforma tributaria para el año fiscal 2027, que eximiría a los fideicomisarios de stablecoins tipo fideicomiso de reportar a la autoridad fiscal cada cambio de tenedor, un requisito incompatible con las transferencias entre billeteras. La medida aplicaría a eventos desde el 1 de enero de 2027, pero aún debe convertirse en ley en la sesión de 2027 de la Dieta. El esquema también excluiría de la categoría de crecimiento de las cuentas NISA a los fondos cotizados que inviertan en ciertos criptoactivos.",
+    "date": "2026-12-18",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/regulation/2026-12-18-japan-tax-reporting-trust-type-stablecoins-456092",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Japón",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "stablecoins",
+      "regulación",
+      "impuestos",
+      "Asia"
+    ]
+  },
+  {
+    "id": "ubs-fondo-reservas-emisores-stablecoins-genius-clase-tokenizada-2027-2026-12-17",
+    "title": "UBS lanza un fondo para gestionar reservas de emisores de stablecoins y prevé una clase tokenizada en 2027",
+    "summary": "UBS Asset Management presentó el UBS Liquid Reserves Fund, dirigido a inversionistas institucionales y en particular a emisores de stablecoins que se preparan para cumplir la ley GENIUS de EE. UU., vigente desde el 18 de enero de 2027. El fondo comenzará con clases de participación tradicionales y sumará una clase tokenizada a inicios de 2027. Con ello, el banco suizo entra en la competencia con otras gestoras como BlackRock, JPMorgan y State Street por administrar los activos que respaldan a los dólares digitales.",
+    "date": "2026-12-17",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Suiza / EE. UU.",
+    "lang": "en",
+    "banks": [
+      "UBS"
+    ],
+    "tags": [
+      "banca",
+      "stablecoins",
+      "tokenización",
+      "GENIUS Act",
+      "gestión de activos"
+    ]
+  },
+  {
+    "id": "us-bank-primera-suscripcion-fondo-con-usdc-2026-12-17",
+    "title": "U.S. Bank completa su primera suscripción a un fondo pagada con la stablecoin USDC",
+    "summary": "U.S. Bank anunció que un inversionista institucional usó USDC para suscribirse a un fondo tokenizado de Victory Park Capital que el banco administra y custodia. El banco convirtió los USDC a dólares y procesó la suscripción por el circuito habitual, de modo que los registros del fondo siguen en dólares; para inversionistas elegibles, las distribuciones también podrán pagarse en USDC a billeteras aprobadas.",
+    "date": "2026-12-17",
+    "source": "U.S. Bank (Business Wire vía FT.com)",
+    "url": "https://markets.ft.com/data/announce/detail?dockey=600-202612170800BIZWIRE_USPRX____20261217_BW273566-1",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "EE. UU.",
+    "lang": "en",
+    "banks": [
+      "U.S. Bank"
+    ],
+    "tags": [
+      "banca",
+      "stablecoins",
+      "custodia",
+      "tokenización",
+      "fondos"
+    ]
+  },
+  {
+    "id": "block-cash-app-acuerdo-doj-964-millones-ley-secreto-bancario-bitcoin-2026-12-17",
+    "title": "Block, creadora de Cash App, pagará unos 964 millones de dólares por fallas antilavado que incluyeron sus servicios de bitcoin",
+    "summary": "El Departamento de Justicia de EE. UU. y Block firmaron un acuerdo de enjuiciamiento diferido a tres años tras concluir que la empresa incumplió de forma deliberada su programa antilavado exigido por la Ley de Secreto Bancario. Según el DOJ, la falta de monitoreo de operaciones sospechosas y los débiles controles de conocimiento del cliente permitieron fraudes y lavado, en parte mediante los servicios de bitcoin de Cash App. Block pagará 964 millones de dólares entre multas y decomisos, cooperará con las investigaciones y reforzará su cumplimiento.",
+    "date": "2026-12-17",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "EE. UU.",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "banca",
+      "cumplimiento",
+      "antilavado",
+      "fintech",
+      "bitcoin"
+    ]
+  },
+  {
     "id": "mufg-mizuho-smbc-registro-negociacion-stablecoins-fsa-japon-2026-12-17",
     "title": "MUFG, Mizuho y SMBC piden registro para negociar y custodiar stablecoins en Japón, con la FSA cerca de aprobarlo",
     "summary": "Según NADA News, citada por crypto.news, los tres mayores bancos japoneses solicitaron registrarse para ofrecer compraventa y custodia de stablecoins a sus clientes, y la Agencia de Servicios Financieros se inclina a aprobarlo. Serían los primeros bancos inscritos en ese régimen, donde hoy solo figuran SBI VC Trade y Coincheck. Los bancos preparan una stablecoin conjunta emitida mediante un fideicomiso, respaldada con depósitos bancarios y limitada a usuarios verificados, con operaciones reales previstas antes de marzo de 2027.",
@@ -21,6 +125,25 @@
       "regulación",
       "custodia",
       "Asia"
+    ]
+  },
+  {
+    "id": "coinbase-tokens-11-etf-ishares-blackrock-base-2026-12-16",
+    "title": "Coinbase lanza tokens respaldados por 11 ETF iShares de BlackRock en su red Base",
+    "summary": "Coinbase empezó a ofrecer en su blockchain Base tokens que replican 11 ETF iShares de BlackRock, con exposición a acciones internacionales, bonos del Tesoro de EE. UU. y materias primas, para inversionistas de jurisdicciones elegibles. Cada token está respaldado por una participación del ETF en fideicomiso con un custodio regulado; no son participaciones del fondo y pueden negociarse las 24 horas en mercados DeFi. Para BlackRock es un nuevo canal de distribución hacia inversionistas que operan con stablecoins fuera de las cuentas de corretaje tradicionales.",
+    "date": "2026-12-16",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/tokenization/2026/12/16/blackrock-expands-reach-of-ishares-etfs-with-coinbase-s-tokenized-funds-on-base",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "EE. UU.",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "tokenización",
+      "ETF",
+      "custodia",
+      "exchanges"
     ]
   },
   {
