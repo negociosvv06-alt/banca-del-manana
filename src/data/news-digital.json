@@ -1,5 +1,49 @@
 [
   {
+    "id": "citi-preve-flujos-netos-cero-etf-cripto-2027-riesgos-criptograficos-2026-12-19",
+    "title": "Citi prevé flujos netos nulos en ETF de criptoactivos en 2027 ante temores por seguridad criptográfica",
+    "summary": "En una nota de análisis, Citigroup estimó que los ETF de criptoactivos podrían registrar flujos netos nulos durante 2027 debido al debilitamiento de la confianza institucional y a la preocupación por riesgos criptográficos vinculados a la computación cuántica y la inteligencia artificial. El informe llega tras salidas netas globales récord de 8.350 millones de dólares en productos cotizados cripto en noviembre y nuevos reembolsos en diciembre en los ETF al contado de bitcoin en Estados Unidos, aunque el banco anticipa una recuperación gradual conforme más asesores financieros y casas de bolsa integren estos instrumentos.",
+    "date": "2026-12-19",
+    "source": "Invezz",
+    "url": "https://invezz.com/ng/news/2026/12/19/citi-crypto-forecast-2027-bitcoin-ethereum-and-etf-inflow-outlook/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [
+      "Citigroup"
+    ],
+    "tags": [
+      "banca",
+      "ETF",
+      "Citigroup",
+      "cripto",
+      "seguridad cuántica",
+      "inversión institucional"
+    ]
+  },
+  {
+    "id": "sec-carta-no-accion-equiniti-bullish-conversion-acciones-tokens-2026-12-18",
+    "title": "La SEC emite carta de no acción que permite a Equiniti y Bullish convertir acciones tradicionales en tokens",
+    "summary": "La División de Finanzas Corporativas de la SEC emitió una carta de no acción indicando que no recomendará medidas de cumplimiento contra la firma de tecnología financiera Equiniti y la plataforma cripto Bullish por su programa para convertir valores elegibles entre formato tradicional y formato tokenizado en blockchain sin activar nuevos requisitos de registro bajo la Ley de Valores. Según las empresas, el cambio de formato agiliza las transferencias sin modificar los derechos del accionista ni constituir una emisión nueva, sumándose a la carta otorgada esta misma semana a WisdomTree para ETF tokenizados.",
+    "date": "2026-12-18",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "SEC",
+      "tokenización",
+      "regulación",
+      "acciones tokenizadas",
+      "Equiniti",
+      "Bullish"
+    ]
+  },
+  {
     "id": "bis-encuesta-2025-tokenizacion-cbdc-cripto-104-bancos-centrales-2026-12-18",
     "title": "Encuesta del BIS: el 79 % de 104 bancos centrales explora CBDC o dinero mayorista tokenizado",
     "summary": "El Banco de Pagos Internacionales publicó los resultados de su encuesta 2025 sobre tokenización, CBDC minoristas y cripto. De los 104 bancos centrales participantes, 82 trabajan en dinero de banco central mayorista tokenizado, en una CBDC minorista o en ambos, con un giro creciente hacia la versión mayorista. El informe señala que los bancos comerciales evalúan emitir stablecoins o depósitos tokenizados, que los marcos regulatorios para stablecoins siguen ampliándose y que las operaciones con activos tokenizados todavía se liquidan sobre todo en depósitos bancarios y dinero de banco central, mientras el uso de stablecoins en pagos sigue siendo limitado.",
@@ -37,6 +81,71 @@
       "regulación",
       "impuestos",
       "Asia"
+    ]
+  },
+  {
+    "id": "jpmorgan-posicionamiento-bitcoin-extremo-bajista-riesgo-cuantico-etf-cme-2026-12-17",
+    "title": "JPMorgan señala posicionamiento bajista récord en ETF y futuros CME de bitcoin por temores cuánticos",
+    "summary": "Analistas de JPMorgan encabezados por Nikolaos Panigirtzoglou reportaron que varios indicadores de flujos y posicionamiento en bitcoin pasaron a terreno extremadamente bajista ante la preocupación por el riesgo que la computación cuántica podría representar para la red. El interés corto y la relación put/call en el ETF IBIT de BlackRock alcanzaron máximos históricos a principios de diciembre, los ETF al contado registraron en noviembre su mayor salida mensual desde su lanzamiento y el ajuste en futuros de bitcoin del CME apunta a ser el más pronunciado registrado, aunque el banco ve probable un consenso técnico sobre firmas resistentes tras enero de 2027.",
+    "date": "2026-12-17",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [
+      "JPMorgan"
+    ],
+    "tags": [
+      "banca",
+      "JPMorgan",
+      "ETF",
+      "futuros",
+      "bitcoin",
+      "seguridad cuántica"
+    ]
+  },
+  {
+    "id": "sp-global-evaluacion-riesgo-blockchain-ethereum-primero-base-ultimo-2026-12-17",
+    "title": "S&P Global Ratings otorga a Ethereum la mejor calificación de riesgo blockchain y ubica a Base en último lugar",
+    "summary": "S&P Global Ratings publicó una evaluación de riesgo sobre cuatro redes blockchain en 12 categorías —entre ellas seguridad económica, disponibilidad operativa, descentralización y gobernanza— como parte de su guía Vault Risk Assessment para bóvedas de préstamos on-chain. Ethereum recibió la mejor puntuación posible (1 en una escala de 1 a 6, compatible con calificaciones AAA(v)), Solana y Arbitrum obtuvieron 2 (AA(v)) y la red Base de Coinbase recibió 3 (A(v)) por dependencias centralizadas e incidentes de interrupción, mientras en Solana la agencia señaló concentración en el software de validadores.",
+    "date": "2026-12-17",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Internacional",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "S&P Global",
+      "blockchain",
+      "riesgo",
+      "Ethereum",
+      "Base",
+      "DeFi"
+    ]
+  },
+  {
+    "id": "kg-financial-se-une-circle-alliance-program-pagos-stablecoins-2026-12-17",
+    "title": "La procesadora surcoreana KG Financial se suma al Circle Alliance Program para pagos con stablecoins",
+    "summary": "La empresa surcoreana de pagos KG Financial ingresó al Circle Alliance Program, la red de socios del emisor de USDC, con el propósito de incorporar tecnología de stablecoins a sus negocios de pagos móviles y pasarela de pagos. La adhesión respalda su expansión desde operaciones centradas en el won surcoreano hacia pagos transfronterizos, remesas y liquidaciones globales, así como la actualización de su billetera de activos digitales en coordinación con otros participantes de la alianza.",
+    "date": "2026-12-17",
+    "source": "The Paypers",
+    "url": "https://thepaypers.com/crypto-web3-and-cbdc/news/kg-financial-joins-circle-alliance-program-for-stablecoin-payments",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Corea del Sur",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "stablecoins",
+      "USDC",
+      "Circle",
+      "pagos",
+      "remesas",
+      "Corea del Sur"
     ]
   },
   {
