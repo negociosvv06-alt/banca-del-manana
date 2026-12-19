@@ -1,5 +1,48 @@
 [
   {
+    "id": "mef-bnp-sbp-sistema-pagos-24-7-2026-12",
+    "title": "MEF, Banco Nacional y SBP firman acuerdo para impulsar un sistema de pagos interoperable 24/7 en Panamá",
+    "summary": "El Ministerio de Economía y Finanzas (MEF), el Banco Nacional de Panamá y la Superintendencia de Bancos de Panamá (SBP) suscribieron un acuerdo interinstitucional para modernizar el Sistema Nacional de Pagos y habilitar transferencias en tiempo real las 24 horas del día, los siete días de la semana. El marco conectará a bancos, cooperativas, fintechs, procesadores de pagos y entidades públicas bajo un ecosistema administrado por el Banco Nacional, con el MEF coordinando las políticas públicas y la SBP a cargo de la regulación y supervisión. Aún no se ha anunciado fecha de entrada en operación.",
+    "date": "2026-12-18",
+    "source": "Telemetro",
+    "url": "https://www.telemetro.com/nacionales/mef-banco-nacional-y-sbp-firman-acuerdo-impulsar-pagos-y-transferencias-247-panama-n6101862",
+    "category": "pagos",
+    "type": "noticia",
+    "country": "Panamá",
+    "lang": "es",
+    "banks": [
+      "banco-nacional"
+    ],
+    "tags": [
+      "SBP",
+      "MEF",
+      "Banco Nacional",
+      "pagos 24/7",
+      "interoperabilidad",
+      "fintech"
+    ]
+  },
+  {
+    "id": "fmi-articulo-iv-panama-2026-12",
+    "title": "El FMI proyecta un crecimiento de 5 % para Panamá en 2026 y alerta sobre riesgos fiscales para el grado de inversión",
+    "summary": "Tras concluir la Consulta del Artículo IV de 2026, el Directorio Ejecutivo del Fondo Monetario Internacional estimó que el PIB de Panamá crecerá alrededor de 5 % en 2026 y entre 4 % y 5 % a mediano plazo, impulsado por el Canal, la logística, el transporte aéreo y el turismo. El organismo valoró la reducción del déficit del Sector Público No Financiero a 3.7 % del PIB en 2025, pero advirtió que desviaciones fiscales podrían afectar la confianza y el grado de inversión, además de señalar riesgos por la situación de Cobre Panamá, concesiones portuarias y sequías. Como medidas para fortalecer los ingresos fiscales, recomendó ampliar la base del ITBMS, revisar exoneraciones y evaluar un eventual aumento de la tasa general del 7 %.",
+    "date": "2026-12-18",
+    "source": "La Estrella de Panamá",
+    "url": "https://www.laestrella.com.pa/economia/fmi-ratifica-5-de-crecimiento-para-panama-en-2026-pero-alerta-por-riesgos-fiscales-mina-y-sequias-KC28082383",
+    "category": "economia",
+    "type": "noticia",
+    "country": "Panamá",
+    "lang": "es",
+    "banks": [],
+    "tags": [
+      "FMI",
+      "PIB",
+      "grado de inversión",
+      "riesgo fiscal",
+      "ITBMS"
+    ]
+  },
+  {
     "id": "sbp-enef-resultados-2026-2026-12",
     "title": "La ENEF capacitó a más de 43,000 personas en 2026 y prepara nuevas herramientas de educación financiera para 2027",
     "summary": "La Estrategia Nacional de Educación Financiera (ENEF) presentó sus resultados de 2026 tras realizar 406 talleres en 10 provincias que beneficiaron a 43,358 participantes (22,113 mujeres y 21,245 hombres), además de lograr un alcance conjunto de 14.8 millones en redes sociales. Entre los avances anunciados para fortalecer la transparencia y la calidad educativa figuran una herramienta pública de reporte en el portal Tu Balboa con Sentido y la Guía de Estándares Mínimos para Programas de Educación Financiera en Panamá.",
