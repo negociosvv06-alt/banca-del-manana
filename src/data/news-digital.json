@@ -1,5 +1,82 @@
 [
   {
+    "id": "panama-mef-banconal-sbp-acuerdo-sistema-nacional-de-pagos-2026-12-18",
+    "title": "Panamá: MEF, Banco Nacional y SBP firman acuerdo para pagos interoperables 24/7",
+    "summary": "El Ministerio de Economía y Finanzas, el Banco Nacional y la Superintendencia de Bancos suscribieron un convenio para modernizar el Sistema Nacional de Pagos. Busca conectar bancos, cooperativas, fintechs y procesadores para transacciones en tiempo real, con un ecosistema administrado por el Banco Nacional.",
+    "date": "2026-12-18",
+    "source": "Telemetro",
+    "url": "https://www.telemetro.com/nacionales/mef-banco-nacional-y-sbp-firman-acuerdo-impulsar-pagos-y-transferencias-247-panama-n6101862",
+    "country": "Panamá",
+    "lang": "es",
+    "tags": [
+      "banca",
+      "Panamá",
+      "pagos",
+      "fintech",
+      "SBP"
+    ],
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": []
+  },
+  {
+    "id": "fdic-regla-final-stablecoins-bancos-genius-2026-12-18",
+    "title": "La FDIC finaliza la regla para que bancos emitan stablecoins bajo la ley GENIUS",
+    "summary": "La junta de la FDIC aprobó el 10 de diciembre la norma final que exige a bancos estatales supervisados emitir stablecoins mediante subsidiarias, con reservas 1:1, tope de 40 % por contraparte, redención en dos días hábiles e informes periódicos. Entra en vigor el 18 de enero de 2027.",
+    "date": "2026-12-18",
+    "source": "ACA International",
+    "url": "https://www.acainternational.org/news/fdic-finalizes-rule-for-bank-issued-stablecoins-under-genius-act/",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "tags": [
+      "banca",
+      "stablecoins",
+      "regulación",
+      "FDIC",
+      "GENIUS Act"
+    ],
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": []
+  },
+  {
+    "id": "sec-deroga-reglas-610e-611-acciones-tokenizadas-2026-12-19",
+    "title": "La SEC deroga las reglas 611 y 610(e), un obstáculo para las acciones tokenizadas",
+    "summary": "La SEC votó derogar dos reglas de negociación de 2005. Efecto en 180 días tras su publicación en el Federal Register. El regulador calificó como incidental el beneficio para acciones tokenizadas; Citadel Securities se opuso por riesgo para liquidez y formación de precios.",
+    "date": "2026-12-19",
+    "source": "Cropty",
+    "url": "https://www.cropty.io/wallets/news/sec-repeals-stock-trading-rules-hindered-tokenized-shares",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "tags": [
+      "tokenización",
+      "regulación",
+      "SEC"
+    ],
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": []
+  },
+  {
+    "id": "proveedores-bancarios-cumplimiento-stablecoins-genius-2026-12-19",
+    "title": "Proveedores de servicios a bancos amplían oferta de cumplimiento para stablecoins",
+    "summary": "Infinite integró el sistema de riesgo de Socure y Bastion amplió su alianza con Capgemini ante la entrada en vigor de la ley GENIUS el 18 de enero de 2027. Una encuesta halló que 42 % de empresas medianas ha discutido, probado o usado stablecoins y 13 % las usa.",
+    "date": "2026-12-19",
+    "source": "TokenPost",
+    "url": "https://www.tokenpost.com/news/business/78951",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "tags": [
+      "banca",
+      "stablecoins",
+      "cumplimiento",
+      "GENIUS Act"
+    ],
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": []
+  },
+  {
     "id": "citi-preve-flujos-netos-cero-etf-cripto-2027-riesgos-criptograficos-2026-12-19",
     "title": "Citi prevé flujos netos nulos en ETF de criptoactivos en 2027 ante temores por seguridad criptográfica",
     "summary": "En una nota de análisis, Citigroup estimó que los ETF de criptoactivos podrían registrar flujos netos nulos durante 2027 debido al debilitamiento de la confianza institucional y a la preocupación por riesgos criptográficos vinculados a la computación cuántica y la inteligencia artificial. El informe llega tras salidas netas globales récord de 8.350 millones de dólares en productos cotizados cripto en noviembre y nuevos reembolsos en diciembre en los ETF al contado de bitcoin en Estados Unidos, aunque el banco anticipa una recuperación gradual conforme más asesores financieros y casas de bolsa integren estos instrumentos.",
@@ -3210,28 +3287,6 @@
       "América Latina",
       "prevención de lavado",
       "Brasil"
-    ]
-  },
-  {
-    "id": "straitsx-ocbc-standard-chartered-interoperabilidad-depositos-tokenizados-2026-11-19",
-    "title": "StraitsX, OCBC y Standard Chartered prueban interoperabilidad entre redes de depósitos tokenizados bajo iniciativa BLOOM",
-    "summary": "Las tres entidades completaron una prueba de concepto bajo el programa BLOOM de la Autoridad Monetaria de Singapur (MAS) para liquidar pagos en dólares fuera de horario bancario entre las plataformas separadas de depósitos tokenizados de OCBC y Standard Chartered, reduciendo acuerdos bilaterales de prefinanciamiento.",
-    "date": "2026-11-19",
-    "source": "StraitsX",
-    "url": "https://www.straitsx.com/blog-post/straitsx-ocbc-and-standard-chartered-explore-interoperability-between-tokenised-deposits-networks",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Singapur",
-    "lang": "en",
-    "banks": [
-      "OCBC",
-      "Standard Chartered"
-    ],
-    "tags": [
-      "banca",
-      "depósitos tokenizados",
-      "interoperabilidad",
-      "pagos"
     ]
   }
 ]
