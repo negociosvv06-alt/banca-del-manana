@@ -1,23 +1,39 @@
 {
- "lastRun": "2026-12-19T13:02:30.536Z",
+ "lastRun": "2026-12-20T13:08:48.011Z",
  "sources": {
   "fed": {
    "ok": true,
-   "fetchedAt": "2026-12-19T13:02:30.536Z",
+   "fetchedAt": "2026-12-20T13:08:48.011Z",
    "count": 12
   },
   "ecb": {
    "ok": true,
-   "fetchedAt": "2026-12-19T13:02:30.536Z",
+   "fetchedAt": "2026-12-20T13:08:48.011Z",
    "count": 12
   },
   "bis": {
    "ok": true,
-   "fetchedAt": "2026-12-19T13:02:30.536Z",
+   "fetchedAt": "2026-12-20T13:08:48.011Z",
    "count": 7
   }
  },
  "items": [
+  {
+   "id": "bis-MtZXVyb3BlYW4tY2VudHJhbA",
+   "title": "Statement from Fabio Panetta, Chair of the BIS Board, on the confirmation of Pablo Hernández de Cos as European Central Bank President",
+   "summary": "The European Council has confirmed the appointment of Pablo Hernández de Cos as the next President of the European Central Bank (ECB).",
+   "date": "2026-12-18",
+   "source": "Banco de Pagos Internacionales (BIS)",
+   "url": "https://www.bis.org/media-releases/20261218-statement-fabio-panetta-chair-bis-board-confirmation-pablo-hernandez-de-cos-european-central",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Internacional",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "BIS"
+   ]
+  },
   {
    "id": "boj-tasa-interes-1-5-diciembre-2026-12",
    "title": "El Banco de Japón sube su tasa de interés al 1,5 %, su nivel más alto en 31 años",
@@ -37,22 +53,6 @@
     "política monetaria"
    ],
    "manual": true
-  },
-  {
-   "id": "bis-MtZXVyb3BlYW4tY2VudHJhbA",
-   "title": "Statement from Fabio Panetta, Chair of the BIS Board, on the confirmation of Pablo Hernández de Cos as European Central Bank President",
-   "summary": "The European Council has confirmed the appointment of Pablo Hernández de Cos as the next President of the European Central Bank (ECB).",
-   "date": "2026-12-18",
-   "source": "Banco de Pagos Internacionales (BIS)",
-   "url": "https://www.bis.org/media-releases/20261218-statement-fabio-panetta-chair-bis-board-confirmation-pablo-hernandez-de-cos-european-central",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Internacional",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "BIS"
-   ]
   },
   {
    "id": "ecb-JkMjEzMjhmNzMuZW4uaHRtbA",
@@ -85,6 +85,27 @@
    "tags": [
     "ECB"
    ]
+  },
+  {
+   "id": "banrep-sube-tasa-12-5-diciembre-2026-12",
+   "title": "El Banco de la República de Colombia sube su tasa de interés 25 puntos básicos, hasta el 12,5 %",
+   "summary": "La Junta Directiva del Banco de la República elevó en 25 puntos básicos la tasa de política monetaria, hasta el 12,50 %, en una votación dividida: cuatro directores apoyaron el alza, dos prefirieron mantenerla y uno propuso recortarla en 50 puntos. El banco justificó la decisión en el repunte de la inflación anual, que pasó del 6,3 % en octubre al 6,6 % en noviembre, impulsada por alimentos y precios regulados, y en unas expectativas que siguen por encima de la meta del 3 % prevista para 2028. También mencionó el deterioro de las condiciones financieras internacionales y la reversión parcial de la apreciación del peso.",
+   "date": "2026-12-18",
+   "source": "Infobae",
+   "url": "https://www.infobae.com/colombia/2026/12/18/el-banco-de-la-republica-incremento-la-tasa-de-interes-al-1250-equivalente-a-un-aumento-de-25-puntos-basicos/",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Colombia",
+   "lang": "es",
+   "banks": [],
+   "tags": [
+    "Banco de la República",
+    "Colombia",
+    "tasas de interés",
+    "inflación",
+    "política monetaria"
+   ],
+   "manual": true
   },
   {
    "id": "boe-bank-rate-diciembre-2026-12",
