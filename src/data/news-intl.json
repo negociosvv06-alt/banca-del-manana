@@ -1,23 +1,92 @@
 {
- "lastRun": "2026-12-20T13:08:48.011Z",
+ "lastRun": "2026-12-21T13:00:38.001Z",
  "sources": {
   "fed": {
    "ok": true,
-   "fetchedAt": "2026-12-20T13:08:48.011Z",
+   "fetchedAt": "2026-12-21T13:00:38.001Z",
    "count": 12
   },
   "ecb": {
    "ok": true,
-   "fetchedAt": "2026-12-20T13:08:48.011Z",
+   "fetchedAt": "2026-12-21T13:00:38.001Z",
    "count": 12
   },
   "bis": {
    "ok": true,
-   "fetchedAt": "2026-12-20T13:08:48.011Z",
+   "fetchedAt": "2026-12-21T13:00:38.001Z",
    "count": 7
   }
  },
  "items": [
+  {
+   "id": "ecb-41MmM3M2YzNDJiLmVuLnBkZg",
+   "title": "Philip R. Lane: The December 2026 monetary policy decision",
+   "summary": "",
+   "date": "2026-12-21",
+   "source": "Banco Central Europeo (BCE)",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Zona euro",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "ECB"
+   ]
+  },
+  {
+   "id": "ecb-MzM0MmYxYzRhMS5lbi5odG1s",
+   "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+   "summary": "",
+   "date": "2026-12-21",
+   "source": "Banco Central Europeo (BCE)",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Zona euro",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "ECB"
+   ]
+  },
+  {
+   "id": "ecb-U0ZWE0YjE4M2IuZW4uaHRtbA",
+   "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+   "summary": "",
+   "date": "2026-12-21",
+   "source": "Banco Central Europeo (BCE)",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Zona euro",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "ECB"
+   ]
+  },
+  {
+   "id": "banrep-sube-tasa-12-5-diciembre-2026-12",
+   "title": "El Banco de la República de Colombia sube su tasa de interés 25 puntos básicos, hasta el 12,5 %",
+   "summary": "La Junta Directiva del Banco de la República elevó en 25 puntos básicos la tasa de política monetaria, hasta el 12,50 %, en una votación dividida: cuatro directores apoyaron el alza, dos prefirieron mantenerla y uno propuso recortarla en 50 puntos. El banco justificó la decisión en el repunte de la inflación anual, que pasó del 6,3 % en octubre al 6,6 % en noviembre, impulsada por alimentos y precios regulados, y en unas expectativas que siguen por encima de la meta del 3 % prevista para 2028. También mencionó el deterioro de las condiciones financieras internacionales y la reversión parcial de la apreciación del peso.",
+   "date": "2026-12-18",
+   "source": "Infobae",
+   "url": "https://www.infobae.com/colombia/2026/12/18/el-banco-de-la-republica-incremento-la-tasa-de-interes-al-1250-equivalente-a-un-aumento-de-25-puntos-basicos/",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Colombia",
+   "lang": "es",
+   "banks": [],
+   "tags": [
+    "Banco de la República",
+    "Colombia",
+    "tasas de interés",
+    "inflación",
+    "política monetaria"
+   ],
+   "manual": true
+  },
   {
    "id": "bis-MtZXVyb3BlYW4tY2VudHJhbA",
    "title": "Statement from Fabio Panetta, Chair of the BIS Board, on the confirmation of Pablo Hernández de Cos as European Central Bank President",
@@ -85,27 +154,6 @@
    "tags": [
     "ECB"
    ]
-  },
-  {
-   "id": "banrep-sube-tasa-12-5-diciembre-2026-12",
-   "title": "El Banco de la República de Colombia sube su tasa de interés 25 puntos básicos, hasta el 12,5 %",
-   "summary": "La Junta Directiva del Banco de la República elevó en 25 puntos básicos la tasa de política monetaria, hasta el 12,50 %, en una votación dividida: cuatro directores apoyaron el alza, dos prefirieron mantenerla y uno propuso recortarla en 50 puntos. El banco justificó la decisión en el repunte de la inflación anual, que pasó del 6,3 % en octubre al 6,6 % en noviembre, impulsada por alimentos y precios regulados, y en unas expectativas que siguen por encima de la meta del 3 % prevista para 2028. También mencionó el deterioro de las condiciones financieras internacionales y la reversión parcial de la apreciación del peso.",
-   "date": "2026-12-18",
-   "source": "Infobae",
-   "url": "https://www.infobae.com/colombia/2026/12/18/el-banco-de-la-republica-incremento-la-tasa-de-interes-al-1250-equivalente-a-un-aumento-de-25-puntos-basicos/",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Colombia",
-   "lang": "es",
-   "banks": [],
-   "tags": [
-    "Banco de la República",
-    "Colombia",
-    "tasas de interés",
-    "inflación",
-    "política monetaria"
-   ],
-   "manual": true
   },
   {
    "id": "boe-bank-rate-diciembre-2026-12",
@@ -582,38 +630,6 @@
    "manual": true
   },
   {
-   "id": "ecb-fjAyYTVjZmM4OTQuZW4ucGRm",
-   "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
-   "summary": "",
-   "date": "2026-12-04",
-   "source": "Banco Central Europeo (BCE)",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Zona euro",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "ECB"
-   ]
-  },
-  {
-   "id": "ecb-iN2NjMTI4OTc5LmVuLmh0bWw",
-   "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
-   "summary": "",
-   "date": "2026-12-04",
-   "source": "Banco Central Europeo (BCE)",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Zona euro",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "ECB"
-   ]
-  },
-  {
    "id": "fed-cmRlcnMyMDI2MTIwNGEuaHRt",
    "title": "Federal Reserve Board announces approval of application by First Bancorp",
    "summary": "Federal Reserve Board announces approval of application by First Bancorp",
@@ -683,22 +699,6 @@
     "política monetaria"
    ],
    "manual": true
-  },
-  {
-   "id": "ecb-BlYjI0YjY0MjkuZW4uaHRtbA",
-   "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
-   "summary": "",
-   "date": "2026-12-02",
-   "source": "Banco Central Europeo (BCE)",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Zona euro",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "ECB"
-   ]
   },
   {
    "id": "fed-vdGhlcjIwMjYxMjAxYS5odG0",
