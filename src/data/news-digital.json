@@ -1,5 +1,62 @@
 [
   {
+    "id": "injective-carta-sec-acciones-tokenizadas-2026-12-21",
+    "title": "Injective presenta a la SEC una carta para ampliar las exenciones a la negociación de acciones tokenizadas",
+    "summary": "La blockchain Injective anunció el 21 de diciembre que envió a la SEC una carta de 22 páginas. Propone extender el marco de exenciones, hoy limitado a plataformas con pools de liquidez de creadores de mercado automatizados, a plataformas on-chain con libro de órdenes.",
+    "date": "2026-12-21",
+    "source": "TradingView News (Bloomingbit)",
+    "url": "https://www.tradingview.com/news/bloomingbit:da6f00953094b:0-injective-files-policy-letter-with-sec-urges-broader-exemptions-for-tokenized-stock-trading/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "SEC",
+      "tokenización",
+      "regulación",
+      "acciones tokenizadas"
+    ]
+  },
+  {
+    "id": "empresas-stablecoin-controles-delitos-financieros-genius-2026-12-19",
+    "title": "Emisoras de stablecoins en EE. UU. refuerzan controles contra delitos financieros antes de la ley GENIUS",
+    "summary": "Proveedores de infraestructura como Infinite y Bastion amplían alianzas en verificación de identidad, detección de operaciones sospechosas y filtrado de sanciones, ante las obligaciones ALD/KYC similares a las bancarias. La ley GENIUS entra en vigor el 18 de enero de 2027.",
+    "date": "2026-12-19",
+    "source": "Bloomingbit (cita a PYMNTS)",
+    "url": "https://en.bloomingbit.io/feed/news/126958",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "stablecoins",
+      "GENIUS Act",
+      "cumplimiento",
+      "banca",
+      "AML"
+    ]
+  },
+  {
+    "id": "etf-bitcoin-spot-ee-uu-flujos-semana-2026-12-20",
+    "title": "ETF de bitcoin al contado en EE. UU. cierran la semana con salidas netas de USD 902 millones",
+    "summary": "Según Farside Investors, los fondos registraron USD 915 millones de salidas de lunes a jueves y una entrada neta de USD 13 millones el viernes 18, con IBIT de BlackRock captando USD 19 millones y los otros 11 fondos sumando USD 6 millones de salidas.",
+    "date": "2026-12-20",
+    "source": "CryptoSlate",
+    "url": "https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "ETF",
+      "bitcoin",
+      "flujos"
+    ]
+  },
+  {
     "id": "panama-mef-banconal-sbp-acuerdo-sistema-nacional-de-pagos-2026-12-18",
     "title": "Panamá: MEF, Banco Nacional y SBP firman acuerdo para pagos interoperables 24/7",
     "summary": "El Ministerio de Economía y Finanzas, el Banco Nacional y la Superintendencia de Bancos suscribieron un convenio para modernizar el Sistema Nacional de Pagos. Busca conectar bancos, cooperativas, fintechs y procesadores para transacciones en tiempo real, con un ecosistema administrado por el Banco Nacional.",
