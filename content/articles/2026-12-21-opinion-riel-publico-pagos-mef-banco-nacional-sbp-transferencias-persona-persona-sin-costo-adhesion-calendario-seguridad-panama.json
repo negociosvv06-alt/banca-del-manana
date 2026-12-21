@@ -1,0 +1,63 @@
+{
+  "id": "opinion-riel-publico-pagos-mef-banco-nacional-sbp-transferencias-persona-persona-sin-costo-adhesion-todos-participantes-calendario-seguridad-panama-2026-12-21",
+  "section": "opinion",
+  "type": "opinion",
+  "title": "Opinión: el acuerdo para un riel público de pagos 24/7 con transferencias entre personas sin costo es una buena noticia para Panamá, pero su promesa solo se cumplirá si todas las entidades se conectan, si hay un calendario público y si la seguridad contra fraudes se diseña desde el primer día",
+  "date": "2026-12-21",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "Ministerio de Economía y Finanzas – MEF, BNP y SBP suscriben acuerdo interinstitucional de coordinación relativo al Sistema Nacional de Pagos de la República de Panamá",
+      "url": "https://www.mef.gob.pa/2026/12/mef-bnp-y-sbp-suscriben-acuerdo-interinstitucional-de-coordinacion-relativo-al-sistema-nacional-de-pagos-de-la-republica-de-panama/",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "La Prensa – Transferencias gratuitas entre bancos: así sería el nuevo sistema de pagos",
+      "url": "https://www.prensa.com/economia/transferencias-gratuitas-entre-bancos-asi-seria-el-nuevo-sistema-de-pagos/",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "Infobae – Panamá avanza hacia un sistema de transferencias de dinero inmediatas y gratuitas",
+      "url": "https://www.infobae.com/panama/2026/12/20/panama-avanza-hacia-un-sistema-de-transferencias-de-dinero-inmediatas-y-gratuitas/",
+      "date": "2026-12-20"
+    },
+    {
+      "name": "SNIP Noticias – Panamá avanza hacia la interoperabilidad de pagos con transferencias sin costos y en tiempo real",
+      "url": "https://noticiasdepanama.com/destacado/panama-avanza-hacia-la-interoperabilidad-de-pagos-con-transferencias-sin-costos-y-en-tiempo-real/",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "TVN Noticias – Panamá tendrá un sistema de transferencias entre bancos sin costo y disponible 24/7",
+      "url": "https://www.tvn-2.com/nacionales/panama-tendra-sistema-transferencias-bancos-sin-costo_1_2276067.html",
+      "date": "2026-12-18"
+    }
+  ],
+  "body": [
+    "El viernes 18 de diciembre, el Ministerio de Economía y Finanzas (MEF), el Banco Nacional de Panamá y la Superintendencia de Bancos de Panamá (SBP) firmaron un acuerdo interinstitucional para modernizar el Sistema Nacional de Pagos. Según el comunicado del MEF, el objetivo es que bancos, cooperativas, fintechs, procesadores de pagos y entidades gubernamentales se conecten a un ecosistema interoperable, administrado por el Banco Nacional, que funcione en tiempo real las 24 horas, los siete días de la semana, con transferencias de persona a persona sin costo a través de un nuevo «riel público».",
+    "Es una buena noticia. Pero es, por ahora, un acuerdo de coordinación que fija lineamientos, roles y responsabilidades, no un servicio que usted pueda usar. Por eso creo que el debate debe pasar pronto de celebrar el anuncio a preguntar cómo se va a ejecutar.",
+    "## Lo que ya existe y lo que cambiaría",
+    "Panamá no parte de cero. Infobae recuerda que la red ACH, administrada por Telered, ya mueve dinero entre entidades afiliadas: ACH Directo funciona por ciclos en días hábiles y ACH Xpress opera en tiempo real, aunque cada institución fija sus límites y comisiones; según ese medio, algunas cobran hasta 50 centavos más ITBMS por transferencia. A eso se suman billeteras como Yappy o Kuara, que dependen de las entidades de cada red.",
+    "La diferencia está en el alcance. Según La Prensa, el superintendente Milton Ayón explicó que la nueva plataforma permitirá que servicios como Yappy, ACH o Kuara se comuniquen entre sí mediante una infraestructura común, y aclaró que no busca sustituir las plataformas privadas, sino funcionar en paralelo como alternativa pública. También precisó que la gratuidad aplica a las operaciones de persona a persona, no a la parte comercial.",
+    "La promesa es que quien cobra su salario en un banco pueda enviarle dinero a un familiar que usa una cooperativa o una billetera, sin pagar comisión.",
+    "## La adhesión es la clave",
+    "El propio comunicado del MEF pone una condición: para lograr el objetivo, «todos los participantes del sistema financiero deberán estar adheridos» al mecanismo y cumplir las disposiciones que definan la SBP y el Banco Nacional. Esa frase es, a mi juicio, la más importante del anuncio.",
+    "Una red de pagos vale por la cantidad de entidades conectadas. Si un banco grande, una cooperativa o una billetera popular queda fuera o se conecta tarde, el usuario seguirá preguntando «¿tu banco está en el sistema?», justo la barrera que se quiere eliminar.",
+    "Por eso creo que la palabra «deberán» necesita reglas claras detrás: quién está obligado, en qué plazo y qué ocurre si alguien no cumple. El MEF señala que las tres instituciones seguirán trabajando para robustecer los marcos legales, técnicos y operativos. Ahí se juega el proyecto.",
+    "## Un calendario que el público pueda seguir",
+    "Según La Prensa, Ayón indicó que la iniciativa se venía discutiendo desde hace unos cuatro o cinco años, y estimó que para finales del primer semestre de 2027 la plataforma podría estar bastante adelantada en pruebas, con la expectativa de que durante 2027 quede completamente funcional, sin fecha de arranque. SNIP Noticias señala que tampoco se anunciaron plazos de incorporación de las entidades.",
+    "Después de varios años de conversaciones, es razonable un calendario prudente. Pero el proyecto necesita hitos públicos: cuándo se publican las reglas técnicas, cuándo empiezan las pruebas y cuándo se abre al público, para que nadie confunda el anuncio con un servicio ya disponible.",
+    "## La seguridad no puede llegar después",
+    "Hay un punto que el acuerdo menciona de forma general, al hablar de transacciones «seguras», y que merece atención explícita. En los pagos inmediatos, el dinero llega en segundos y, si se envió por error o por engaño, recuperarlo es difícil. Si el servicio es gratuito y funciona de madrugada, fines de semana y feriados, también lo estará para quienes intentan estafar.",
+    "Por eso propongo que las reglas de seguridad se diseñen junto con las reglas técnicas, y no después del primer incidente. Eso incluye confirmar el nombre del beneficiario antes de enviar, mecanismos para reportar transferencias fraudulentas y campañas que recuerden que ninguna autoridad ni banco pide transferir dinero por teléfono o por mensaje.",
+    "## Lo que propongo",
+    "- **Publicar un calendario con hitos** para 2027, incluyendo pruebas, incorporación de entidades y apertura al público.",
+    "- **Definir y divulgar las reglas de adhesión**, con plazos para bancos, cooperativas, fintechs, procesadores y entidades públicas.",
+    "- **Aclarar desde ya el alcance de la gratuidad**, los límites por transferencia y cómo se financiará la operación del riel público.",
+    "- **Incorporar medidas contra el fraude y el error** desde el diseño, y explicar al usuario qué hacer si envía dinero a la persona equivocada.",
+    "## Una oportunidad para la inclusión",
+    "El acuerdo también habla de inclusión financiera, y tiene sentido: conectar a cooperativas y a proveedores distintos de la banca tradicional puede acercar los pagos digitales a quienes hoy quedan en los bordes del sistema. Pero la inclusión real se mide en uso: si una persona que cobra por una cooperativa puede recibir dinero de cualquier banco al instante y sin costo.",
+    "El acuerdo del 18 de diciembre pone a Panamá en el camino correcto. Ahora toca convertirlo en un servicio confiable, con todos adentro, fechas conocidas y la seguridad como parte del diseño.",
+    "Opinión editorial de Banca del Mañana. No representa a ninguna institución financiera ni constituye asesoría legal, financiera o de inversión."
+  ]
+}
