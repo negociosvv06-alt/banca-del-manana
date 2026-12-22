@@ -1,19 +1,19 @@
 {
- "lastRun": "2026-12-21T13:00:38.001Z",
+ "lastRun": "2026-12-22T13:05:09.076Z",
  "sources": {
   "fed": {
    "ok": true,
-   "fetchedAt": "2026-12-21T13:00:38.001Z",
+   "fetchedAt": "2026-12-22T13:05:09.076Z",
    "count": 12
   },
   "ecb": {
    "ok": true,
-   "fetchedAt": "2026-12-21T13:00:38.001Z",
+   "fetchedAt": "2026-12-22T13:05:09.076Z",
    "count": 12
   },
   "bis": {
    "ok": true,
-   "fetchedAt": "2026-12-21T13:00:38.001Z",
+   "fetchedAt": "2026-12-22T13:05:09.076Z",
    "count": 7
   }
  },
@@ -64,6 +64,22 @@
    "banks": [],
    "tags": [
     "ECB"
+   ]
+  },
+  {
+   "id": "fed-iY3JlZzIwMjYxMjIxYS5odG0",
+   "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+   "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+   "date": "2026-12-21",
+   "source": "Reserva Federal de EE. UU. (Fed)",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Estados Unidos",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "FED"
    ]
   },
   {
@@ -795,22 +811,6 @@
    "date": "2026-11-25",
    "source": "Reserva Federal de EE. UU. (Fed)",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Estados Unidos",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "id": "fed-ldGFyeTIwMjYxMTI0YS5odG0",
-   "title": "Minutes of the Board s discount rate meetings on October 19 and October 28, 2026",
-   "summary": "Minutes of the Board s discount rate meetings on October 19 and October 28, 2026",
-   "date": "2026-11-24",
-   "source": "Reserva Federal de EE. UU. (Fed)",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
    "category": "internacional",
    "type": "noticia",
    "country": "Estados Unidos",
