@@ -1,5 +1,44 @@
 [
   {
+    "id": "amf-banque-de-france-grupo-tokenizacion-2026-12-22",
+    "title": "Francia publica las recomendaciones de su grupo estratégico para impulsar las finanzas tokenizadas en Europa",
+    "summary": "La AMF, el Banque de France y el Tesoro francés publicaron el informe del Grupo Estratégico de Innovación y Tokenización, creado en marzo de 2026. Recomienda desarrollar monedas tokenizadas en euros, públicas y privadas (stablecoins y depósitos tokenizados), para liquidar operaciones, y advierte sobre la resiliencia operativa y la ciberseguridad frente a la IA y la computación cuántica.",
+    "date": "2026-12-22",
+    "source": "AMF (Francia)",
+    "url": "https://www.amf-france.org/en/news-publications/news-releases/amf-news-releases/strategic-group-innovation-and-tokenisation-publishes-its-recommendations-aimed-strengthening",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Francia / UE",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "banca",
+      "tokenización",
+      "regulación",
+      "depósitos tokenizados",
+      "stablecoins",
+      "Banque de France"
+    ]
+  },
+  {
+    "id": "etf-bitcoin-contado-salidas-217-millones-2026-12-21",
+    "title": "ETF de bitcoin al contado en EE. UU. registran salidas netas de USD 217 millones el 21 de diciembre",
+    "summary": "Según datos de SoSoValue citados por Phemex News, los ETF de bitcoin al contado sumaron salidas netas de USD 217 millones el 21 de diciembre. IBIT de BlackRock lideró los reembolsos con USD 102 millones; el Bitcoin Mini Trust de Grayscale encabezó las entradas con USD 8,68 millones. Los activos totales bajo gestión son de unos USD 51.191 millones.",
+    "date": "2026-12-21",
+    "source": "Phemex News (datos SoSoValue)",
+    "url": "https://phemex.com/news/article/spot-bitcoin-etfs-bleed-217m-as-blackrocks-ibit-leads-outflows-grayscale-btc-tops-inflows-107300",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "ETF",
+      "bitcoin",
+      "BlackRock"
+    ]
+  },
+  {
     "id": "injective-carta-sec-acciones-tokenizadas-2026-12-21",
     "title": "Injective presenta a la SEC una carta para ampliar las exenciones a la negociación de acciones tokenizadas",
     "summary": "La blockchain Injective anunció el 21 de diciembre que envió a la SEC una carta de 22 páginas. Propone extender el marco de exenciones, hoy limitado a plataformas con pools de liquidez de creadores de mercado automatizados, a plataformas on-chain con libro de órdenes.",
