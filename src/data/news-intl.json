@@ -1,23 +1,44 @@
 {
- "lastRun": "2026-12-22T13:05:09.076Z",
+ "lastRun": "2026-12-23T13:09:05.059Z",
  "sources": {
   "fed": {
    "ok": true,
-   "fetchedAt": "2026-12-22T13:05:09.076Z",
+   "fetchedAt": "2026-12-23T13:09:05.059Z",
    "count": 12
   },
   "ecb": {
    "ok": true,
-   "fetchedAt": "2026-12-22T13:05:09.076Z",
+   "fetchedAt": "2026-12-23T13:09:05.059Z",
    "count": 12
   },
   "bis": {
    "ok": true,
-   "fetchedAt": "2026-12-22T13:05:09.076Z",
+   "fetchedAt": "2026-12-23T13:09:05.059Z",
    "count": 7
   }
  },
  "items": [
+  {
+   "id": "rba-minutas-politica-monetaria-diciembre-2026-12",
+   "title": "El Banco de la Reserva de Australia defiende mantener una política restrictiva tras pausar su tasa en 4.85 %",
+   "summary": "Las minutas de la reunión del 7 y 8 de diciembre del Consejo de Política Monetaria del Reserve Bank of Australia (RBA), publicadas el 22 de diciembre, mostraron que la inflación sigue siendo elevada y generalizada, con proyecciones de permanecer sobre el 3 % hasta fines de 2027. Dado el rezago con el que operan las alzas aplicadas en 2026 —en particular las de septiembre y noviembre—, los miembros concluyeron que convenía mantener la tasa sin cambios por ahora para evaluar nuevos datos, manteniendo condiciones financieras restrictivas hasta encauzar la inflación hacia la meta.",
+   "date": "2026-12-22",
+   "source": "Reserve Bank of Australia (RBA)",
+   "url": "https://www.rba.gov.au/monetary-policy/rba-board-minutes/2026/2026-12-08.html",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Australia",
+   "lang": "es",
+   "banks": [],
+   "tags": [
+    "RBA",
+    "Australia",
+    "tasas de interés",
+    "inflación",
+    "política monetaria"
+   ],
+   "manual": true
+  },
   {
    "id": "ecb-41MmM3M2YzNDJiLmVuLnBkZg",
    "title": "Philip R. Lane: The December 2026 monetary policy decision",
