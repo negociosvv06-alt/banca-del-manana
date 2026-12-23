@@ -1,0 +1,47 @@
+{
+  "id": "woori-bank-banco-nativo-ia-250-agentes-prestamos-go-ai-microsoft-nube-privada-ciberseguridad-panama-2026-12-23",
+  "section": "fintech",
+  "type": "analisis",
+  "title": "Woori Bank apuesta a ser un «banco nativo de IA» en tres años con agentes que acortan préstamos de 10 a 6 días y Go.AI se alía con Microsoft para operar IA privada en finanzas: qué enseña el salto al núcleo bancario y qué cuidar en Panamá",
+  "date": "2026-12-23",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "The Herald Business – Woori Bank aims to become 'AI-native bank' within three years",
+      "url": "https://biz.heraldcorp.com/article/10976381",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "CHOSUNBIZ – Woori Bank expands AI agents into core banking operations",
+      "url": "https://biz.chosun.com/en/en-finance/2026/12/21/ZA4FC5Z3YFB4PNNLV3TZLDFXRM/",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "FinTech Global – Go.AI and Microsoft team up on private AI for finance",
+      "url": "https://fintech.global/2026/12/22/go-ai-and-microsoft-team-up-on-private-ai-for-finance/",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "Panamá América – Superintendencia de Bancos se apoyará en la IA para fortalecer supervisión bancaria",
+      "url": "https://www.panamaamerica.com.pa/economia/superintendencia-de-bancos-se-apoyara-en-la-ia-para-fortalecer-supervision-bancaria-1264752",
+      "date": "2026-08-01"
+    }
+  ],
+  "body": [
+    "Durante los últimos dos años, la inteligencia artificial (IA) en la banca sirvió sobre todo para responder preguntas frecuentes o ayudar a un colaborador a redactar correos. Dos anuncios de esta semana muestran el siguiente escalón: llevar agentes de IA directo al núcleo operativo del banco, donde se arman expedientes de crédito y se ejecutan flujos de trabajo internos. El lunes 21 de diciembre, el surcoreano Woori Bank declaró su plan para convertirse en un «banco nativo de IA» en tres años; al día siguiente, el martes 22, la firma de infraestructura Go.AI anunció una alianza con Microsoft para llevar agentes de IA privados a instituciones financieras en entornos aislados.",
+    "## Woori Bank: menos trámites repetitivos, decisión humana al final",
+    "Según The Herald Business y CHOSUNBIZ, Woori Bank busca que la IA deje de ser solo un apoyo aislado y pase a ejecutar tareas operativas de rutina —reunir información en varios sistemas, analizar datos y preparar documentos— para que el personal dedique más tiempo a atender clientes y ejercer criterio profesional. Para lograrlo, el banco no empezó ayer: desde 2023 reestructuró más de 10 millones de piezas de conocimiento interno, entre reglamentos, guías, manuales y documentos oficiales, en formatos que los modelos pueden leer.",
+    "Sobre esa base, instaló más de 470 unidades de procesamiento gráfico (GPU) en su propio centro de datos y conectó a sus agentes con más de 360 funciones internas, como consultas de clientes, historial de transacciones, límites de crédito, tasas de interés y avalúos de garantías. La entidad ya desplegó más de 150 agentes de IA en áreas clave este año y planea sumar más de 100 antes del segundo trimestre del próximo año, para operar alrededor de 250 agentes en total.",
+    "Las metas de tiempo explican por qué la banca global mira este modelo con atención. Woori Bank proyecta reducir el trámite promedio de un préstamo corporativo de 10 días hábiles a 6, bajar la preparación de una consulta de 150 a 30 minutos y acortar la redacción de propuestas financieras de 160 a 60 minutos. Con ello espera liberar más de 700,000 horas de trabajo al año y elevar en cerca de 30 % la productividad de sus áreas centrales.",
+    "Un detalle decisivo del anuncio es dónde queda el límite: aunque el agente prepara el expediente, el empleado conserva la autoridad y la responsabilidad de la decisión final, revisando y aprobando cada entregable. Además, el banco implementó controles internos para proteger datos personales y sensibles, gestionar permisos por usuario y restringir el alcance de cada agente.",
+    "## La lección incómoda del mismo día: los proveedores también cuentan",
+    "La presentación de Woori Bank dejó otra enseñanza que ningún banco ni cliente debe pasar por alto. Antes de detallar su estrategia de IA, el presidente de la entidad, Jeong Jin-wan, pidió disculpas por una brecha ocurrida el 15 de diciembre en el sistema de solicitudes para servicios de socios externos. Según CHOSUNBIZ, el incidente expuso 14,175 registros con nombres, teléfonos y correos electrónicos de 738 solicitantes y 13,437 empleados, aunque no se estima que se hayan filtrado números de identificación ni transacciones financieras. La coincidencia recuerda algo elemental: automatizar procesos internos no sirve de nada si el perímetro con terceros queda débil.",
+    "## Go.AI y Microsoft: IA en entornos aislados para un sector regulado",
+    "No todos los bancos pueden comprar cientos de GPU para un centro de datos propio. Ahí entra la otra vía que cobró fuerza el 22 de diciembre: la alianza entre Go.AI y Microsoft, reportada por FinTech Global. El acuerdo integra el sistema operativo de IA privada Go.OS sobre entornos segregados de Microsoft Azure, usando modelos de Microsoft Foundry y controles de acceso e identidad de Microsoft Entra ID.",
+    "El objetivo es resolver uno de los mayores frenos en bancos y aseguradoras: sumar agentes capaces de ejecutar tareas de varios pasos sin perder el control sobre los datos ni abrir brechas frente a auditorías de riesgo, compras y seguridad de la información. Como resumió Mike Gaal, vicepresidente de Microsoft, la nueva fase de la IA financiera consiste en agentes que toman acciones reales, lo que exige gobernanza y supervisión diseñadas desde el inicio.",
+    "## Qué significa este cambio para clientes y bancos en Panamá",
+    "En Panamá, la discusión sobre IA y control avanza en paralelo. En agosto de 2026, el superintendente de Bancos de Panamá, Milton Ayón, explicó ante la Comisión de Presupuesto de la Asamblea Nacional —según publicó Panamá América— que la Superintendencia de Bancos de Panamá (SBP) conforma un equipo multidisciplinario de IA para modernizar su supervisión tecnológica (suptech) y detectar patrones anómalos de riesgo, advirtiendo a la vez que la ciberseguridad es el mayor desafío estratégico del sistema financiero nacional.",
+    "Para el usuario común y las pymes en Panamá, que un banco adopte agentes internos puede traducirse en menos filas y respuestas más rápidas al pedir un préstamo, renovar una línea de crédito o gestionar un reclamo. Pero el beneficio solo es real si viene acompañado de tres garantías básicas: que una persona con criterio revise y responda por las decisiones que afectan su dinero, que los datos personales estén segregados con permisos estrictos —incluyendo a proveedores externos— y que el cliente reciba explicaciones claras cuando una solicitud se demora o se rechaza. Antes de contratar o compartir documentos digitales con cualquier entidad o plataforma financiera, conviene revisar su política de privacidad, verificar canales oficiales y exigir siempre atención humana cuando un trámite automático no resuelve el problema."
+  ]
+}
