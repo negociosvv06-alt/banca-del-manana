@@ -1,5 +1,130 @@
 [
   {
+    "id": "congreso-eeuu-criptografia-poscuantica-banca-cripto-2026-12-23",
+    "title": "Legisladores de EE. UU. urgen a la banca y al sector cripto a acelerar la adopción de criptografía poscuántica",
+    "summary": "Los líderes bipartidistas de los comités de Servicios Financieros e Inteligencia de la Cámara de Representantes de EE. UU. enviaron una carta a gremios bancarios y de criptoactivos pidiendo una transición urgente hacia criptografía poscuántica. Advirtieron que el avance de la inteligencia artificial eleva los riesgos de ciberataques y calificaron la migración como una misión crítica para la economía y la seguridad nacional.",
+    "date": "2026-12-23",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "banca",
+      "regulación",
+      "ciberseguridad",
+      "computación cuántica",
+      "Estados Unidos"
+    ]
+  },
+  {
+    "id": "ecuador-asamblea-reforma-stablecoins-banco-central-2026-12-23",
+    "title": "Ecuador aprueba reforma legal para implementar stablecoins de pago en una plataforma del Banco Central",
+    "summary": "La Asamblea Nacional de Ecuador aprobó una reforma al Código Orgánico Monetario y Financiero que ordena al Banco Central del Ecuador desarrollar en un plazo de dos años una infraestructura tecnológica para pagos en tiempo real con stablecoins. La norma busca agilizar pagos locales y remesas internacionales con liquidación final en dólares dentro del sistema financiero, exigiendo emisores regulados y reservas auditadas.",
+    "date": "2026-12-23",
+    "source": "Diario El Mercurio",
+    "url": "https://elmercurio.com.ec/actualidad/2026/12/23/que-son-las-stablecoins-y-por-que-generan-alarma-en-ecuador/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Ecuador",
+    "lang": "es",
+    "banks": [],
+    "tags": [
+      "banca",
+      "stablecoins",
+      "regulación",
+      "Banco Central",
+      "América Latina"
+    ]
+  },
+  {
+    "id": "brasil-banco-central-cvm-supervision-conjunta-tokenizacion-2026-12-23",
+    "title": "El Banco Central de Brasil se suma como observador al programa piloto de tokenización de la CVM",
+    "summary": "El Banco Central de Brasil participará como observador técnico en el Grupo de Trabajo de Tokenización y el Programa Piloto DLT de la Comissão de Valores Mobiliários (CVM), según anunció el regulador bursátil. La coordinación responde además a una orden del Supremo Tribunal Federal para crear antes del 15 de enero de 2027 un foro permanente de supervisión conjunta sobre activos tokenizados y criptoactivos.",
+    "date": "2026-12-23",
+    "source": "Territorio Blockchain",
+    "url": "https://territorioblockchain.com/en/brazil-central-bank-joins-cvm-tokenization-tests-observer/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Brasil",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "banca",
+      "tokenización",
+      "regulación",
+      "Banco Central",
+      "CVM",
+      "América Latina"
+    ]
+  },
+  {
+    "id": "vaneck-fondo-monetario-tokenizado-ethereum-genius-2026-12-22",
+    "title": "VanEck presenta un fondo del mercado monetario tokenizado en Ethereum alineado con la ley GENIUS",
+    "summary": "La gestora estadounidense VanEck, con 244.000 millones de dólares bajo gestión, presentó ante la SEC el fondo gubernamental tokenizado VanEck Automated U.S. Government Liquidity Trust (VLTXX) junto a Superstate. Sus participaciones se emitirán inicialmente en Ethereum bajo el token VAULT, con inversión mínima de 1.000 dólares y cartera en efectivo, bonos del Tesoro de corto plazo y repos compatibles con las exigencias de reservas de la ley GENIUS para emisores de stablecoins.",
+    "date": "2026-12-22",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "tokenización",
+      "stablecoins",
+      "ley GENIUS",
+      "SEC",
+      "Ethereum"
+    ]
+  },
+  {
+    "id": "bancos-superan-hedge-funds-tenencias-etf-bitcoin-eeuu-2026-12-22",
+    "title": "Los bancos superan a los fondos de cobertura en tenencias de ETF de bitcoin al contado en EE. UU.",
+    "summary": "Las tenencias bancarias en ETF de bitcoin al contado en Estados Unidos crecieron un 72 % trimestral hasta unos 51.900 BTC equivalentes al cierre del tercer trimestre de 2026, situando a la banca en el segundo lugar entre inversores institucionales por delante de los hedge funds. En conjunto, las instituciones concentraron un récord del 27,6 % del bitcoin en estos fondos, unos 29.780 millones de dólares, con los asesores de inversión todavía en primer lugar.",
+    "date": "2026-12-22",
+    "source": "TokenPost",
+    "url": "https://www.tokenpost.com/news/investing/80940",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [
+      "Wells Fargo"
+    ],
+    "tags": [
+      "banca",
+      "ETF",
+      "bitcoin",
+      "inversores institucionales",
+      "Estados Unidos"
+    ]
+  },
+  {
+    "id": "binance-kgi-financial-bnb-chain-acuerdo-tokenizacion-banca-2026-12-22",
+    "title": "Binance, KGI Financial y BNB Chain firman acuerdo para explorar tokenización de activos y servicios bancarios digitales",
+    "summary": "Binance, el grupo financiero taiwanés KGI Financial y BNB Chain suscribieron un memorando de entendimiento para estudiar oportunidades de colaboración entre banca tradicional y activos digitales. El marco contempla proyectos en tokenización de activos del mundo real (RWA), servicios bancarios de activos digitales, infraestructura de stablecoins, gestión de tesorería y pagos transfronterizos.",
+    "date": "2026-12-22",
+    "source": "PR Newswire",
+    "url": "https://www.prnewswire.com/news-releases/binance-kgi-financial-and-bnb-chain-sign-mou-to-explore-tokenization-and-digital-asset-solutions-302973728.html",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Taiwán / Global",
+    "lang": "en",
+    "banks": [
+      "KGI Financial"
+    ],
+    "tags": [
+      "banca",
+      "tokenización",
+      "RWA",
+      "stablecoins",
+      "exchanges"
+    ]
+  },
+  {
     "id": "amf-banque-de-france-grupo-tokenizacion-2026-12-22",
     "title": "Francia publica las recomendaciones de su grupo estratégico para impulsar las finanzas tokenizadas en Europa",
     "summary": "La AMF, el Banque de France y el Tesoro francés publicaron el informe del Grupo Estratégico de Innovación y Tokenización, creado en marzo de 2026. Recomienda desarrollar monedas tokenizadas en euros, públicas y privadas (stablecoins y depósitos tokenizados), para liquidar operaciones, y advierte sobre la resiliencia operativa y la ciberseguridad frente a la IA y la computación cuántica.",
@@ -58,23 +183,23 @@
     ]
   },
   {
-    "id": "empresas-stablecoin-controles-delitos-financieros-genius-2026-12-19",
-    "title": "Emisoras de stablecoins en EE. UU. refuerzan controles contra delitos financieros antes de la ley GENIUS",
-    "summary": "Proveedores de infraestructura como Infinite y Bastion amplían alianzas en verificación de identidad, detección de operaciones sospechosas y filtrado de sanciones, ante las obligaciones ALD/KYC similares a las bancarias. La ley GENIUS entra en vigor el 18 de enero de 2027.",
-    "date": "2026-12-19",
-    "source": "Bloomingbit (cita a PYMNTS)",
-    "url": "https://en.bloomingbit.io/feed/news/126958",
+    "id": "senado-eeuu-confirma-comisionados-sec-cftc-cripto-2026-12-20",
+    "title": "El Senado de EE. UU. confirma nuevos comisionados bipartidistas para la SEC y la CFTC ante la agenda cripto",
+    "summary": "El Senado estadounidense confirmó a Kristin Johnson y Steven Levine como comisionados de la SEC, y a Matthew Rowland y Nathan Anonick para la CFTC, completando el liderazgo bipartidista de ambos reguladores. Los nombramientos llegan en un momento clave para definir normas de tokenización en la SEC y ampliar la supervisión de criptoactivos y mercados de predicción en la CFTC.",
+    "date": "2026-12-20",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
     "category": "activos-digitales",
     "type": "noticia",
     "country": "Estados Unidos",
     "lang": "en",
     "banks": [],
     "tags": [
-      "stablecoins",
-      "GENIUS Act",
-      "cumplimiento",
-      "banca",
-      "AML"
+      "regulación",
+      "SEC",
+      "CFTC",
+      "tokenización",
+      "Estados Unidos"
     ]
   },
   {
@@ -96,44 +221,24 @@
     ]
   },
   {
-    "id": "panama-mef-banconal-sbp-acuerdo-sistema-nacional-de-pagos-2026-12-18",
-    "title": "Panamá: MEF, Banco Nacional y SBP firman acuerdo para pagos interoperables 24/7",
-    "summary": "El Ministerio de Economía y Finanzas, el Banco Nacional y la Superintendencia de Bancos suscribieron un convenio para modernizar el Sistema Nacional de Pagos. Busca conectar bancos, cooperativas, fintechs y procesadores para transacciones en tiempo real, con un ecosistema administrado por el Banco Nacional.",
-    "date": "2026-12-18",
-    "source": "Telemetro",
-    "url": "https://www.telemetro.com/nacionales/mef-banco-nacional-y-sbp-firman-acuerdo-impulsar-pagos-y-transferencias-247-panama-n6101862",
-    "country": "Panamá",
-    "lang": "es",
-    "tags": [
-      "banca",
-      "Panamá",
-      "pagos",
-      "fintech",
-      "SBP"
-    ],
+    "id": "empresas-stablecoin-controles-delitos-financieros-genius-2026-12-19",
+    "title": "Emisoras de stablecoins en EE. UU. refuerzan controles contra delitos financieros antes de la ley GENIUS",
+    "summary": "Proveedores de infraestructura como Infinite y Bastion amplían alianzas en verificación de identidad, detección de operaciones sospechosas y filtrado de sanciones, ante las obligaciones ALD/KYC similares a las bancarias. La ley GENIUS entra en vigor el 18 de enero de 2027.",
+    "date": "2026-12-19",
+    "source": "Bloomingbit (cita a PYMNTS)",
+    "url": "https://en.bloomingbit.io/feed/news/126958",
     "category": "activos-digitales",
     "type": "noticia",
-    "banks": []
-  },
-  {
-    "id": "fdic-regla-final-stablecoins-bancos-genius-2026-12-18",
-    "title": "La FDIC finaliza la regla para que bancos emitan stablecoins bajo la ley GENIUS",
-    "summary": "La junta de la FDIC aprobó el 10 de diciembre la norma final que exige a bancos estatales supervisados emitir stablecoins mediante subsidiarias, con reservas 1:1, tope de 40 % por contraparte, redención en dos días hábiles e informes periódicos. Entra en vigor el 18 de enero de 2027.",
-    "date": "2026-12-18",
-    "source": "ACA International",
-    "url": "https://www.acainternational.org/news/fdic-finalizes-rule-for-bank-issued-stablecoins-under-genius-act/",
     "country": "Estados Unidos",
     "lang": "en",
+    "banks": [],
     "tags": [
-      "banca",
       "stablecoins",
-      "regulación",
-      "FDIC",
-      "GENIUS Act"
-    ],
-    "category": "activos-digitales",
-    "type": "noticia",
-    "banks": []
+      "GENIUS Act",
+      "cumplimiento",
+      "banca",
+      "AML"
+    ]
   },
   {
     "id": "sec-deroga-reglas-610e-611-acciones-tokenizadas-2026-12-19",
@@ -194,6 +299,46 @@
       "seguridad cuántica",
       "inversión institucional"
     ]
+  },
+  {
+    "id": "panama-mef-banconal-sbp-acuerdo-sistema-nacional-de-pagos-2026-12-18",
+    "title": "Panamá: MEF, Banco Nacional y SBP firman acuerdo para pagos interoperables 24/7",
+    "summary": "El Ministerio de Economía y Finanzas, el Banco Nacional y la Superintendencia de Bancos suscribieron un convenio para modernizar el Sistema Nacional de Pagos. Busca conectar bancos, cooperativas, fintechs y procesadores para transacciones en tiempo real, con un ecosistema administrado por el Banco Nacional.",
+    "date": "2026-12-18",
+    "source": "Telemetro",
+    "url": "https://www.telemetro.com/nacionales/mef-banco-nacional-y-sbp-firman-acuerdo-impulsar-pagos-y-transferencias-247-panama-n6101862",
+    "country": "Panamá",
+    "lang": "es",
+    "tags": [
+      "banca",
+      "Panamá",
+      "pagos",
+      "fintech",
+      "SBP"
+    ],
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": []
+  },
+  {
+    "id": "fdic-regla-final-stablecoins-bancos-genius-2026-12-18",
+    "title": "La FDIC finaliza la regla para que bancos emitan stablecoins bajo la ley GENIUS",
+    "summary": "La junta de la FDIC aprobó el 10 de diciembre la norma final que exige a bancos estatales supervisados emitir stablecoins mediante subsidiarias, con reservas 1:1, tope de 40 % por contraparte, redención en dos días hábiles e informes periódicos. Entra en vigor el 18 de enero de 2027.",
+    "date": "2026-12-18",
+    "source": "ACA International",
+    "url": "https://www.acainternational.org/news/fdic-finalizes-rule-for-bank-issued-stablecoins-under-genius-act/",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "tags": [
+      "banca",
+      "stablecoins",
+      "regulación",
+      "FDIC",
+      "GENIUS Act"
+    ],
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": []
   },
   {
     "id": "sec-carta-no-accion-equiniti-bullish-conversion-acciones-tokens-2026-12-18",
@@ -3343,46 +3488,6 @@
       "CBDC",
       "banco central",
       "tokenización"
-    ]
-  },
-  {
-    "id": "straitsx-ocbc-piloto-pagos-b2b-stablecoins-cuentas-bancarias-2026-11-23",
-    "title": "StraitsX y OCBC prueban pagos B2B transfronterizos con stablecoins liquidados directo en cuentas bancarias",
-    "summary": "StraitsX y el banco singapurense OCBC lanzaron un piloto con NTT DOCOMO ASIA que conecta la infraestructura de direcciones dedicadas y cumplimiento on-chain de StraitsX con la relación bancaria y conversión fiduciaria de OCBC, permitiendo a empresas recibir cobros transfronterizos con stablecoins sin gestionar billeteras propias.",
-    "date": "2026-11-23",
-    "source": "StraitsX",
-    "url": "https://www.straitsx.com/blog-post/straitsx-and-ocbc-pilot-cross-border-stablecoin-payments-into-business-bank-accounts",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Singapur",
-    "lang": "en",
-    "banks": [
-      "OCBC"
-    ],
-    "tags": [
-      "banca",
-      "stablecoins",
-      "pagos",
-      "liquidación"
-    ]
-  },
-  {
-    "id": "brasil-propone-mercosur-coordinar-rastreo-cripto-crimen-2026-11-23",
-    "title": "Brasil propone en el Mercosur coordinar el rastreo, custodia y decomiso de criptoactivos vinculados al crimen organizado",
-    "summary": "Durante la LXIV Reunión de Ministros de Justicia del Mercosur en Montevideo, Brasil propuso a Argentina, Paraguay, Uruguay y Chile ampliar la capacitación conjunta y articular protocolos de identificación, rastreo, custodia y decomiso de criptomonedas para cortar el financiamiento ilícito transnacional.",
-    "date": "2026-11-23",
-    "source": "CriptoNoticias",
-    "url": "https://www.criptonoticias.com/regulacion/brasil-mercosur-coordinar-rastreo-criptomonedas-crimen/",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "América Latina",
-    "lang": "es",
-    "banks": [],
-    "tags": [
-      "regulación",
-      "América Latina",
-      "prevención de lavado",
-      "Brasil"
     ]
   }
 ]
