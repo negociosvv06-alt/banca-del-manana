@@ -1,23 +1,82 @@
 {
- "lastRun": "2026-12-23T13:09:05.059Z",
+ "lastRun": "2026-12-24T13:03:26.515Z",
  "sources": {
   "fed": {
    "ok": true,
-   "fetchedAt": "2026-12-23T13:09:05.059Z",
+   "fetchedAt": "2026-12-24T13:03:26.515Z",
    "count": 12
   },
   "ecb": {
    "ok": true,
-   "fetchedAt": "2026-12-23T13:09:05.059Z",
+   "fetchedAt": "2026-12-24T13:03:26.515Z",
    "count": 12
   },
   "bis": {
    "ok": true,
-   "fetchedAt": "2026-12-23T13:09:05.059Z",
+   "fetchedAt": "2026-12-24T13:03:26.515Z",
    "count": 7
   }
  },
  "items": [
+  {
+   "id": "bce-stournaras-pausa-tasas-2026-12",
+   "title": "Stournaras anticipa que el BCE probablemente pausará las alzas de tasas en su próxima reunión",
+   "summary": "En declaraciones difundidas el 24 de diciembre, el miembro del Consejo de Gobierno del Banco Central Europeo y gobernador del banco central de Grecia, Yannis Stournaras, señaló que tras tres incrementos acumulados de 75 puntos básicos es muy probable que el BCE haga una pausa en su próxima reunión para evaluar los datos entrantes, especialmente la evolución de los precios de la energía. Descartó por ahora una respuesta más agresiva para buscar un aterrizaje suave que reduzca la inflación sin dañar la economía real ni el sistema bancario, aunque subrayó que la entidad no puede comprometerse de antemano ante la elevada incertidumbre.",
+   "date": "2026-12-24",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/economy/policy/articles/ecb-very-likely-pause-rate-110721128.html",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Zona euro",
+   "lang": "es",
+   "banks": [],
+   "tags": [
+    "BCE",
+    "tasas de interés",
+    "inflación",
+    "política monetaria",
+    "Zona euro"
+   ],
+   "manual": true
+  },
+  {
+   "id": "ecb-UyYzk4MWFlZjYuZW4uaHRtbA",
+   "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+   "summary": "",
+   "date": "2026-12-24",
+   "source": "Banco Central Europeo (BCE)",
+   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Zona euro",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "ECB"
+   ]
+  },
+  {
+   "id": "fed-inflacion-pce-noviembre-alzas-2027-2026-12",
+   "title": "La inflación PCE de EE. UU. sube a 3.8 % en noviembre y refuerza expectativas de nuevas alzas de la Fed en 2027",
+   "summary": "El índice de precios del gasto en consumo personal (PCE) de Estados Unidos —el indicador preferido por la Reserva Federal— se ubicó en 3.8 % interanual en noviembre, por encima del 3.7 % previsto, mientras la inflación subyacente aceleró a 3.4 %, su mayor nivel desde noviembre de 2023. El dato, publicado el 23 de diciembre tras la segunda subida de tasas aplicada por la Fed este año, consolidó las apuestas del mercado a un nuevo incremento en enero y al menos dos alzas adicionales en 2027 para contener presiones inflacionarias persistentes.",
+   "date": "2026-12-23",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/economy/policy/article/pce-inflation-prices-rose-38-last-month-cementing-january-rate-hike-odds-135002930.html",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Estados Unidos",
+   "lang": "es",
+   "banks": [],
+   "tags": [
+    "Fed",
+    "Estados Unidos",
+    "inflación",
+    "PCE",
+    "tasas de interés",
+    "política monetaria"
+   ],
+   "manual": true
+  },
   {
    "id": "rba-minutas-politica-monetaria-diciembre-2026-12",
    "title": "El Banco de la Reserva de Australia defiende mantener una política restrictiva tras pausar su tasa en 4.85 %",
@@ -529,22 +588,6 @@
    "banks": [],
    "tags": [
     "BIS"
-   ]
-  },
-  {
-   "id": "ecb-UxNDc4ZGEwNWUuZW4uaHRtbA",
-   "title": "Philip R. Lane: Interview with Le Monde",
-   "summary": "",
-   "date": "2026-12-08",
-   "source": "Banco Central Europeo (BCE)",
-   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Zona euro",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "ECB"
    ]
   },
   {
