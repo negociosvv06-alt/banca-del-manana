@@ -1,5 +1,107 @@
 [
   {
+    "id": "bancos-corea-sur-cambios-restricciones-stablecoins-2026-12-24",
+    "title": "Bancos de Corea del Sur piden flexibilizar restricciones para operar con emisores de stablecoins en won",
+    "summary": "Siete de los nueve bancos surcoreanos que comentaron el proyecto de ley de activos digitales, incluidos los cuatro mayores del país, solicitaron suavizar los límites a operaciones con partes relacionadas o aclarar exenciones. Las entidades buscan certeza sobre si su participación mayoritaria en consorcios emisores de stablecoins en won les permitiría ofrecer custodia, transferencias, redenciones y resguardo de reservas.",
+    "date": "2026-12-24",
+    "source": "EconoTimes",
+    "url": "https://econotimes.com/South-Korean-Banks-Seek-Changes-to-Proposed-Stablecoin-Restrictions-1789444",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Corea del Sur",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "banca",
+      "stablecoins",
+      "regulación",
+      "custodia",
+      "Corea del Sur"
+    ]
+  },
+  {
+    "id": "auge-etf-cripto-eeuu-riesgo-fondos-zombi-2026-12-24",
+    "title": "El auge de los ETF cripto en EE. UU. deja a cerca de dos tercios bajo el umbral estimado de rentabilidad",
+    "summary": "Desde finales de 2021 se han lanzado casi 200 fondos cotizados de criptoactivos en Estados Unidos, pero alrededor de dos tercios generan menos de USD 300,000 anuales estimados en comisiones, una referencia aproximada de punto de equilibrio. Según Bloomberg, la proliferación de vehículos que compiten por flujos limitados eleva el riesgo de consolidación o cierre de fondos con baja escala.",
+    "date": "2026-12-24",
+    "source": "Bloomberg vía Mint",
+    "url": "https://www.livemint.com/market/the-75-billion-crypto-etf-boom-risks-a-trail-of-zombie-funds-11798083947320.html",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "ETF",
+      "mercados",
+      "activos digitales",
+      "Estados Unidos"
+    ]
+  },
+  {
+    "id": "tesoro-eeuu-regla-final-ley-genius-stablecoins-estatales-2026-12-23",
+    "title": "El Tesoro de EE. UU. emite regla final de la ley GENIUS para regímenes estatales de stablecoins y un periodo de transición",
+    "summary": "El Departamento del Tesoro de Estados Unidos publicó la norma final que fija los principios para evaluar si los marcos estatales de supervisión son sustancialmente similares al régimen federal para emisores de stablecoins de pago con hasta USD 10,000 millones en circulación. Además, habilita un puerto seguro transitorio de hasta 12 meses para que los emisores con licencia estatal sigan operando mientras avanza la certificación.",
+    "date": "2026-12-23",
+    "source": "U.S. Department of the Treasury",
+    "url": "https://home.treasury.gov/news/press-releases/sb0721",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "banca",
+      "stablecoins",
+      "regulación",
+      "Tesoro de EE. UU.",
+      "ley GENIUS",
+      "Estados Unidos"
+    ]
+  },
+  {
+    "id": "citigroup-registra-notas-estructuradas-etf-bitcoin-blackrock-2026-12-23",
+    "title": "Citigroup registra ante la SEC notas estructuradas vinculadas al ETF de bitcoin al contado de BlackRock",
+    "summary": "Citigroup Global Markets Holdings presentó ante la SEC un prospecto preliminar para emitir notas estructuradas ligadas al ETF de bitcoin al contado de BlackRock, con valor nominal de USD 1,000, emisión prevista el 29 de diciembre de 2026 y vencimiento el 29 de diciembre de 2027. El instrumento incorpora cupones con memoria y redención anticipada automática si el ETF alcanza o supera su precio inicial de referencia en fechas de evaluación.",
+    "date": "2026-12-23",
+    "source": "TokenPost",
+    "url": "https://www.tokenpost.com/news/investing/81653",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [
+      "Citigroup"
+    ],
+    "tags": [
+      "banca",
+      "ETF",
+      "bitcoin",
+      "productos estructurados",
+      "SEC",
+      "Estados Unidos"
+    ]
+  },
+  {
+    "id": "espana-decreto-sepblac-congelar-cuentas-cripto-sin-orden-judicial-2026-12-23",
+    "title": "España convalida decreto que faculta al Sepblac a suspender cuentas bancarias y de criptoactivos sin orden judicial previa",
+    "summary": "La Diputación Permanente del Congreso de los Diputados convalidó el Real Decreto-ley 44/2026, que incorpora el artículo 46 bis a la Ley 10/2010 contra el blanqueo de capitales. La reforma autoriza al Sepblac a congelar temporalmente cuentas bancarias, de pago y de criptoactivos ante indicios de lavado de dinero o financiamiento del terrorismo antes de la intervención de un juez.",
+    "date": "2026-12-23",
+    "source": "CriptoNoticias vía CryptoNews",
+    "url": "https://cryptonews.net/es/news/legal/33935828/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "España",
+    "lang": "es",
+    "banks": [],
+    "tags": [
+      "banca",
+      "regulación",
+      "prevención de lavado",
+      "España"
+    ]
+  },
+  {
     "id": "congreso-eeuu-criptografia-poscuantica-banca-cripto-2026-12-23",
     "title": "Legisladores de EE. UU. urgen a la banca y al sector cripto a acelerar la adopción de criptografía poscuántica",
     "summary": "Los líderes bipartidistas de los comités de Servicios Financieros e Inteligencia de la Cámara de Representantes de EE. UU. enviaron una carta a gremios bancarios y de criptoactivos pidiendo una transición urgente hacia criptografía poscuántica. Advirtieron que el avance de la inteligencia artificial eleva los riesgos de ciberataques y calificaron la migración como una misión crítica para la economía y la seguridad nacional.",
@@ -58,6 +160,27 @@
       "Banco Central",
       "CVM",
       "América Latina"
+    ]
+  },
+  {
+    "id": "occ-boletin-revision-respaldo-operativo-stablecoins-genius-2026-12-22",
+    "title": "La OCC evalúa revisar el requisito de respaldo operativo de 12 meses para emisores de stablecoins bajo la ley GENIUS",
+    "summary": "Mediante el Boletín 2026-67, la Oficina del Contralor de la Moneda de EE. UU. (OCC) señaló que analiza posibles ajustes al requisito de mantener 12 meses de gastos totales como respaldo operativo para emisores supervisados de stablecoins de pago, tras comentarios sobre la metodología del formulario PS-02. Mientras tanto, el regulador evaluará solicitudes de ajuste de los postulantes para evitar penalizar modelos de negocio viables.",
+    "date": "2026-12-22",
+    "source": "Office of the Comptroller of the Currency (OCC)",
+    "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-67.html",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "banca",
+      "stablecoins",
+      "regulación",
+      "OCC",
+      "ley GENIUS",
+      "Estados Unidos"
     ]
   },
   {
