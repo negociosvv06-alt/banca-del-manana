@@ -1,23 +1,65 @@
 {
- "lastRun": "2026-12-24T13:03:26.515Z",
+ "lastRun": "2026-12-25T13:01:17.740Z",
  "sources": {
   "fed": {
    "ok": true,
-   "fetchedAt": "2026-12-24T13:03:26.515Z",
+   "fetchedAt": "2026-12-25T13:01:17.740Z",
    "count": 12
   },
   "ecb": {
    "ok": true,
-   "fetchedAt": "2026-12-24T13:03:26.515Z",
+   "fetchedAt": "2026-12-25T13:01:17.740Z",
    "count": 12
   },
   "bis": {
    "ok": true,
-   "fetchedAt": "2026-12-24T13:03:26.515Z",
+   "fetchedAt": "2026-12-25T13:01:17.740Z",
    "count": 7
   }
  },
  "items": [
+  {
+   "id": "pboc-estabilidad-financiera-liquidez-2026-12",
+   "title": "El Banco Popular de China reafirma su compromiso con la estabilidad financiera y una liquidez amplia",
+   "summary": "El Comité de Política Monetaria del Banco Popular de China (PBOC) informó, tras su reunión del cuarto trimestre, que mantendrá una política monetaria moderadamente expansiva y asegurará una amplia provisión de liquidez para preservar la estabilidad de los mercados financieros. La autoridad monetaria señaló además que vigilará de cerca el funcionamiento del mercado de bonos —incluyendo posibles operaciones irracionales de grandes inversionistas— y buscará mantener el tipo de cambio del yuan estable en niveles razonables y equilibrados mediante el uso coordinado de tasas de interés, encajes bancarios y operaciones de mercado abierto.",
+   "date": "2026-12-25",
+   "source": "Il Sole 24 Ore",
+   "url": "https://en.ilsole24ore.com/art/chinas-central-bank-reaffirms-its-commitment-to-financial-stability-and-a-stable-yuan-AJ91iswC",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "China",
+   "lang": "es",
+   "banks": [],
+   "tags": [
+    "PBOC",
+    "política monetaria",
+    "estabilidad financiera",
+    "liquidez",
+    "bonos"
+   ],
+   "manual": true
+  },
+  {
+   "id": "boj-ueda-ia-ritmo-alzas-tasas-2026-12",
+   "title": "El Banco de Japón señala la inteligencia artificial como factor clave para el ritmo de futuras alzas de tasas",
+   "summary": "En un discurso ante la federación empresarial Keidanren en Tokio, el gobernador del Banco de Japón (BoJ), Kazuo Ueda, indicó que el banco central seguirá de cerca la evolución de la demanda vinculada a la inteligencia artificial para definir el momento y el ritmo de futuros ajustes de política monetaria. Ueda advirtió que el repunte del gasto de capital y las exportaciones asociadas a la IA podría generar presiones alcistas sobre la inflación en Japón al estrechar la brecha entre oferta y demanda, aunque también alertó sobre posibles ajustes en los precios de activos si las utilidades empresariales no crecen al ritmo de la inversión.",
+   "date": "2026-12-24",
+   "source": "Jiji Press",
+   "url": "https://jen.jiji.com/business/economy/2026122400901/",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Japón",
+   "lang": "es",
+   "banks": [],
+   "tags": [
+    "BoJ",
+    "inteligencia artificial",
+    "tasas de interés",
+    "política monetaria",
+    "Japón"
+   ],
+   "manual": true
+  },
   {
    "id": "bce-stournaras-pausa-tasas-2026-12",
    "title": "Stournaras anticipa que el BCE probablemente pausará las alzas de tasas en su próxima reunión",
