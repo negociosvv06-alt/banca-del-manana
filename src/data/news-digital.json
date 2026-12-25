@@ -1,5 +1,108 @@
 [
   {
+    "id": "etf-bitcoin-eeuu-entradas-282-millones-nochebuena-2026-12-25",
+    "title": "Los ETF de bitcoin al contado en EE. UU. captan USD 281,7 millones en Nochebuena y revierten las salidas semanales",
+    "summary": "Los fondos cotizados (ETF) de bitcoin al contado en Estados Unidos registraron entradas netas por USD 281,7 millones en la jornada abreviada de Nochebuena, su mayor flujo diario en más de dos semanas, según datos de Farside Investors. El fondo FBTC de Fidelity lideró con USD 140,8 millones, seguido por el IBIT de BlackRock con USD 135,7 millones y el BITB de Bitwise con USD 5,2 millones, lo que permitió cerrar la semana con USD 7,6 millones netos positivos tras retiros de USD 293,9 millones entre lunes y martes.",
+    "date": "2026-12-25",
+    "source": "Cointelegraph",
+    "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "ETF",
+      "bitcoin",
+      "mercados",
+      "Estados Unidos"
+    ]
+  },
+  {
+    "id": "banco-japon-nueva-fase-finanzas-digitales-dlt-cbdc-2026-12-24",
+    "title": "El Banco de Japón avanza hacia pruebas prácticas de dinero de banco central en plataformas DLT y CBDC minorista",
+    "summary": "El director ejecutivo del Banco de Japón (BOJ), Kazushige Kamiyama, afirmó que las finanzas digitales del país entran en una nueva etapa de pruebas e implementación práctica. El banco central publicará próximamente los resultados de su proyecto para liquidar transacciones con dinero de banco central sobre tecnología de registro distribuido (DLT) —enfocado en pagos transfronterizos, liquidación interbancaria y activos tokenizados— mientras evalúa si tokenizar directamente el dinero central o enlazar su sistema actual con plataformas externas y prosigue su piloto de CBDC minorista.",
+    "date": "2026-12-24",
+    "source": "The Business Times",
+    "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/japan-moving-new-phase-digital-finance-boj-executive-says",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Japón",
+    "lang": "en",
+    "banks": [
+      "Banco de Japón"
+    ],
+    "tags": [
+      "banca",
+      "CBDC",
+      "tokenización",
+      "bancos centrales",
+      "Japón"
+    ]
+  },
+  {
+    "id": "occ-aprueba-bridge-stripe-banco-fiduciario-nacional-stablecoins-2026-12-24",
+    "title": "La OCC otorga aprobación final a Bridge, filial de Stripe, para operar como banco fiduciario nacional con piso de capital de USD 45 millones",
+    "summary": "La Oficina del Contralor de la Moneda de Estados Unidos (OCC) concedió la aprobación condicional final para que Bridge National Trust Bank, filial de stablecoins de Stripe con sede en Nueva York, abra con un capital mínimo Tier 1 de USD 45 millones durante tres años y requisitos de activos líquidos elegibles. La licencia habilita la emisión de stablecoins respaldadas en dólares, billeteras de custodia y custodia fiduciaria, aunque iniciará con un alcance más acotado y requerirá aviso previo de 60 días y no objeción supervisora para gestionar reservas de emisores externos; además, la entidad deberá cumplir la autorización de la ley GENIUS a partir del 18 de enero de 2027.",
+    "date": "2026-12-24",
+    "source": "LeapRate",
+    "url": "https://www.leaprate.com/regulation/us-occ-grants-stripes-bridge-trust-bank-charter-with-45m-capital-floor/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [
+      "Bridge National Trust Bank"
+    ],
+    "tags": [
+      "banca",
+      "stablecoins",
+      "regulación",
+      "custodia",
+      "OCC",
+      "Estados Unidos"
+    ]
+  },
+  {
+    "id": "argentina-arca-amplia-control-crs-criptomonedas-cbdc-2026-12-24",
+    "title": "Argentina adopta el Estándar Común de Reporte actualizado de la OCDE e incluye dinero electrónico, CBDC y criptoactivos",
+    "summary": "La Agencia de Recaudación y Control Aduanero (ARCA) publicó la Resolución General 5938/2026 para reformar el régimen de información y debida diligencia de instituciones financieras, fiduciarios y gestoras de fondos conforme al Estándar Común de Reporte (CRS) consolidado de la OCDE. La norma amplía el alcance a productos específicos de dinero electrónico, monedas digitales de bancos centrales (CBDC) e inversiones indirectas en criptoactivos, entrará en vigor el 1 de enero de 2027 y prevé el primer intercambio automático internacional bajo el nuevo esquema en 2028.",
+    "date": "2026-12-24",
+    "source": "TeleSol Diario",
+    "url": "https://www.telesoldiario.com/nacionales/arca-amplio-el-control-sobre-criptomonedas-y-monedas-digitales",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Argentina",
+    "lang": "es",
+    "banks": [],
+    "tags": [
+      "banca",
+      "regulación",
+      "CBDC",
+      "cripto",
+      "Argentina"
+    ]
+  },
+  {
+    "id": "asia-impulso-tokenizacion-singapur-hong-kong-2026-12-24",
+    "title": "Singapur y Hong Kong lideran el avance institucional de la tokenización de activos y depósitos bancarios en Asia en 2026",
+    "summary": "Expertos citados por The Block señalaron que la tokenización de activos del mundo real y depósitos bancarios cobró impulso en Asia durante 2026, con Singapur y Hong Kong a la cabeza por su claridad regulatoria y participación directa del sector público. Entre los hitos destacó la emisión en noviembre por parte de la Autoridad Monetaria de Singapur (MAS) de letras tokenizadas a cuatro semanas por SGD 100 millones (USD 77,5 millones), junto con lanzamientos de infraestructura y productos en Japón y Corea del Sur.",
+    "date": "2026-12-24",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Asia",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "banca",
+      "tokenización",
+      "regulación",
+      "Asia"
+    ]
+  },
+  {
     "id": "bancos-corea-sur-cambios-restricciones-stablecoins-2026-12-24",
     "title": "Bancos de Corea del Sur piden flexibilizar restricciones para operar con emisores de stablecoins en won",
     "summary": "Siete de los nueve bancos surcoreanos que comentaron el proyecto de ley de activos digitales, incluidos los cuatro mayores del país, solicitaron suavizar los límites a operaciones con partes relacionadas o aclarar exenciones. Las entidades buscan certeza sobre si su participación mayoritaria en consorcios emisores de stablecoins en won les permitiría ofrecer custodia, transferencias, redenciones y resguardo de reservas.",
@@ -36,6 +139,45 @@
       "mercados",
       "activos digitales",
       "Estados Unidos"
+    ]
+  },
+  {
+    "id": "trm-labs-flujos-cripto-entidades-sancionadas-caen-32-por-ciento-2026-12-23",
+    "title": "EE. UU., Reino Unido y la UE emiten un récord de 73 sanciones cripto en 2026 mientras los flujos a entidades sancionadas caen 32 %",
+    "summary": "Según un informe de TRM Labs, las autoridades de Estados Unidos, Reino Unido y la Unión Europea dictaron un récord de 73 sanciones vinculadas a criptoactivos en 2026, un aumento del 70 % frente a las 43 de 2025, con mayor foco en redes financieras ilícitas y sistemas de banca paralela vinculados a Rusia e Irán. Los flujos cripto hacia entidades sancionadas descendieron 32 % hasta USD 59.900 millones —principalmente por menores transacciones con la stablecoin rusa A7A5 respaldada en rublos—, aunque al excluir ese token los ingresos aumentaron 3 % hasta USD 42.700 millones.",
+    "date": "2026-12-23",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Internacional",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "banca",
+      "regulación",
+      "stablecoins",
+      "cumplimiento",
+      "Internacional"
+    ]
+  },
+  {
+    "id": "coindesk-oferta-stablecoins-tercer-mes-baja-acciones-tokenizadas-crecen-2026-12-23",
+    "title": "La capitalización de las stablecoins cae por tercer mes consecutivo hasta USD 281.400 millones mientras crecen las acciones tokenizadas",
+    "summary": "De acuerdo con el informe de diciembre de CoinDesk Research, el valor de mercado de las stablecoins retrocedió 0,26 % hasta USD 281.400 millones, su tercera contracción mensual seguida y 10,5 % por debajo del máximo de mayo, con USDT en USD 170.000 millones y USDC en USD 69.500 millones. En contraste, destacaron los avances de USDS (+44,1 % a USD 4.480 millones), OUSD (+51,7 % a USD 1.530 millones), PYUSD (+10,0 %) y RLUSD (+9,2 %), mientras la capitalización de acciones tokenizadas subió 3,15 % hasta USD 6.040 millones.",
+    "date": "2026-12-23",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/research/stablecoins-and-tokenized-assets-report-december-2026",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Internacional",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "stablecoins",
+      "tokenización",
+      "mercados",
+      "Internacional"
     ]
   },
   {
@@ -3573,44 +3715,6 @@
       "bitcoin",
       "Tesoro",
       "Congreso"
-    ]
-  },
-  {
-    "id": "corea-sur-propone-bancos-mayoria-emisores-stablecoins-won-2026-11-24",
-    "title": "Corea del Sur propone que los bancos posean más del 50 % de los emisores de stablecoins vinculadas al won",
-    "summary": "La Comisión de Servicios Financieros (FSC) de Corea del Sur planteó exigir que los bancos mantengan más de la mitad de la propiedad de cualquier emisor de stablecoins en won, reservas al 100 %, auditorías mensuales, redención a solicitud y prohibición de pagar intereses, además de topar al 20 % la participación accionaria en exchanges locales.",
-    "date": "2026-11-24",
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/es/policy/2026/11/24/south-korea-regulator-backs-bank-controlled-stablecoins-after-months-of-dispute",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Corea del Sur",
-    "lang": "es",
-    "banks": [],
-    "tags": [
-      "banca",
-      "stablecoins",
-      "regulación",
-      "banco central"
-    ]
-  },
-  {
-    "id": "banco-israel-piloto-wcbdc-makam-tokenizado-descarta-shekel-digital-2026-11-24",
-    "title": "El Banco de Israel prepara un piloto de CBDC mayorista para liquidar letras Makam tokenizadas",
-    "summary": "El Banco de Israel anunció que en los próximos dos años realizará un piloto de emisión real de moneda digital de banco central mayorista (wCBDC) con participantes del sistema financiero, empezando por la liquidación del ciclo de vida de letras Makam tokenizadas, y abrirá una consulta con la industria. A la vez concluyó que por ahora no hay base para decidir emitir un shekel digital minorista.",
-    "date": "2026-11-24",
-    "source": "Bank of Israel",
-    "url": "https://www.boi.org.il/en/communication-and-publications/press-releases/the-bank-of-israel-will-focus-its-examination-of-the-need-for-a-central-bank-digital-currency-on-wholesale-uses-and-the-tokenization-of-assets/",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Israel",
-    "lang": "en",
-    "banks": [],
-    "tags": [
-      "banca",
-      "CBDC",
-      "banco central",
-      "tokenización"
     ]
   }
 ]
