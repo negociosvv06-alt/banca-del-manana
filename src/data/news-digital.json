@@ -1,5 +1,67 @@
 [
   {
+    "id": "esma-registro-mica-ue-errores-actualizacion-2027-2026-12-26",
+    "title": "ESMA prepara para 2027 un nuevo registro europeo de MiCA ante fallos de datos y enlaces rotos",
+    "summary": "El registro interino de criptoactivos de la Autoridad Europea de Valores y Mercados (ESMA) bajo el reglamento MiCA acumuló errores operativos a casi dos años de su despliegue, según un análisis independiente citado por Cointelegraph. A mediados de noviembre, cerca de uno de cada diez libros blancos registrados presentaba enlaces rotos o dirigía a documentos incorrectos, además de duplicidades y omisiones temporales de firmas autorizadas; ESMA prevé lanzar un sistema renovado hacia mediados de 2027 para fortalecer la verificación y el cumplimiento.",
+    "date": "2026-12-26",
+    "source": "Cointelegraph",
+    "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Unión Europea",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "ESMA",
+      "MiCA",
+      "regulación",
+      "cumplimiento",
+      "Unión Europea"
+    ]
+  },
+  {
+    "id": "coinbase-confirma-incidente-procesamiento-depositos-navidad-2026-12-25",
+    "title": "Coinbase confirma un fallo en el procesamiento de depósitos en Navidad y asegura que los fondos de clientes están a salvo",
+    "summary": "Coinbase confirmó el 25 de diciembre que atacantes aprovecharon un error en el procesamiento de depósitos para sustraer fondos corporativos, aunque aseguró que no hubo acceso a sus sistemas ni a cuentas de clientes y que las operaciones del exchange no se vieron afectadas. La plataforma corrigió la vulnerabilidad y trabaja en la recuperación del dinero; el analista on-chain MLM reportó retiros por unos USD 80 millones, principalmente en USDC y cbBTC, cifra cuya vinculación al incidente no fue confirmada por Coinbase.",
+    "date": "2026-12-25",
+    "source": "Cointelegraph",
+    "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "exchanges",
+      "seguridad",
+      "custodia",
+      "stablecoins",
+      "Estados Unidos"
+    ]
+  },
+  {
+    "id": "sec-reduce-barreras-wall-street-mercados-tokenizados-2026-12-25",
+    "title": "La SEC avanza en reducir las barreras regulatorias entre Wall Street y los mercados basados en blockchain",
+    "summary": "Tres decisiones adoptadas en diciembre por la Comisión de Bolsa y Valores de Estados Unidos (SEC) facilitan la convergencia entre mercados bursátiles tradicionales y activos tokenizados, según un reporte de CoinDesk. Entre ellas figuran la derogación de dos normas vigentes desde 2005 —incluida la Regla 611— para permitir que los centros regulados compitan en velocidad de liquidación y custodia, así como una carta de no objeción del personal de la SEC a Bullish y al agente de transferencias Equiniti para convertir acciones tradicionales en tokens sobre blockchain.",
+    "date": "2026-12-25",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "SEC",
+      "tokenización",
+      "regulación",
+      "custodia",
+      "mercados",
+      "banca",
+      "Estados Unidos"
+    ]
+  },
+  {
     "id": "etf-bitcoin-eeuu-entradas-282-millones-nochebuena-2026-12-25",
     "title": "Los ETF de bitcoin al contado en EE. UU. captan USD 281,7 millones en Nochebuena y revierten las salidas semanales",
     "summary": "Los fondos cotizados (ETF) de bitcoin al contado en Estados Unidos registraron entradas netas por USD 281,7 millones en la jornada abreviada de Nochebuena, su mayor flujo diario en más de dos semanas, según datos de Farside Investors. El fondo FBTC de Fidelity lideró con USD 140,8 millones, seguido por el IBIT de BlackRock con USD 135,7 millones y el BITB de Bitwise con USD 5,2 millones, lo que permitió cerrar la semana con USD 7,6 millones netos positivos tras retiros de USD 293,9 millones entre lunes y martes.",
@@ -16,6 +78,29 @@
       "bitcoin",
       "mercados",
       "Estados Unidos"
+    ]
+  },
+  {
+    "id": "asia-regulacion-cripto-madurez-2026-stablecoins-hong-kong-singapur-2026-12-24",
+    "title": "La regulación cripto en Asia gana madurez en 2026 con el protagonismo bancario en stablecoins",
+    "summary": "Los avances normativos en Hong Kong, Singapur, Corea del Sur y Japón impulsaron la adopción institucional de stablecoins en Asia durante 2026, según especialistas consultados por The Block. En Hong Kong, la Autoridad Monetaria otorgó en abril las primeras licencias de stablecoins a HSBC —que lanzó RedCoin en dólares hongkoneses— y a Anchorpoint Financial, empresa conjunta de Standard Chartered, Animoca Brands y HKT, mientras Singapur abrió consultas sobre la Ley de Servicios de Pago y Corea del Sur publicó su borrador regulatorio.",
+    "date": "2026-12-24",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Asia",
+    "lang": "en",
+    "banks": [
+      "HSBC",
+      "Standard Chartered"
+    ],
+    "tags": [
+      "banca",
+      "stablecoins",
+      "regulación",
+      "pagos",
+      "Asia"
     ]
   },
   {
@@ -139,6 +224,26 @@
       "mercados",
       "activos digitales",
       "Estados Unidos"
+    ]
+  },
+  {
+    "id": "bitget-obtiene-autorizacion-mica-austria-sede-viena-2026-12-23",
+    "title": "La plataforma Bitget obtiene la autorización MiCA en Austria y fija su sede europea en Viena",
+    "summary": "Seis meses después de la plena aplicación del reglamento europeo MiCA, Bitget obtuvo la licencia de la Autoridad del Mercado Financiero de Austria (FMA) y estableció la sede de su filial europea en Viena, informó Cinco Días. La autorización abarca custodia y administración de criptoactivos por cuenta de clientes, intercambio por fondos y por otros activos digitales, colocación y transferencias; su despliegue comercial quedará sujeto a preparativos operativos y confirmaciones regulatorias antes de activar el pasaporte comunitario.",
+    "date": "2026-12-23",
+    "source": "Cinco Días",
+    "url": "https://cincodias.elpais.com/criptoactivos/2026-12-23/la-plataforma-cripto-bitget-obtiene-la-autorizacion-mica.html",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Unión Europea",
+    "lang": "es",
+    "banks": [],
+    "tags": [
+      "MiCA",
+      "regulación",
+      "exchanges",
+      "custodia",
+      "Unión Europea"
     ]
   },
   {
@@ -3637,84 +3742,6 @@
       "pagos",
       "USDC",
       "Corea del Sur"
-    ]
-  },
-  {
-    "id": "eba-pide-reglas-firmas-cripto-acceso-prestamos-defi-2026-11-25",
-    "title": "La EBA pide a la Comisión Europea evaluar reglas para firmas cripto que facilitan acceso a préstamos DeFi",
-    "summary": "En un informe publicado el 25 de noviembre, la Autoridad Bancaria Europea (EBA) advirtió que los protocolos DeFi permiten obtener rendimientos sobre tokens de dinero electrónico (prohibidos bajo MiCA) y acceder a stablecoins no autorizadas en la UE. Recomendó evaluar pruebas de idoneidad, límites de apalancamiento y certificación para intermediarios cripto.",
-    "date": "2026-11-25",
-    "source": "European Banking Authority (EBA)",
-    "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-examines-use-stablecoins-including-emts-decentralised-finance",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Unión Europea",
-    "lang": "en",
-    "banks": [],
-    "tags": [
-      "banca",
-      "regulación",
-      "MiCA",
-      "stablecoins",
-      "DeFi"
-    ]
-  },
-  {
-    "id": "hkma-lanza-cmu-digital-asset-platform-dlt-24h-2026-11-25",
-    "title": "La Autoridad Monetaria de Hong Kong lanza la plataforma DLT CMU Digital Asset Platform con liquidación 24 horas",
-    "summary": "La HKMA anunció el lanzamiento oficial de CMU DAP, una infraestructura sobre tecnología de registro distribuido para emisión primaria, compensación, liquidación atómica DvP y tokenización de deuda con conexión a sistemas RTGS y monedas digitales de banco central. Su hoja de ruta prevé integrar depósitos tokenizados y stablecoins reguladas.",
-    "date": "2026-11-25",
-    "source": "Hong Kong Monetary Authority (HKMA)",
-    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261125-3/",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Hong Kong",
-    "lang": "en",
-    "banks": [],
-    "tags": [
-      "banca",
-      "tokenización",
-      "banco central",
-      "liquidación",
-      "stablecoins"
-    ]
-  },
-  {
-    "id": "bitcoin-bajo-58000-salidas-etf-pce-eeuu-2026-11-25",
-    "title": "Bitcoin cae por debajo de USD 58,000 y los ETF al contado en EE. UU. suman seis días seguidos de salidas tras el dato de PCE",
-    "summary": "Bitcoin descendió hasta USD 57,300 y ether retrocedió más de 2 % en medio de la caída de acciones tecnológicas y un PCE subyacente estadounidense de 3.3 % que reforzó apuestas por un alza de la Fed en diciembre. Los ETF al contado de bitcoin en EE. UU. registraron salidas por USD 231.4 millones el martes, acumulando USD 4,940 millones en noviembre.",
-    "date": "2026-11-25",
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/es/markets/2026/11/25/ether-defi-fall-twice-as-hard-as-bitcoin-as-equities-selloff-resumes",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Estados Unidos",
-    "lang": "es",
-    "banks": [],
-    "tags": [
-      "ETF",
-      "mercado",
-      "bitcoin",
-      "ether"
-    ]
-  },
-  {
-    "id": "eeuu-proyecto-reserva-estrategica-bitcoin-20-anos-pleno-camara-2026-11-25",
-    "title": "Proyecto para fijar por ley la reserva estratégica de bitcoin de EE. UU. queda listo para votación en la Cámara",
-    "summary": "El Comité de Servicios Financieros reportó formalmente al pleno, el 24 de noviembre, el proyecto H.R. 8957, que ordena al Tesoro crear una Reserva Estratégica de Bitcoin y prohíbe vender o disponer de esos activos durante al menos 20 años, además de exigir informes de prueba de reservas. El plazo es ajustado: el Congreso actual termina el 3 de enero y aún faltaría el Senado.",
-    "date": "2026-11-25",
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/es/policy/2026/11/26/strategic-bitcoin-reserve-bill-to-lock-up-u-s-government-held-bitcoin-for-20-years-goes-to-full-house",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Estados Unidos",
-    "lang": "es",
-    "banks": [],
-    "tags": [
-      "regulación",
-      "bitcoin",
-      "Tesoro",
-      "Congreso"
     ]
   }
 ]
