@@ -1,23 +1,44 @@
 {
- "lastRun": "2026-12-25T13:01:17.740Z",
+ "lastRun": "2026-12-26T13:08:36.720Z",
  "sources": {
   "fed": {
    "ok": true,
-   "fetchedAt": "2026-12-25T13:01:17.740Z",
+   "fetchedAt": "2026-12-26T13:08:36.720Z",
    "count": 12
   },
   "ecb": {
    "ok": true,
-   "fetchedAt": "2026-12-25T13:01:17.740Z",
+   "fetchedAt": "2026-12-26T13:08:36.720Z",
    "count": 12
   },
   "bis": {
    "ok": true,
-   "fetchedAt": "2026-12-25T13:01:17.740Z",
+   "fetchedAt": "2026-12-26T13:08:36.720Z",
    "count": 7
   }
  },
  "items": [
+  {
+   "id": "boj-calendario-compras-jgb-1t-2027-2026-12",
+   "title": "El Banco de Japón fija en 2.1 billones de yenes sus compras mensuales de bonos soberanos para el primer trimestre de 2027",
+   "summary": "El Departamento de Mercados Financieros del Banco de Japón (BoJ) publicó el 25 de diciembre su calendario trimestral de compras directas de bonos del Gobierno japonés (JGB) para el período enero-marzo de 2027, estableciendo un ritmo mensual de referencia de 2.10 billones de yenes (2.07 billones en bonos con cupón y 30,000 millones en bonos indexados a la inflación). La mayor parte de las compras se concentrará en plazos de 1 a 10 años —590,000 millones en 1-3 años, 530,000 millones en 3-5 años y 550,000 millones en 5-10 años—, mientras que los tramos de 10-25 años y más de 25 años recibirán 150,000 millones de yenes cada uno, avanzando en la normalización del balance tras el alza de tasas del BoJ al 1.5 %.",
+   "date": "2026-12-25",
+   "source": "Banco de Japón (BoJ)",
+   "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Japón",
+   "lang": "es",
+   "banks": [],
+   "tags": [
+    "BoJ",
+    "política monetaria",
+    "bonos soberanos",
+    "JGB",
+    "balance"
+   ],
+   "manual": true
+  },
   {
    "id": "pboc-estabilidad-financiera-liquidez-2026-12",
    "title": "El Banco Popular de China reafirma su compromiso con la estabilidad financiera y una liquidez amplia",
@@ -40,27 +61,6 @@
    "manual": true
   },
   {
-   "id": "boj-ueda-ia-ritmo-alzas-tasas-2026-12",
-   "title": "El Banco de Japón señala la inteligencia artificial como factor clave para el ritmo de futuras alzas de tasas",
-   "summary": "En un discurso ante la federación empresarial Keidanren en Tokio, el gobernador del Banco de Japón (BoJ), Kazuo Ueda, indicó que el banco central seguirá de cerca la evolución de la demanda vinculada a la inteligencia artificial para definir el momento y el ritmo de futuros ajustes de política monetaria. Ueda advirtió que el repunte del gasto de capital y las exportaciones asociadas a la IA podría generar presiones alcistas sobre la inflación en Japón al estrechar la brecha entre oferta y demanda, aunque también alertó sobre posibles ajustes en los precios de activos si las utilidades empresariales no crecen al ritmo de la inversión.",
-   "date": "2026-12-24",
-   "source": "Jiji Press",
-   "url": "https://jen.jiji.com/business/economy/2026122400901/",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Japón",
-   "lang": "es",
-   "banks": [],
-   "tags": [
-    "BoJ",
-    "inteligencia artificial",
-    "tasas de interés",
-    "política monetaria",
-    "Japón"
-   ],
-   "manual": true
-  },
-  {
    "id": "bce-stournaras-pausa-tasas-2026-12",
    "title": "Stournaras anticipa que el BCE probablemente pausará las alzas de tasas en su próxima reunión",
    "summary": "En declaraciones difundidas el 24 de diciembre, el miembro del Consejo de Gobierno del Banco Central Europeo y gobernador del banco central de Grecia, Yannis Stournaras, señaló que tras tres incrementos acumulados de 75 puntos básicos es muy probable que el BCE haga una pausa en su próxima reunión para evaluar los datos entrantes, especialmente la evolución de los precios de la energía. Descartó por ahora una respuesta más agresiva para buscar un aterrizaje suave que reduzca la inflación sin dañar la economía real ni el sistema bancario, aunque subrayó que la entidad no puede comprometerse de antemano ante la elevada incertidumbre.",
@@ -78,6 +78,27 @@
     "inflación",
     "política monetaria",
     "Zona euro"
+   ],
+   "manual": true
+  },
+  {
+   "id": "boj-ueda-ia-ritmo-alzas-tasas-2026-12",
+   "title": "El Banco de Japón señala la inteligencia artificial como factor clave para el ritmo de futuras alzas de tasas",
+   "summary": "En un discurso ante la federación empresarial Keidanren en Tokio, el gobernador del Banco de Japón (BoJ), Kazuo Ueda, indicó que el banco central seguirá de cerca la evolución de la demanda vinculada a la inteligencia artificial para definir el momento y el ritmo de futuros ajustes de política monetaria. Ueda advirtió que el repunte del gasto de capital y las exportaciones asociadas a la IA podría generar presiones alcistas sobre la inflación en Japón al estrechar la brecha entre oferta y demanda, aunque también alertó sobre posibles ajustes en los precios de activos si las utilidades empresariales no crecen al ritmo de la inversión.",
+   "date": "2026-12-24",
+   "source": "Jiji Press",
+   "url": "https://jen.jiji.com/business/economy/2026122400901/",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Japón",
+   "lang": "es",
+   "banks": [],
+   "tags": [
+    "BoJ",
+    "inteligencia artificial",
+    "tasas de interés",
+    "política monetaria",
+    "Japón"
    ],
    "manual": true
   },
