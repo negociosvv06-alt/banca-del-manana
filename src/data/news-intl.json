@@ -1,23 +1,65 @@
 {
- "lastRun": "2026-12-26T13:08:36.720Z",
+ "lastRun": "2026-12-27T13:07:10.109Z",
  "sources": {
   "fed": {
    "ok": true,
-   "fetchedAt": "2026-12-26T13:08:36.720Z",
+   "fetchedAt": "2026-12-27T13:07:10.109Z",
    "count": 12
   },
   "ecb": {
    "ok": true,
-   "fetchedAt": "2026-12-26T13:08:36.720Z",
+   "fetchedAt": "2026-12-27T13:07:10.109Z",
    "count": 12
   },
   "bis": {
    "ok": true,
-   "fetchedAt": "2026-12-26T13:08:36.720Z",
+   "fetchedAt": "2026-12-27T13:07:10.109Z",
    "count": 7
   }
  },
  "items": [
+  {
+   "id": "banrep-colombia-encuesta-expectativas-2027-2028-2026-12",
+   "title": "El mercado en Colombia prevé tasas del Banco de la República por encima de 11 % al cierre de 2027",
+   "summary": "Según la Encuesta Mensual de Expectativas Económicas del Banco de la República de Colombia, los analistas proyectan que la inflación cerrará 2026 en 6.87 % y descenderá a 5.34 % en 2027 y 4 % en 2028, sin regresar a la meta oficial del 3 % antes de 2029. En ese escenario, el mercado anticipa que la tasa de política monetaria se mantendrá en niveles de dos dígitos durante todo 2027 —cerrando en 11.05 %— antes de recortes más pronunciados en 2028, con el tipo de cambio proyectado en COP 3,528.32 al cierre de 2027 y por encima de COP 3,600 en 2028.",
+   "date": "2026-12-25",
+   "source": "Bloomberg Línea",
+   "url": "https://www.bloomberglinea.com/latinoamerica/colombia/inflacion-tasas-de-interes-y-dolar-las-apuestas-del-mercado-en-colombia-para-2027-y-2028/",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Colombia",
+   "lang": "es",
+   "banks": [],
+   "tags": [
+    "Banco de la República",
+    "Colombia",
+    "tasas de interés",
+    "inflación",
+    "política monetaria"
+   ],
+   "manual": true
+  },
+  {
+   "id": "canada-bancos-demanda-efectivo-ciberataques-2026-12",
+   "title": "El Banco de Canadá reporta repunte en retiros de efectivo tras advertencia oficial sobre ciberataques",
+   "summary": "El Banco de Canadá confirmó un aumento en la demanda de efectivo por encima del patrón habitual de fin de año, luego de que el gobierno federal recomendara a la población mantener una suma modesta a mano ante posibles ciberataques que afecten la banca en línea. Ante reportes de limitaciones puntuales en algunas sucursales, la Asociación Canadiense de Banqueros y entidades como Grupo Desjardins señalaron que se trata de un ajuste logístico y aseguraron que trabajan para mantener abastecidos los cajeros automáticos y oficinas bancarias.",
+   "date": "2026-12-25",
+   "source": "La Prensa / BBC News Mundo",
+   "url": "https://www.prensa.com/mundo/los-bancos-canadienses-intentan-aliviar-la-preocupacion-por-la-escasez-de-efectivo-tras-advertencia-de-un-ciberataque/",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Canadá",
+   "lang": "es",
+   "banks": [],
+   "tags": [
+    "Banco de Canadá",
+    "ciberseguridad",
+    "efectivo",
+    "banca digital",
+    "Canadá"
+   ],
+   "manual": true
+  },
   {
    "id": "boj-calendario-compras-jgb-1t-2027-2026-12",
    "title": "El Banco de Japón fija en 2.1 billones de yenes sus compras mensuales de bonos soberanos para el primer trimestre de 2027",
