@@ -1,5 +1,44 @@
 [
   {
+    "id": "banco-de-corea-pruebas-tokens-deposito-500000-participantes-2027",
+    "title": "El Banco de Corea planea pruebas de tokens de depósito con nueve bancos y hasta 500.000 participantes",
+    "summary": "En su plan de política monetaria y crediticia para 2027, el Banco de Corea prevé ensayos prácticos de tokens de depósito con nueve bancos comerciales y hasta 500.000 participantes, con el fin de sentar las bases para el uso comercial de estos tokens y de monedas digitales institucionales. Las pruebas aún no se han realizado y el informe no menciona directamente a las stablecoins; también contempla nuevas salvaguardas para la infraestructura de pagos y liquidación.",
+    "date": "2026-12-27",
+    "source": "The Cryptonomist",
+    "url": "https://en.cryptonomist.ch/2026/12/27/deposit-token-tests/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Corea del Sur",
+    "lang": "en",
+    "banks": [
+      "Banco de Corea"
+    ],
+    "tags": [
+      "tokens de depósito",
+      "banca central",
+      "CBDC",
+      "banca"
+    ]
+  },
+  {
+    "id": "etf-bitcoin-eeuu-primer-ano-perdidas-salidas-7500-millones-2026",
+    "title": "Los ETF de bitcoin al contado en EE. UU. cierran 2026 con su primer año de salidas netas, cerca de USD 7.500 millones",
+    "summary": "Los ETF de bitcoin al contado estadounidenses terminan 2026 con salidas netas estimadas en unos USD 7.500 millones (un recuento las sitúa en 7.700 millones), su primer año negativo, en un ejercicio en que bitcoin perdió cerca de la mitad de su valor. Un análisis de Bloomberg Intelligence citado en la nota indica que unos dos tercios de los ETF cripto del país generan menos de USD 300.000 anuales en comisiones.",
+    "date": "2026-12-26",
+    "source": "Bitcoin Insider",
+    "url": "https://www.bitcoininsider.org/article/bitcoin-etfs-first-losing-year-about-7-5-billion-outflows-two-thirds-of-us-crypto-etfs-earn-under-300000",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "ETF",
+      "bitcoin",
+      "mercados"
+    ]
+  },
+  {
     "id": "esma-registro-mica-ue-errores-actualizacion-2027-2026-12-26",
     "title": "ESMA prepara para 2027 un nuevo registro europeo de MiCA ante fallos de datos y enlaces rotos",
     "summary": "El registro interino de criptoactivos de la Autoridad Europea de Valores y Mercados (ESMA) bajo el reglamento MiCA acumuló errores operativos a casi dos años de su despliegue, según un análisis independiente citado por Cointelegraph. A mediados de noviembre, cerca de uno de cada diez libros blancos registrados presentaba enlaces rotos o dirigía a documentos incorrectos, además de duplicidades y omisiones temporales de firmas autorizadas; ESMA prevé lanzar un sistema renovado hacia mediados de 2027 para fortalecer la verificación y el cumplimiento.",
@@ -17,6 +56,67 @@
       "regulación",
       "cumplimiento",
       "Unión Europea"
+    ]
+  },
+  {
+    "id": "sberbank-lanza-compraventa-bitcoin-ether-app-bancaria-rublos",
+    "title": "Sberbank habilita la compraventa de bitcoin y ether con rublos dentro de su app bancaria",
+    "summary": "Sberbank, el mayor banco de Rusia, comenzó a permitir que sus clientes compren y vendan bitcoin y ether con rublos desde Sberbank Online en Android y web, tras recibir más de 40.000 solicitudes de billeteras cripto desde el 1 de diciembre. El banco se presenta como el primero del país en integrar este servicio en su banca móvil; la versión para iOS llegará con una actualización y prevé sumar USDT y transferencias a billeteras externas a inicios de 2027.",
+    "date": "2026-12-25",
+    "source": "Bitcoin Insider",
+    "url": "https://www.bitcoininsider.org/article/sberbank-launches-bitcoin-ether-trading-banking-app-40000-wallet-applications-usdt-2027",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Rusia",
+    "lang": "en",
+    "banks": [
+      "Sberbank"
+    ],
+    "tags": [
+      "banca",
+      "exchanges",
+      "banca digital",
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "kb-financial-crea-unidad-activos-digitales-2027",
+    "title": "KB Financial crea una unidad de activos digitales para impulsar stablecoins y valores tokenizados en 2027",
+    "summary": "El grupo surcoreano KB Financial reorganizó su alta dirección en siete divisiones de negocio y creó en su holding una unidad dedicada a activos digitales, que definirá la estrategia del grupo a medida que avancen en Corea las normas sobre stablecoins y valores tokenizados. Los cambios se anunciaron el 24 de diciembre y colocan estos temas en la agenda de uno de los mayores grupos bancarios del país.",
+    "date": "2026-12-25",
+    "source": "Business Hub Middle East",
+    "url": "https://www.businesshubme.com/index?go=topics&more=16728",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Corea del Sur",
+    "lang": "en",
+    "banks": [
+      "KB Financial Group",
+      "Kookmin Bank"
+    ],
+    "tags": [
+      "banca",
+      "stablecoins",
+      "tokenización"
+    ]
+  },
+  {
+    "id": "el-salvador-reserva-bitcoin-7875-btc-pese-fmi",
+    "title": "La reserva de bitcoin de El Salvador llega a 7.875 BTC pese al programa con el FMI",
+    "summary": "Las 20 direcciones que la Oficina Nacional del Bitcoin de El Salvador publica como tenencias estatales sumaban 7.875,37 BTC el 25 de diciembre, unos USD 392 millones según el análisis de cryptoticker.io. Desde el comunicado del FMI del 1 de octubre se han añadido 84 BTC, casi uno por día, mientras el país mantiene un programa de préstamo con el Fondo, que según la nota solo admite aumentos procedentes de donaciones documentadas.",
+    "date": "2026-12-25",
+    "source": "Cryptoticker vía CryptoNews",
+    "url": "https://cryptonews.net/news/bitcoin/33948684/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "El Salvador",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "bitcoin",
+      "FMI",
+      "reservas",
+      "Centroamérica"
     ]
   },
   {
@@ -78,6 +178,24 @@
       "bitcoin",
       "mercados",
       "Estados Unidos"
+    ]
+  },
+  {
+    "id": "ucrania-firma-ley-impuesto-cripto-23-por-ciento-licencias-julio-2027",
+    "title": "Ucrania firma su ley de activos virtuales con un impuesto del 23 % y licencias desde julio de 2027",
+    "summary": "El presidente Volodímir Zelenski firmó la ley 5085-IX sobre tributación de activos virtuales, que fija un gravamen combinado del 23 % sobre las ganancias netas anuales (18 % de impuesto a la renta y 5 % de contribución militar). Los proveedores de servicios necesitarán autorización de la Comisión Nacional de Valores, con un arranque previsto para el 1 de julio de 2027, y el país debe introducir enmiendas acordadas con el FMI antes de finales de marzo de 2027; la ley aún no está en vigor.",
+    "date": "2026-12-24",
+    "source": "CryptoGazette",
+    "url": "https://cryptogazette.com/ukraine-signs-23-percent-crypto-tax-law-december-24/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Ucrania",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "regulación",
+      "impuestos",
+      "FMI"
     ]
   },
   {
@@ -3539,209 +3657,6 @@
       "USDT",
       "regulación",
       "Argentina"
-    ]
-  },
-  {
-    "id": "cumbre-euro-reafirma-acuerdo-euro-digital-fin-2026-2026-11-26",
-    "title": "La Cumbre del Euro reafirma el objetivo de cerrar la ley del euro digital antes de que termine 2026",
-    "summary": "Los líderes de la zona euro, reunidos el 26 de noviembre en Bruselas, reafirmaron la meta de alcanzar un acuerdo legislativo sobre el euro digital a fines de 2026 y pidieron acelerar los trabajos. El acuerdo no implica su emisión: el BCE prepara un piloto con 36 proveedores de pagos desde el segundo semestre de 2027 y apunta a una posible primera emisión en 2029. Siguen pendientes en las negociaciones aspectos como los límites de tenencia y la remuneración de los proveedores de servicios de pago.",
-    "date": "2026-11-26",
-    "source": "2eu.brussels",
-    "url": "https://2eu.brussels/en/news/eu-leaders-reaffirm-digital-euro-deadline-and-call-on-eurogroup-to-report-regularly-on-strengthening-the-single-currencys-international-role",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Unión Europea",
-    "lang": "en",
-    "banks": [],
-    "tags": [
-      "banca",
-      "CBDC",
-      "euro digital",
-      "BCE",
-      "regulación",
-      "Unión Europea"
-    ]
-  },
-  {
-    "id": "asean-3-grupo-trabajo-pagos-transfronterizos-activos-digitales-2026-11-26",
-    "title": "ASEAN+3 crea un grupo de trabajo para conectar pagos transfronterizos y coordinar la regulación de activos digitales",
-    "summary": "Altos funcionarios de finanzas y bancos centrales de China, Japón, Corea del Sur y los países de la ASEAN acordaron el 26 de noviembre en Kioto crear el programa AMRO de pagos digitales transfronterizos y un grupo de trabajo bajo esa oficina regional. Analizará la conectividad de pagos minoristas y mayoristas entre bancos y los enfoques regulatorios sobre activos digitales; su primer estudio revisará brechas en pagos persona a persona, comercio electrónico y remesas.",
-    "date": "2026-11-26",
-    "source": "The Crypto Times",
-    "url": "https://www.cryptotimes.io/2026/11/26/asean-3-forms-working-group-to-link-payments-and-align-digital-asset-rules/",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Asia",
-    "lang": "en",
-    "banks": [],
-    "tags": [
-      "banca",
-      "bancos centrales",
-      "pagos",
-      "regulación",
-      "stablecoins",
-      "Asia"
-    ]
-  },
-  {
-    "id": "japon-fsa-periodo-enfriamiento-transferencias-billeteras-autocustodia-2026-11-26",
-    "title": "La FSA de Japón plantea periodos de espera para transferencias cripto desde cuentas nuevas hacia billeteras propias",
-    "summary": "La Agencia de Servicios Financieros de Japón publicó el 26 de noviembre un documento de discusión que contempla un periodo de enfriamiento para los envíos de cripto desde cuentas recién abiertas en exchanges hacia billeteras de autocustodia, como medida contra fraudes y lavado. No es una norma final: el regulador consulta si la demora debe ser obligatoria o bastaría una advertencia, y cuánto debería durar. El exchange bitFlyer ya aplica una espera de 48 horas desde octubre para nuevos clientes.",
-    "date": "2026-11-26",
-    "source": "Crypto Briefing",
-    "url": "https://cryptobriefing.com/japan-fsa-crypto-cooling-off-periods/",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Japón",
-    "lang": "en",
-    "banks": [],
-    "tags": [
-      "regulación",
-      "exchanges",
-      "antilavado",
-      "protección al usuario",
-      "Japón"
-    ]
-  },
-  {
-    "id": "banco-de-rusia-test-conocimientos-compra-criptomonedas-2026-11-26",
-    "title": "El Banco de Rusia exigirá aprobar un test antes de comprar criptomonedas mediante brokers y exchanges locales",
-    "summary": "El Banco de Rusia aprobó el 26 de noviembre estándares básicos de protección para clientes de brokers y exchanges cripto que obligan a inversores calificados y no calificados a superar un test gratuito de ocho preguntas, con al menos siete aciertos, sobre regulación, tipos de criptomonedas y riesgos. El resultado vale un año. Los inversores no calificados solo podrán acceder a una lista limitada de criptomonedas y a un máximo de 300.000 rublos al año por intermediario.",
-    "date": "2026-11-26",
-    "source": "Bank of Russia",
-    "url": "https://www.cbr.ru/eng/press/event/?id=33023",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Rusia",
-    "lang": "en",
-    "banks": [],
-    "tags": [
-      "bancos centrales",
-      "regulación",
-      "protección al usuario",
-      "exchanges",
-      "Rusia"
-    ]
-  },
-  {
-    "id": "corea-del-sur-reservas-locales-emisores-extranjeros-stablecoins-2026-11-26",
-    "title": "Corea del Sur estudia exigir a emisores extranjeros de stablecoins mantener parte de sus reservas en el país",
-    "summary": "La Comisión de Servicios Financieros surcoreana evalúa, dentro del borrador de la Ley Básica de Activos Digitales, que emisores extranjeros como Tether o Circle abran una sucursal local, se registren y depositen parte de sus reservas en instituciones designadas, como bancos o fideicomisarios, para ofrecer emisión y rescate en Corea. Las reservas irían separadas de los activos del emisor e invertidas en depósitos bancarios y bonos públicos. Las disposiciones aún no están vigentes.",
-    "date": "2026-11-26",
-    "source": "TokenPost",
-    "url": "https://www.tokenpost.com/news/regulation/62653",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Corea del Sur",
-    "lang": "en",
-    "banks": [],
-    "tags": [
-      "banca",
-      "stablecoins",
-      "regulación",
-      "reservas",
-      "Corea del Sur"
-    ]
-  },
-  {
-    "id": "kb-kookmin-pagos-tokens-de-deposito-blockchain-promotion-week-2026-11-26",
-    "title": "KB Kookmin Bank muestra pagos con tokens de depósito desde su app en una feria de blockchain del Gobierno coreano",
-    "summary": "KB Kookmin Bank informó el 26 de noviembre que presentó en la Blockchain Promotion Week de Seúl, organizada por el Ministerio de Ciencia y TIC, servicios de pago basados en tokens de depósito mediante la función Kookmin Wallet de su app KB Star Banking. Los visitantes probaron el proceso completo de pago; se trató de una demostración y no del lanzamiento comercial de un producto.",
-    "date": "2026-11-26",
-    "source": "The Asia Business Daily",
-    "url": "https://view.asiae.co.kr/en/article/2026112615550278566",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Corea del Sur",
-    "lang": "en",
-    "banks": [
-      "KB Kookmin Bank"
-    ],
-    "tags": [
-      "banca",
-      "tokenización",
-      "depósitos tokenizados",
-      "pagos",
-      "Corea del Sur"
-    ]
-  },
-  {
-    "id": "hsbc-redcoin-100000-usuarios-primer-mes-2026-11-26",
-    "title": "HSBC supera los 100.000 usuarios de su stablecoin RedCoin en Hong Kong en su primer mes",
-    "summary": "HSBC informó el 26 de noviembre que más de 100.000 personas usaron HSBC RedCoin, su stablecoin respaldada en dólares de Hong Kong y una de las dos con licencia en esa jurisdicción, durante su primer mes. Está integrada en la app PayMe, con más de 3,3 millones de usuarios, y se acepta en más de 100.000 comercios; el banco dice que su siguiente foco será la ciberseguridad y nuevos productos.",
-    "date": "2026-11-26",
-    "source": "South China Morning Post",
-    "url": "https://www.scmp.com/business/article/3375825/hsbc-sees-more-100000-users-its-stablecoin-first-month-launch",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Hong Kong",
-    "lang": "en",
-    "banks": [
-      "HSBC"
-    ],
-    "tags": [
-      "banca",
-      "stablecoins",
-      "pagos",
-      "Hong Kong"
-    ]
-  },
-  {
-    "id": "moonpay-solicita-carta-banco-fiduciario-nacional-occ-2026-11-26",
-    "title": "MoonPay solicita a la OCC una licencia de banco fiduciario nacional en EE. UU.",
-    "summary": "MoonPay pidió a la Oficina del Contralor de la Moneda (OCC) autorización para crear MoonPay National Trust Bank, con sede en Miami Beach. La entidad no captaría depósitos ni otorgaría préstamos: ofrecería custodia fiduciaria de activos digitales, conversión de moneda fiduciaria a cripto y servicios de emisión, redención y gestión de reservas de stablecoins, en la línea de Circle y Coinbase.",
-    "date": "2026-11-26",
-    "source": "FinTech Futures",
-    "url": "https://www.fintechfutures.com/blockchain-crypto-digital-assets/moonpay-applies-for-us-national-bank-charter",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Estados Unidos",
-    "lang": "en",
-    "banks": [],
-    "tags": [
-      "banca",
-      "custodia",
-      "stablecoins",
-      "regulación",
-      "OCC"
-    ]
-  },
-  {
-    "id": "espana-sepblac-suspension-cuentas-criptoactivos-sin-orden-judicial-2026-11-26",
-    "title": "España faculta al Sepblac para suspender cuentas bancarias y de criptoactivos hasta cinco días hábiles",
-    "summary": "El Real Decreto-ley 44/2026, publicado en el BOE el 25 de noviembre, permitirá al Sepblac suspender sin orden judicial cuentas bancarias, de pago o de criptoactivos hasta cinco días hábiles (diez para operaciones en curso) ante indicios de blanqueo o financiación del terrorismo. La medida responde a estándares del GAFI y a la normativa europea, requiere convalidación parlamentaria y entraría en vigor el 25 de enero de 2027.",
-    "date": "2026-11-26",
-    "source": "CriptoNoticias",
-    "url": "https://www.criptonoticias.com/regulacion/espana-congelar-criptomonedas-5-dias-habiles/",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "España",
-    "lang": "es",
-    "banks": [],
-    "tags": [
-      "banca",
-      "regulación",
-      "prevención de lavado",
-      "exchanges"
-    ]
-  },
-  {
-    "id": "bc-card-billetera-activos-digitales-pagos-usdc-paybooc-2026-11-26",
-    "title": "BC Card crea una billetera de activos digitales en Paybooc y prueba pagos con USDC en Corea del Sur",
-    "summary": "La procesadora de tarjetas surcoreana BC Card completó con la firma DSRV una verificación técnica que permite a usuarios extranjeros pagar con USDC en comercios con QR de BC Card usando la infraestructura de tarjetas existente, sin cambio de divisas aparte. Planea ampliar el servicio a pagos en wones cuando exista la normativa y se emitan stablecoins en esa moneda.",
-    "date": "2026-11-26",
-    "source": "Seoul Economic Daily",
-    "url": "https://en.sedaily.com/finance/2026/11/26/bc-card-builds-digital-asset-wallet-in-paybooc-tests",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Corea del Sur",
-    "lang": "en",
-    "banks": [],
-    "tags": [
-      "stablecoins",
-      "pagos",
-      "USDC",
-      "Corea del Sur"
     ]
   }
 ]
