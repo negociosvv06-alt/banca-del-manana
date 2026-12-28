@@ -1,23 +1,65 @@
 {
- "lastRun": "2026-12-27T13:07:10.109Z",
+ "lastRun": "2026-12-28T13:07:57.160Z",
  "sources": {
   "fed": {
    "ok": true,
-   "fetchedAt": "2026-12-27T13:07:10.109Z",
+   "fetchedAt": "2026-12-28T13:07:57.160Z",
    "count": 12
   },
   "ecb": {
    "ok": true,
-   "fetchedAt": "2026-12-27T13:07:10.109Z",
+   "fetchedAt": "2026-12-28T13:07:57.160Z",
    "count": 12
   },
   "bis": {
    "ok": true,
-   "fetchedAt": "2026-12-27T13:07:10.109Z",
+   "fetchedAt": "2026-12-28T13:07:57.160Z",
    "count": 7
   }
  },
  "items": [
+  {
+   "id": "reuters-dolar-fed-yen-euro-bancos-centrales-2026-12",
+   "title": "El dólar cierra 2026 con su mayor alza desde 2022 ante expectativas de subida de tasas de la Fed, mientras el yen entra en zona de vigilancia",
+   "summary": "El índice dólar avanzó un 0.3 % hasta 106.43 el 28 de diciembre —acumulando un alza anual del 8.3 %, su mejor desempeño desde 2022—, impulsado por la expectativa del mercado de un mayor endurecimiento monetario en Estados Unidos, con una probabilidad del 83 % de un aumento de 25 puntos básicos de la Reserva Federal en enero según FedWatch de CME. En paralelo, el euro cedió a USD 1.0674 y se encamina a una caída anual del 9.1 % con el ciclo de alzas del BCE en pausa, mientras el yen se debilitó hasta 162.74 por dólar, su menor nivel desde finales de julio, manteniendo a los mercados atentos a una posible intervención cambiaria en Japón.",
+   "date": "2026-12-28",
+   "source": "Reuters / Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/currencies/articles/risk-sensitive-currencies-slide-chip-053234787.html",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Internacional",
+   "lang": "es",
+   "banks": [],
+   "tags": [
+    "Fed",
+    "BCE",
+    "BoJ",
+    "tasas de interés",
+    "divisas"
+   ],
+   "manual": true
+  },
+  {
+   "id": "boj-resumen-opiniones-diciembre-2026-yen-inflacion-2026-12",
+   "title": "El Banco de Japón publica el resumen de opiniones de diciembre y destaca el impacto inflacionario de la debilidad del yen",
+   "summary": "El Banco de Japón (BoJ) divulgó el 28 de diciembre el resumen de opiniones correspondiente a su reunión de política monetaria del 17 y 18 de diciembre de 2026, en el que los miembros del consejo debatieron el efecto de la depreciación del yen sobre los precios internos. Según el documento oficial citado por Reuters, los responsables de la política monetaria señalaron la evolución del tipo de cambio como uno de los factores más relevantes para la trayectoria de la inflación doméstica, en un contexto en que la moneda japonesa cotiza cerca de 162.74 por dólar.",
+   "date": "2026-12-28",
+   "source": "Banco de Japón (BoJ)",
+   "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Japón",
+   "lang": "es",
+   "banks": [],
+   "tags": [
+    "BoJ",
+    "política monetaria",
+    "inflación",
+    "yen",
+    "Japón"
+   ],
+   "manual": true
+  },
   {
    "id": "banrep-colombia-encuesta-expectativas-2027-2028-2026-12",
    "title": "El mercado en Colombia prevé tasas del Banco de la República por encima de 11 % al cierre de 2027",
@@ -40,27 +82,6 @@
    "manual": true
   },
   {
-   "id": "canada-bancos-demanda-efectivo-ciberataques-2026-12",
-   "title": "El Banco de Canadá reporta repunte en retiros de efectivo tras advertencia oficial sobre ciberataques",
-   "summary": "El Banco de Canadá confirmó un aumento en la demanda de efectivo por encima del patrón habitual de fin de año, luego de que el gobierno federal recomendara a la población mantener una suma modesta a mano ante posibles ciberataques que afecten la banca en línea. Ante reportes de limitaciones puntuales en algunas sucursales, la Asociación Canadiense de Banqueros y entidades como Grupo Desjardins señalaron que se trata de un ajuste logístico y aseguraron que trabajan para mantener abastecidos los cajeros automáticos y oficinas bancarias.",
-   "date": "2026-12-25",
-   "source": "La Prensa / BBC News Mundo",
-   "url": "https://www.prensa.com/mundo/los-bancos-canadienses-intentan-aliviar-la-preocupacion-por-la-escasez-de-efectivo-tras-advertencia-de-un-ciberataque/",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Canadá",
-   "lang": "es",
-   "banks": [],
-   "tags": [
-    "Banco de Canadá",
-    "ciberseguridad",
-    "efectivo",
-    "banca digital",
-    "Canadá"
-   ],
-   "manual": true
-  },
-  {
    "id": "boj-calendario-compras-jgb-1t-2027-2026-12",
    "title": "El Banco de Japón fija en 2.1 billones de yenes sus compras mensuales de bonos soberanos para el primer trimestre de 2027",
    "summary": "El Departamento de Mercados Financieros del Banco de Japón (BoJ) publicó el 25 de diciembre su calendario trimestral de compras directas de bonos del Gobierno japonés (JGB) para el período enero-marzo de 2027, estableciendo un ritmo mensual de referencia de 2.10 billones de yenes (2.07 billones en bonos con cupón y 30,000 millones en bonos indexados a la inflación). La mayor parte de las compras se concentrará en plazos de 1 a 10 años —590,000 millones en 1-3 años, 530,000 millones en 3-5 años y 550,000 millones en 5-10 años—, mientras que los tramos de 10-25 años y más de 25 años recibirán 150,000 millones de yenes cada uno, avanzando en la normalización del balance tras el alza de tasas del BoJ al 1.5 %.",
@@ -78,6 +99,27 @@
     "bonos soberanos",
     "JGB",
     "balance"
+   ],
+   "manual": true
+  },
+  {
+   "id": "canada-bancos-demanda-efectivo-ciberataques-2026-12",
+   "title": "El Banco de Canadá reporta repunte en retiros de efectivo tras advertencia oficial sobre ciberataques",
+   "summary": "El Banco de Canadá confirmó un aumento en la demanda de efectivo por encima del patrón habitual de fin de año, luego de que el gobierno federal recomendara a la población mantener una suma modesta a mano ante posibles ciberataques que afecten la banca en línea. Ante reportes de limitaciones puntuales en algunas sucursales, la Asociación Canadiense de Banqueros y entidades como Grupo Desjardins señalaron que se trata de un ajuste logístico y aseguraron que trabajan para mantener abastecidos los cajeros automáticos y oficinas bancarias.",
+   "date": "2026-12-25",
+   "source": "La Prensa / BBC News Mundo",
+   "url": "https://www.prensa.com/mundo/los-bancos-canadienses-intentan-aliviar-la-preocupacion-por-la-escasez-de-efectivo-tras-advertencia-de-un-ciberataque/",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Canadá",
+   "lang": "es",
+   "banks": [],
+   "tags": [
+    "Banco de Canadá",
+    "ciberseguridad",
+    "efectivo",
+    "banca digital",
+    "Canadá"
    ],
    "manual": true
   },
