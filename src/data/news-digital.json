@@ -1,5 +1,86 @@
 [
   {
+    "id": "vietnam-primera-licencia-exchange-cripto-scex-2026-12-28",
+    "title": "Vietnam otorga su primera licencia de exchange cripto a SCEX dentro de su programa piloto",
+    "summary": "El Ministerio de Finanzas de Vietnam concedió el 24 de diciembre la licencia n.º 01/GP-BTC a Sacom Crypto Asset Exchange (SCEX), la primera de las cinco empresas seleccionadas para el piloto de plataformas de activos digitales. La firma elevó su capital a unos 10 billones de dong (cerca de 380 millones de dólares) para cumplir los requisitos. Los inversores locales tienen hasta el 24 de junio de 2027 para trasladar sus operaciones a exchanges autorizados; aún no se anuncian la fecha de lanzamiento ni los activos listados.",
+    "date": "2026-12-28",
+    "source": "Crypto Briefing",
+    "url": "https://cryptobriefing.com/vietnam-first-crypto-exchange-license-scex/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Vietnam",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "exchanges",
+      "licencias",
+      "regulación",
+      "Asia"
+    ]
+  },
+  {
+    "id": "mica-seis-meses-revision-ue-binance-ausente-espana-21-licencias-2026-12-28",
+    "title": "Seis meses de MiCA: la UE prepara una revisión, Binance sigue sin licencia y España suma 21 entidades autorizadas",
+    "summary": "A seis meses de la plena aplicación del reglamento europeo MiCA, la Comisión Europea trabaja en revisar el texto ante problemas no resueltos, como la captación de clientes europeos desde fuera de la UE por operadores sin licencia, y los reguladores piden poder bloquear a esos proveedores. Binance, cuya solicitud vía Grecia fue rechazada, aspira a obtener su licencia en 2027. En España, 21 entidades tienen autorización, una quinta parte de las que la solicitaron, y ESMA recuerda a los usuarios verificar que su plataforma esté autorizada.",
+    "date": "2026-12-28",
+    "source": "El Mundo",
+    "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/28/6b293029e9cf4a586a8b458f.html",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Unión Europea",
+    "lang": "es",
+    "banks": [],
+    "tags": [
+      "MiCA",
+      "ESMA",
+      "regulación",
+      "exchanges",
+      "España"
+    ]
+  },
+  {
+    "id": "india-liquidacion-transfronteriza-rupia-digital-sin-diseno-final-2026-12-28",
+    "title": "India: la liquidación transfronteriza mayorista con rupia digital sigue sin diseño definitivo, informa el Gobierno",
+    "summary": "El Ministerio de Finanzas indio informó al Lok Sabha que el Banco de la Reserva de la India (RBI) mantiene conversaciones con otros bancos centrales sobre el diseño operativo de liquidaciones bilaterales transfronterizas con la rupia digital mayorista, pero que todavía no se ha finalizado ningún diseño. La respuesta llegó tras una consulta parlamentaria sobre el avance de la CBDC en pagos internacionales.",
+    "date": "2026-12-28",
+    "source": "NDTV Profit",
+    "url": "https://www.ndtvprofit.com/economy/cross-border-digital-rupee-settlements-still-on-the-drawing-board-govt-tells-lok-sabha-12521398",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "India",
+    "lang": "en",
+    "banks": [
+      "Reserve Bank of India"
+    ],
+    "tags": [
+      "CBDC",
+      "banca",
+      "bancos centrales",
+      "pagos transfronterizos"
+    ]
+  },
+  {
+    "id": "iran-amplia-piloto-rial-digital-monitoreo-transacciones-2026-12-27",
+    "title": "Irán amplía el piloto del rial digital y lo presenta como herramienta para vigilar transacciones",
+    "summary": "El Banco Central de Irán anunció el 27 de diciembre una ampliación del piloto de su CBDC, con un tope de emisión de 10 billones de riales en la fase experimental y billeteras operadas desde la app de mensajería Bale. La entidad afirma que el rial digital mejorará el monitoreo de flujos de fondos en tiempo real y protegerá los pagos frente a ataques, como complemento del efectivo y los depósitos bancarios, que ya concentran más del 95 % de las transacciones diarias.",
+    "date": "2026-12-27",
+    "source": "Crypto Briefing",
+    "url": "https://cryptobriefing.com/iran-central-bank-digital-rial-monitoring/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Irán",
+    "lang": "en",
+    "banks": [
+      "Banco Central de Irán"
+    ],
+    "tags": [
+      "CBDC",
+      "banca",
+      "bancos centrales",
+      "pagos"
+    ]
+  },
+  {
     "id": "banco-de-corea-pruebas-tokens-deposito-500000-participantes-2027",
     "title": "El Banco de Corea planea pruebas de tokens de depósito con nueve bancos y hasta 500.000 participantes",
     "summary": "En su plan de política monetaria y crediticia para 2027, el Banco de Corea prevé ensayos prácticos de tokens de depósito con nueve bancos comerciales y hasta 500.000 participantes, con el fin de sentar las bases para el uso comercial de estos tokens y de monedas digitales institucionales. Las pruebas aún no se han realizado y el informe no menciona directamente a las stablecoins; también contempla nuevas salvaguardas para la infraestructura de pagos y liquidación.",
@@ -3497,166 +3578,6 @@
       "stablecoins",
       "protección al usuario",
       "Rusia"
-    ]
-  },
-  {
-    "id": "esma-renovara-registro-mica-plataforma-2027-2026-11-27",
-    "title": "ESMA reemplazará en 2027 su registro provisional de MiCA por una plataforma web con libros blancos alojados",
-    "summary": "La Autoridad Europea de Valores y Mercados (ESMA) prepara para mediados de 2027 un nuevo registro público de MiCA que sustituirá el sistema actual basado en hojas de cálculo y envíos por correo de los supervisores nacionales. La plataforma permitirá búsquedas, verificará datos contra el registro global de identificadores de entidades (GLEIF), conservará el historial de versiones de los libros blancos de criptoactivos y los alojará directamente, además de ofrecer descargas en CSV y acceso por API. El registro es la referencia para comprobar si un proveedor cripto está autorizado en la UE.",
-    "date": "2026-11-27",
-    "source": "Cointelegraph",
-    "url": "https://cointelegraph.com/news/esma-overhaul-eu-mica-crypto-register-2027",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Unión Europea",
-    "lang": "en",
-    "banks": [],
-    "tags": [
-      "MiCA",
-      "ESMA",
-      "regulación",
-      "transparencia",
-      "Unión Europea"
-    ]
-  },
-  {
-    "id": "injective-pide-sec-ampliar-exencion-acciones-tokenizadas-libros-ordenes-2026-11-27",
-    "title": "Injective pide a la SEC que la exención para acciones tokenizadas incluya plataformas con libro de órdenes",
-    "summary": "Injective Labs solicitó a la SEC de EE. UU. que su “Innovation Exemption” de cinco años, que permite negociar acciones estadounidenses tokenizadas en blockchain sin registrarse como bolsa nacional, no se limite a plataformas con creadores de mercado automatizados (AMM). La empresa argumenta que el criterio debería ser tecnológicamente neutral y propone salvaguardas como vigilancia contra manipulación, bloqueo de operaciones consigo mismo, límites de precio y suspensión cuando se detenga la acción subyacente. Proyectos como OKXICE y Formation desarrollan sus plataformas bajo el esquema de AMM.",
-    "date": "2026-11-27",
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/markets/2026/11/27/injective-asks-sec-to-allow-order-books-for-tokenized-stock-trading",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Estados Unidos",
-    "lang": "en",
-    "banks": [],
-    "tags": [
-      "tokenización",
-      "SEC",
-      "valores",
-      "regulación",
-      "Estados Unidos"
-    ]
-  },
-  {
-    "id": "emiratos-arabes-unidos-primeros-bonos-soberanos-digitales-dirham-2026-11-27",
-    "title": "Emiratos Árabes Unidos emite sus primeros bonos soberanos digitales en dírhams por unos USD 50 millones",
-    "summary": "El Ministerio de Finanzas de EAU emitió bonos del Tesoro digitales por 180 millones de dírhams (unos USD 50 millones) a dos años, usando la infraestructura digital de Euroclear y con cotización en Nasdaq Dubai. Standard Chartered actuó como agente de liquidación, Citi como agente emisor y pagador y Emirates NBD como estructurador; seis bancos operadores primarios, entre ellos FAB, ADCB, Mashreq y HSBC, recibieron la emisión.",
-    "date": "2026-11-27",
-    "source": "Ministerio de Finanzas de EAU",
-    "url": "https://mof.gov.ae/en/news/ministry-of-finance-issues-first-aed-denominated-digital-sovereign-treasury-bonds/",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Emiratos Árabes Unidos",
-    "lang": "en",
-    "banks": [
-      "Standard Chartered",
-      "Citi",
-      "Emirates NBD",
-      "HSBC",
-      "First Abu Dhabi Bank",
-      "Abu Dhabi Commercial Bank",
-      "Mashreq"
-    ],
-    "tags": [
-      "banca",
-      "tokenización",
-      "deuda soberana",
-      "infraestructura de mercado",
-      "Emiratos Árabes Unidos"
-    ]
-  },
-  {
-    "id": "maybank-primera-transaccion-bonos-gobierno-malasia-tokenizados-2026-11-27",
-    "title": "Maybank realiza la primera transacción con bonos del Gobierno de Malasia tokenizados",
-    "summary": "Maybank y su aseguradora Etiqa ejecutaron la primera operación con Malaysian Government Securities tokenizados, dentro del Digital Asset Innovation Hub del Banco Negara Malaysia. El piloto combinó valores tokenizados, depósitos tokenizados y custodia en un flujo programable de entrega contra pago que enlaza infraestructura blockchain y convencional; Maybank custodió el efectivo y los valores subyacentes.",
-    "date": "2026-11-27",
-    "source": "Global Government Finance",
-    "url": "https://www.globalgovernmentfinance.com/malaysia-tokenised-government-securities-transaction-maybank-bgn/",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Malasia",
-    "lang": "en",
-    "banks": [
-      "Maybank"
-    ],
-    "tags": [
-      "banca",
-      "tokenización",
-      "depósitos tokenizados",
-      "deuda soberana",
-      "bancos centrales",
-      "Malasia"
-    ]
-  },
-  {
-    "id": "b3-seis-bancos-stablecoin-open-brl-reales-2026-11-27",
-    "title": "La bolsa brasileña B3 y seis instituciones financieras crearán Open BRL, una stablecoin respaldada en reales",
-    "summary": "B3 se alió con Bradesco, BTG Pactual, Itaú Unibanco, Safra, Santander y XP para desarrollar Open BRL, una stablecoin vinculada uno a uno al real y emitida por Banco B3, que custodiará las reservas. La idea es ofrecer una infraestructura compartida y neutral para mover fondos entre instituciones y liquidar operaciones con activos digitales, incluida una futura plataforma de acciones tokenizadas. Prevén lanzarla en el primer trimestre de 2027, abierta a otras entidades; el banco central fue informado y la CVM apoya la iniciativa.",
-    "date": "2026-11-27",
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/business/2026/11/27/brazil-s-stock-exchange-teams-up-with-major-banks-to-launch-real-pegged-stablecoin",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Brasil",
-    "lang": "en",
-    "banks": [
-      "Bradesco",
-      "BTG Pactual",
-      "Itaú Unibanco",
-      "Safra",
-      "Santander",
-      "XP"
-    ],
-    "tags": [
-      "banca",
-      "stablecoins",
-      "tokenización",
-      "liquidación",
-      "Brasil"
-    ]
-  },
-  {
-    "id": "banco-de-japon-kamiyama-stablecoins-reservas-unicidad-del-dinero-2026-11-27",
-    "title": "Banco de Japón: las stablecoins necesitan reglas de reservas y enlaces con el dinero del banco central para preservar la «unicidad del dinero»",
-    "summary": "En un discurso en un seminario del FMI en Tokio, el director ejecutivo del Banco de Japón Kazushige Kamiyama sostuvo que stablecoins y depósitos tokenizados probablemente convivirán con otras formas de dinero digital, pero que ello exige regular reservas y estructuras operativas y diseñar vínculos con el dinero del banco central para evitar la fragmentación. Explicó que el banco lanzó un DLT Sandbox con titulares de cuentas corrientes para probar pagos transfronterizos, liquidación interbancaria y la liquidación de bonos públicos tokenizados, y que participa en el Proyecto Agorá del BIS.",
-    "date": "2026-11-27",
-    "source": "Bank of Japan",
-    "url": "https://www.boj.or.jp/en/about/press/koen_2026/data/ko261127a.pdf",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Japón",
-    "lang": "en",
-    "banks": [],
-    "tags": [
-      "banca",
-      "bancos centrales",
-      "stablecoins",
-      "depósitos tokenizados",
-      "tokenización",
-      "Japón"
-    ]
-  },
-  {
-    "id": "bcra-recomendaria-desalentar-conversiones-usdt-dolar-mep-2026-11-27",
-    "title": "El BCRA habría pedido informalmente a billeteras y plataformas cripto desalentar conversiones entre USDT y dólar MEP",
-    "summary": "Según ejecutivos del sector citados por iProUP y crypto.news, el Banco Central de la República Argentina recomendó de manera informal a algunas billeteras digitales y plataformas cripto desalentar operaciones que conectan la stablecoin USDT con el dólar MEP, con el fin de contener la brecha cambiaria. No se trató de una norma ni de una orden de bloqueo y las operaciones habituales continuaron. El jueves, USDT promedió unos 1.760 pesos frente a 1.663 del MEP, una prima cercana al 5,8 %.",
-    "date": "2026-11-27",
-    "source": "DiarioBitcoin",
-    "url": "https://www.diariobitcoin.com/argentina/banco-central-de-argentina-habria-pedido-desalentar-operaciones-entre-usdt-y-dolar-mep/",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Argentina",
-    "lang": "es",
-    "banks": [],
-    "tags": [
-      "banca",
-      "bancos centrales",
-      "stablecoins",
-      "USDT",
-      "regulación",
-      "Argentina"
     ]
   }
 ]
