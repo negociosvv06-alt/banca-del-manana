@@ -67,6 +67,7 @@ main:focus,main:focus-visible{outline:none}
 .nl-ok{background:var(--teal-soft);color:#0b5f58;border-radius:8px;padding:.6rem .8rem;font-weight:600}[data-theme=dark] .nl-ok{color:#9be7df}
 .newsletter .field-err{min-height:1.1em;margin:0}
 .footer-news{margin-bottom:1.5rem}
+.footer-social{margin-top:.75rem}.footer-social a{display:inline-flex;align-items:center;gap:.5rem;min-height:36px;font-size:.9rem;font-weight:600}
 /* Activos digitales */
 .da-layout{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:2rem;align-items:start;margin-top:1rem}
 .da-layout h2{margin-top:.5rem}

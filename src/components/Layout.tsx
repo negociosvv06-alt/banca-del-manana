@@ -47,6 +47,12 @@ export default function Layout() {
           <div><h2>Legal</h2><ul><li><Link to="/metodologia">Metodología editorial</Link></li><li><Link to="/contacto">Contacto</Link></li><li><Link to="/privacidad">Privacidad</Link></li><li><Link to="/terminos">Términos de uso</Link></li><li><Link to="/aviso-legal">Aviso financiero</Link></li></ul></div>
         </div>
         <p className="container small disclaimer">Banca del Mañana es un medio informativo y educativo independiente. No es un banco, no capta fondos ni ofrece asesoría financiera personalizada. Verifique siempre con la entidad y con la Superintendencia correspondiente. © {new Date().getFullYear()} Banca del Mañana.</p>
+        <div className="container footer-social">
+          <a href="https://www.youtube.com/@BancaDelManana" target="_blank" rel="noopener noreferrer" aria-label="Síguenos en YouTube: canal de Banca del Mañana (se abre en una pestaña nueva)">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.6 31.6 0 0 0 0 12a31.6 31.6 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.6 31.6 0 0 0 24 12a31.6 31.6 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.2 3.6-6.2 3.6Z"/></svg>
+            Síguenos en YouTube
+          </a>
+        </div>
       </footer>
     </>
   );
