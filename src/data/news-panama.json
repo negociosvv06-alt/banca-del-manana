@@ -1,5 +1,30 @@
 [
     {
+        "id": "nexo-tasas-prestamos-personales-diciembre-2026",
+        "title": "Préstamos personales: 18 de 24 bancos reportan tasas nominales de 10 % o menos en diciembre",
+        "summary": "Con base en el tarifario de diciembre de 2026 de la Superintendencia de Bancos, nexo.la reporta que la tasa nominal informativa promedio para préstamos personales se mantiene en 9.7 %, igual que en julio. Pacific Bank (7 %), Banco Lafise Panamá (7.93 %), Banco Delta y Banco Prival (8 %) informan las tasas más bajas, mientras BBP Bank (13 %), Banco Nacional de Panamá y BCT Bank (12 %) las más altas; Caja de Ahorros figura en 8.75 % y Banco General en 10.5 %. Siete bancos cambiaron su tasa desde julio: Banco Delta tuvo la mayor baja (de 10.2 % a 8 %) y Banco Davivienda la mayor alza (de 8.25 % a 9.5 %). Se trata de tasas informativas, no ofertas garantizadas, por lo que conviene comparar el costo total del crédito.",
+        "date": "2026-12-28",
+        "source": "nexo.la",
+        "url": "https://nexo.la/prestamos-personales-tasas-bancos/",
+        "category": "credito",
+        "type": "noticia",
+        "country": "Panamá",
+        "lang": "es",
+        "banks": [
+            "lafise",
+            "caja-de-ahorros",
+            "banco-general",
+            "banco-nacional"
+        ],
+        "tags": [
+            "préstamos personales",
+            "tasas de interés",
+            "SBP",
+            "tarifario",
+            "educación financiera"
+        ]
+    },
+    {
         "id": "pagos-inmediatos-45-latam-banca-2027-2026-12",
         "title": "Los pagos inmediatos alcanzan el 45 % del volumen digital en Latinoamérica y elevan la presión operativa sobre la banca para 2027",
         "summary": "Según un análisis de la firma de tecnología financiera Topaz (Grupo Stefanini) que cita datos del Banco Mundial, los pagos inmediatos en América Latina pasaron de representar el 2 % del volumen de pagos digitales en 2017 al 45 % en 2024, sometiendo a las plataformas bancarias a mayor presión operativa. El informe identifica cinco prioridades para la banca regional rumbo a 2027: garantizar trazabilidad y operación continua 24/7, equilibrar la prevención de fraudes sin generar bloqueos por error a clientes legítimos, delimitar responsabilidades en ecosistemas de finanzas abiertas con terceros, aplicar la inteligencia artificial en casos acotados con datos unificados —en línea con advertencias del BIS— y modernizar la infraestructura tecnológica sin interrumpir el servicio.",

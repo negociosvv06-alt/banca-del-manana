@@ -1,44 +1,23 @@
 {
- "lastRun": "2026-12-28T13:07:57.160Z",
+ "lastRun": "2026-12-29T13:06:00.256Z",
  "sources": {
   "fed": {
    "ok": true,
-   "fetchedAt": "2026-12-28T13:07:57.160Z",
+   "fetchedAt": "2026-12-29T13:06:00.256Z",
    "count": 12
   },
   "ecb": {
    "ok": true,
-   "fetchedAt": "2026-12-28T13:07:57.160Z",
+   "fetchedAt": "2026-12-29T13:06:00.256Z",
    "count": 12
   },
   "bis": {
    "ok": true,
-   "fetchedAt": "2026-12-28T13:07:57.160Z",
+   "fetchedAt": "2026-12-29T13:06:00.256Z",
    "count": 7
   }
  },
  "items": [
-  {
-   "id": "reuters-dolar-fed-yen-euro-bancos-centrales-2026-12",
-   "title": "El dólar cierra 2026 con su mayor alza desde 2022 ante expectativas de subida de tasas de la Fed, mientras el yen entra en zona de vigilancia",
-   "summary": "El índice dólar avanzó un 0.3 % hasta 106.43 el 28 de diciembre —acumulando un alza anual del 8.3 %, su mejor desempeño desde 2022—, impulsado por la expectativa del mercado de un mayor endurecimiento monetario en Estados Unidos, con una probabilidad del 83 % de un aumento de 25 puntos básicos de la Reserva Federal en enero según FedWatch de CME. En paralelo, el euro cedió a USD 1.0674 y se encamina a una caída anual del 9.1 % con el ciclo de alzas del BCE en pausa, mientras el yen se debilitó hasta 162.74 por dólar, su menor nivel desde finales de julio, manteniendo a los mercados atentos a una posible intervención cambiaria en Japón.",
-   "date": "2026-12-28",
-   "source": "Reuters / Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/currencies/articles/risk-sensitive-currencies-slide-chip-053234787.html",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Internacional",
-   "lang": "es",
-   "banks": [],
-   "tags": [
-    "Fed",
-    "BCE",
-    "BoJ",
-    "tasas de interés",
-    "divisas"
-   ],
-   "manual": true
-  },
   {
    "id": "boj-resumen-opiniones-diciembre-2026-yen-inflacion-2026-12",
    "title": "El Banco de Japón publica el resumen de opiniones de diciembre y destaca el impacto inflacionario de la debilidad del yen",
@@ -57,6 +36,27 @@
     "inflación",
     "yen",
     "Japón"
+   ],
+   "manual": true
+  },
+  {
+   "id": "reuters-dolar-fed-yen-euro-bancos-centrales-2026-12",
+   "title": "El dólar cierra 2026 con su mayor alza desde 2022 ante expectativas de subida de tasas de la Fed, mientras el yen entra en zona de vigilancia",
+   "summary": "El índice dólar avanzó un 0.3 % hasta 106.43 el 28 de diciembre —acumulando un alza anual del 8.3 %, su mejor desempeño desde 2022—, impulsado por la expectativa del mercado de un mayor endurecimiento monetario en Estados Unidos, con una probabilidad del 83 % de un aumento de 25 puntos básicos de la Reserva Federal en enero según FedWatch de CME. En paralelo, el euro cedió a USD 1.0674 y se encamina a una caída anual del 9.1 % con el ciclo de alzas del BCE en pausa, mientras el yen se debilitó hasta 162.74 por dólar, su menor nivel desde finales de julio, manteniendo a los mercados atentos a una posible intervención cambiaria en Japón.",
+   "date": "2026-12-28",
+   "source": "Reuters / Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/currencies/articles/risk-sensitive-currencies-slide-chip-053234787.html",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Internacional",
+   "lang": "es",
+   "banks": [],
+   "tags": [
+    "Fed",
+    "BCE",
+    "BoJ",
+    "tasas de interés",
+    "divisas"
    ],
    "manual": true
   },
