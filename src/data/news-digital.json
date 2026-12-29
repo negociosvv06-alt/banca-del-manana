@@ -1,5 +1,164 @@
 [
   {
+    "id": "india-descarta-marco-regulatorio-integral-criptomonedas-stablecoins-2026-12-29",
+    "title": "India descarta por ahora un marco regulatorio integral para los exchanges de criptomonedas",
+    "summary": "El viceministro de Finanzas de India, Pankaj Chaudhary, informó al Rajya Sabha que el Gobierno no propone crear una regulación integral para las plataformas de intercambio y los proveedores de servicios de activos digitales. Señaló que los criptoactivos, incluidas las stablecoins, siguen sin una regulación específica en el país, aunque desde marzo de 2023 están sujetos a normas contra el lavado de dinero y el financiamiento del terrorismo. Estos proveedores deben informar de determinadas transacciones y de las operaciones sospechosas a la unidad de inteligencia financiera india.",
+    "date": "2026-12-29",
+    "source": "The Tribune",
+    "url": "https://www.tribuneindia.com/news/business/govt-rules-out-comprehensive-regulatory-framework-for-crypto-exchanges/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "India",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "regulación",
+      "exchanges",
+      "stablecoins",
+      "prevención de blanqueo"
+    ]
+  },
+  {
+    "id": "rusia-ley-retencion-impuestos-exchanges-cripto-2028-2026-12-29",
+    "title": "Rusia exigirá desde 2028 que exchanges y corredores retengan impuestos sobre las ganancias cripto",
+    "summary": "Vladímir Putin firmó el 28 de diciembre una ley que obliga a las plataformas de intercambio de criptomonedas, los corredores y los administradores fiduciarios a retener, a partir de 2028, el impuesto sobre la renta de las ganancias de sus clientes. La retención se hará sobre los saldos en rublos. La norma también exime del impuesto al valor agregado a ciertos instrumentos digitales extranjeros, entre ellos USDT según la agencia Interfax, con efecto retroactivo desde el 1 de septiembre de 2026.",
+    "date": "2026-12-29",
+    "source": "Cointelegraph",
+    "url": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Rusia",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "regulación",
+      "impuestos",
+      "exchanges",
+      "stablecoins"
+    ]
+  },
+  {
+    "id": "kazajistan-reserva-estatal-bitcoin-minado-localmente-2026-12-29",
+    "title": "Kazajistán comienza a destinar parte del bitcoin minado en el país a su reserva estatal de criptoactivos",
+    "summary": "El viceprimer ministro y ministro de Inteligencia Artificial y Desarrollo Digital, Zhaslan Madiyev, anunció el inicio del primer proyecto estratégico de minería de criptomonedas de Kazajistán. Una parte del bitcoin obtenido en ese proyecto se incorpora a la reserva estatal de criptoactivos. El ministro también informó que los ciudadanos pueden realizar pagos con criptomonedas mediante las terminales de pago de Alatau City Bank.",
+    "date": "2026-12-29",
+    "source": "Qazinform",
+    "url": "https://qazinform.com/news/kazakhstan-channels-locally-mined-bitcoin-into-state-crypto-reserve-3d55bf",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Kazajistán",
+    "lang": "en",
+    "banks": [
+      "Alatau City Bank"
+    ],
+    "tags": [
+      "bitcoin",
+      "reservas estatales",
+      "minería",
+      "banca",
+      "pagos"
+    ]
+  },
+  {
+    "id": "argentina-ciudadania-inversion-solo-transferencias-bancarias-sin-cripto-2026-12-29",
+    "title": "Argentina excluye los criptoactivos de su programa de ciudadanía por inversión y exige transferencias bancarias",
+    "summary": "La Resolución 2274/2026 del Ministerio de Economía de Argentina, publicada el 29 de diciembre, fija dos vías para solicitar la ciudadanía por inversión: un aporte no reembolsable de 500.000 dólares al Tesoro o la compra de un título de deuda pública por al menos un millón de dólares. En ambos casos, el dinero debe ingresar mediante transferencia bancaria en moneda extranjera y no se aceptan pagos con criptoactivos. Los montos superan los anunciados en octubre.",
+    "date": "2026-12-29",
+    "source": "El Cronista",
+    "url": "https://www.cronista.com/economia-politica/pasaportes-dorados-el-gobierno-definio-cuanto-deberan-pagar-los-extranjeros-para-ser-argentinos/",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Argentina",
+    "lang": "es",
+    "banks": [],
+    "tags": [
+      "regulación",
+      "criptomonedas",
+      "banca",
+      "pagos"
+    ]
+  },
+  {
+    "id": "corea-sur-sandbox-blockchain-instituciones-financieras-excluye-stablecoins-2026-12-29",
+    "title": "Corea del Sur flexibilizará sus normas para que las instituciones financieras prueben servicios con blockchain",
+    "summary": "La Comisión de Servicios Financieros de Corea del Sur (FSC) otorgará exenciones, mediante su entorno regulatorio de pruebas, a las restricciones que impiden conectar los sistemas internos de las entidades financieras con redes blockchain. El programa comenzará en enero de 2027 y abarcará remesas, pagos, liquidación y emisión de productos financieros. Los servicios con stablecoins quedan excluidos por ahora y se analizarán por separado. Las entidades aprobadas tendrán que aplicar controles de seguridad y no podrán guardar directamente en la blockchain datos personales ni crediticios.",
+    "date": "2026-12-29",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Corea del Sur",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "blockchain",
+      "regulación",
+      "banca",
+      "pagos",
+      "sandbox"
+    ]
+  },
+  {
+    "id": "corea-sur-plan-criptografia-poscuantica-banca-exchanges-2026-12-28",
+    "title": "Corea del Sur presenta un plan de transición a la criptografía poscuántica para la banca y los exchanges",
+    "summary": "La Comisión de Servicios Financieros de Corea del Sur anunció medidas para migrar a la criptografía poscuántica en los sectores bancario, de seguros y de activos digitales. En enero de 2027 creará un órgano de consulta público-privado para elaborar una hoja de ruta y directrices. Desde la segunda mitad de 2027, las plataformas de intercambio deberán considerar estos riesgos al revisar las nuevas cotizaciones. Los proveedores de activos virtuales deberían iniciar su transición en el cuarto trimestre de ese año, empezando por la protección de los activos de los usuarios.",
+    "date": "2026-12-28",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Corea del Sur",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "ciberseguridad",
+      "criptografía poscuántica",
+      "banca",
+      "exchanges",
+      "custodia"
+    ]
+  },
+  {
+    "id": "reino-unido-hmrc-impuesto-transferencias-fondos-tokenizados-2026-12-28",
+    "title": "Reino Unido aclara cómo se aplica el impuesto a las transferencias de fondos tokenizados",
+    "summary": "La agencia tributaria británica HMRC actualizó su manual de criptoactivos para precisar que las normas fiscales existentes se aplican a los fondos tokenizados. Estas transferencias pueden quedar exentas del impuesto de reserva sobre el timbre del 0,5 % si se notifica al gestor del fondo y se actualiza el registro oficial de propiedad. La guía abarca tanto los tokens que constituyen las propias participaciones como los que representan participaciones ya existentes.",
+    "date": "2026-12-28",
+    "source": "Cointelegraph",
+    "url": "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Reino Unido",
+    "lang": "en",
+    "banks": [],
+    "tags": [
+      "tokenización",
+      "fondos",
+      "impuestos",
+      "regulación"
+    ]
+  },
+  {
+    "id": "nomura-venta-laser-digital-marex-2026-12-28",
+    "title": "Nomura venderá su filial de criptoactivos Laser Digital a la británica Marex",
+    "summary": "El grupo financiero japonés Nomura acordó vender la totalidad de su participación en Laser Digital, su filial suiza de criptoactivos, a Marex, empresa británica dedicada a futuros de materias primas. El cierre está previsto para el primer semestre de 2027 y depende de las aprobaciones regulatorias. Según Nikkei, la decisión responde a la falta de rentabilidad de la filial, en parte por los elevados requisitos de capital que implica mantener criptomonedas. Nomura planea seguir en este negocio colaborando con Marex.",
+    "date": "2026-12-28",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
+    "category": "activos-digitales",
+    "type": "noticia",
+    "country": "Japón",
+    "lang": "en",
+    "banks": [
+      "Nomura"
+    ],
+    "tags": [
+      "banca",
+      "adquisiciones",
+      "requisitos de capital",
+      "criptomonedas"
+    ]
+  },
+  {
     "id": "vietnam-primera-licencia-exchange-cripto-scex-2026-12-28",
     "title": "Vietnam otorga su primera licencia de exchange cripto a SCEX dentro de su programa piloto",
     "summary": "El Ministerio de Finanzas de Vietnam concedió el 24 de diciembre la licencia n.º 01/GP-BTC a Sacom Crypto Asset Exchange (SCEX), la primera de las cinco empresas seleccionadas para el piloto de plataformas de activos digitales. La firma elevó su capital a unos 10 billones de dong (cerca de 380 millones de dólares) para cumplir los requisitos. Los inversores locales tienen hasta el 24 de junio de 2027 para trasladar sus operaciones a exchanges autorizados; aún no se anuncian la fecha de lanzamiento ni los activos listados.",
@@ -3476,108 +3635,6 @@
       "gobierno corporativo",
       "MiCA",
       "Corea del Sur"
-    ]
-  },
-  {
-    "id": "world-liberty-token-cae-50-por-ciento-cierre-futuros-binance-2026-11-28",
-    "title": "El token de World Liberty Financial, vinculado a la familia Trump, cae cerca de 50 % en una noche",
-    "summary": "Según Reuters, el token de World Liberty Financial pasó de unos USD 0,039 a cerca de USD 0,018 entre el viernes y el sábado, y acumula una caída de más de 90 % desde que empezó a cotizar en septiembre de 2025. El proyecto atribuyó el movimiento a que Binance liquidó y cerró automáticamente contratos de futuros perpetuos sobre el token; el exchange dijo que revisa la actividad de mercado y los datos de ejecución. El episodio ilustra cómo las decisiones de las plataformas y la liquidez pueden provocar oscilaciones extremas en criptoactivos.",
-    "date": "2026-11-28",
-    "source": "Reuters (vía Investing.com)",
-    "url": "https://www.investing.com/news/economy-news/trumpbacked-world-liberty-crypto-token-falls-around-50-overnight-5054356",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Estados Unidos",
-    "lang": "en",
-    "banks": [],
-    "tags": [
-      "mercado",
-      "exchanges",
-      "derivados",
-      "riesgo",
-      "Estados Unidos"
-    ]
-  },
-  {
-    "id": "binance-aprobacion-preliminar-bhutan-gelephu-2026-11-28",
-    "title": "Binance obtiene una aprobación preliminar del banco central de Gelephu para operar en Bután",
-    "summary": "Binance informó que el Gelephu Central Bank de Bután le otorgó una aprobación de principio para establecer operaciones reguladas con activos digitales, dentro de su plan de expandirse a cinco mercados asiáticos en 2027. La empresa aclaró que no se trata de una licencia completa y que deberá cumplir las condiciones del regulador antes de iniciar actividades. La expansión ocurre tras el robo de USD 6.300 millones vinculado a Corea del Norte que sufrió la plataforma el mes pasado, según Reuters.",
-    "date": "2026-11-28",
-    "source": "Reuters (vía The Hindu BusinessLine)",
-    "url": "https://www.thehindubusinessline.com/money-and-banking/cryptocurrency/binance-gets-preliminary-approval-to-establish-asia-hub-in-bhutan/article71753791.ece",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Bután",
-    "lang": "en",
-    "banks": [],
-    "tags": [
-      "exchanges",
-      "licencias",
-      "regulación",
-      "banca central",
-      "Asia"
-    ]
-  },
-  {
-    "id": "bnb-chain-woori-bank-bpn-piloto-pagos-stablecoins-corea-2026-11-28",
-    "title": "BNB Chain anuncia un piloto de pagos transfronterizos con stablecoins hacia Corea junto a Woori Bank y BPN",
-    "summary": "BNB Chain informó que trabaja con Woori Bank, uno de los mayores bancos surcoreanos, y la firma de pagos BPN en un piloto planificado de pagos con stablecoins hacia Corea, con rutas iniciales desde Brasil y Hong Kong. El anuncio no detalla fecha de inicio, montos ni qué stablecoin se usaría, y al cierre de la nota ni Woori Bank ni BPN lo habían confirmado. Corea aún no tiene un régimen vigente para emisores de stablecoins.",
-    "date": "2026-11-28",
-    "source": "Coindaro",
-    "url": "https://www.coindaro.com/bnb-chain-woori-bank-stablecoin-pilot/",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Corea del Sur",
-    "lang": "en",
-    "banks": [
-      "Woori Bank"
-    ],
-    "tags": [
-      "banca",
-      "stablecoins",
-      "pagos transfronterizos",
-      "Corea del Sur"
-    ]
-  },
-  {
-    "id": "banco-de-letonia-descarta-reserva-bitcoin-cautela-bonos-tokenizados-2026-11-28",
-    "title": "El Banco de Letonia descarta haber discutido una reserva en bitcoin y modera expectativas sobre bonos tokenizados",
-    "summary": "La subgobernadora de Latvijas Banka, Santa Purgaile, afirmó que una reserva nacional de bitcoin nunca se ha discutido y que cualquier decisión sobre reservas correspondería al conjunto del Eurosistema. Indicó que la emisión de bonos gubernamentales tokenizados en 2027 no está confirmada, aunque el banco participa en un grupo de trabajo sobre el marco legal. La unidad de inteligencia financiera elevó el riesgo de los proveedores de servicios cripto a medio-alto.",
-    "date": "2026-11-28",
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/es/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Letonia",
-    "lang": "es",
-    "banks": [],
-    "tags": [
-      "bancos centrales",
-      "tokenización",
-      "bitcoin",
-      "prevención de lavado",
-      "Unión Europea"
-    ]
-  },
-  {
-    "id": "banco-de-rusia-propone-bitcoin-ether-usdt-bolsas-limite-minoristas-2026-11-28",
-    "title": "El Banco de Rusia propone permitir bitcoin, ether y USDT en bolsas reguladas con un tope anual para inversionistas minoristas",
-    "summary": "El Banco de Rusia publicó para consulta un proyecto de instrucción que incluye a bitcoin, ether y la stablecoin USDT en la lista de criptomonedas que podrían negociarse públicamente en bolsas. Los inversionistas calificados podrían comprar sin restricciones todos los activos listados, mientras que los no calificados tendrían un límite de 300.000 rublos al año por intermediario (bróker, exchange o gestor). Todos deberán aprobar un test y conocer los riesgos antes de operar.",
-    "date": "2026-11-28",
-    "source": "AK&M",
-    "url": "https://www.akm.ru/eng/news/the-central-bank-proposes-to-allow-the-circulation-of-bitcoin-ethereum-and-tether-usdt-on-russian-ex/",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Rusia",
-    "lang": "en",
-    "banks": [],
-    "tags": [
-      "bancos centrales",
-      "regulación",
-      "exchanges",
-      "stablecoins",
-      "protección al usuario",
-      "Rusia"
     ]
   }
 ]
