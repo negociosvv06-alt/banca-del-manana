@@ -1,5 +1,122 @@
 [
     {
+        "id": "gobierno-nota-tesoro-aporte-css-2026-12",
+        "title": "El Gobierno cubrirá con una Nota del Tesoro su aporte de USD 1,004.6 millones a las pensiones de la CSS",
+        "summary": "Según una resolución publicada en la Gaceta Oficial el 29 de diciembre de 2026, el Estado entregará a la Caja de Seguro Social (CSS) una Nota del Tesoro por USD 1,004.64 millones para cubrir la totalidad de su aporte anual al fondo de pensiones. El título paga un interés anual de 5.75 % y vence el 30 de diciembre de 2028. A partir del 14 de enero de 2027, la CSS podrá solicitar su pago total o parcial, que el Estado deberá realizar en un máximo de 15 días calendario. En 2025 solo una parte del aporte se cubrió mediante este instrumento.",
+        "date": "2026-12-29",
+        "source": "nexo.la",
+        "url": "https://nexo.la/aporte-estado-css-pensiones-2026/",
+        "category": "economia",
+        "type": "noticia",
+        "country": "Panamá",
+        "lang": "es",
+        "banks": [],
+        "tags": [
+            "CSS",
+            "deuda pública",
+            "MEF",
+            "Notas del Tesoro",
+            "pensiones"
+        ]
+    },
+    {
+        "id": "apc-experian-credito-extranjeros-octubre-2026-12",
+        "title": "APC Experian prevé que el crecimiento de 2027 amplíe el acceso al crédito de los extranjeros en Panamá",
+        "summary": "APC Experian estima que la actividad turística, logística, de transporte y de servicios contribuirá a reactivar el financiamiento en 2027 y favorecerá la inclusión financiera de los extranjeros residentes. A octubre de 2026, el saldo de crédito de esta población era de USD 1,764 millones, el 4 % del sistema. Las hipotecas concentraban USD 941.3 millones y las tarjetas de crédito, USD 287.5 millones. Solo en octubre se registraron 6,249 nuevas operaciones de crédito a nombre de extranjeros, principalmente tarjetas de crédito (2,247).",
+        "date": "2026-12-29",
+        "source": "Panamá América",
+        "url": "https://www.panamaamerica.com.pa/economia/el-crecimiento-impulsaria-el-financiamiento-de-extranjeros-1284051",
+        "category": "credito",
+        "type": "noticia",
+        "country": "Panamá",
+        "lang": "es",
+        "banks": [],
+        "tags": [
+            "APC Experian",
+            "inclusión financiera",
+            "hipotecas",
+            "extranjeros",
+            "crédito"
+        ]
+    },
+    {
+        "id": "superintendente-defiende-limites-comisiones-2026-12",
+        "title": "El superintendente de Bancos defiende los límites a las comisiones y advierte de sanciones por incumplimiento",
+        "summary": "El superintendente de Bancos, Milton Ayón Wong, justificó la intervención del regulador ante cobros bancarios por servicios que antes solían ser gratuitos, como las cartas de saldo y las operaciones en ventanilla. Según Panamá América, el Acuerdo 7-2026 comienza a regir el 4 de enero de 2027 y elimina o limita comisiones por retiros y depósitos presenciales en horario bancario, con excepciones para montos elevados, así como por el cambio de beneficiarios. Ayón Wong también destacó la necesidad de mayor claridad en los abonos extraordinarios a préstamos y afirmó que los bancos que no cumplan quedarían expuestos a sanciones.",
+        "date": "2026-12-29",
+        "source": "Panamá América",
+        "url": "https://www.panamaamerica.com.pa/economia/frenan-los-cobros-por-tramites-basicos-en-los-bancos-de-la-localidad-1284058",
+        "category": "regulacion",
+        "type": "noticia",
+        "country": "Panamá",
+        "lang": "es",
+        "banks": [],
+        "tags": [
+            "SBP",
+            "comisiones",
+            "consumidor",
+            "Acuerdo 7-2026"
+        ]
+    },
+    {
+        "id": "sbp-comision-feci-resultados-2026-12",
+        "title": "La Comisión del FECI revisa los resultados del fondo y criterios para su aplicación",
+        "summary": "La Superintendencia de Bancos de Panamá informó sobre la tercera reunión ordinaria de la Comisión del Fondo Especial de Compensación de Intereses (FECI), celebrada el 9 de diciembre de 2026. En ella se presentaron los resultados financieros del fondo al 31 de octubre, se revisó el Criterio de Interpretación N.° 12 y se trató una solicitud sobre la aplicación de la Ley 4 de 1994 a proyectos de asociación público-privada. La comisión reúne a la SBP, el Ministerio de Economía y Finanzas y el Ministerio de Desarrollo Agropecuario; el FECI facilita el financiamiento de productores agropecuarios y agroindustriales.",
+        "date": "2026-12-29",
+        "source": "Superintendencia de Bancos de Panamá",
+        "url": "https://www.superbancos.gob.pa/node/1846",
+        "category": "regulacion",
+        "type": "noticia",
+        "country": "Panamá",
+        "lang": "es",
+        "banks": [],
+        "tags": [
+            "SBP",
+            "FECI",
+            "crédito agropecuario",
+            "MEF"
+        ]
+    },
+    {
+        "id": "deficit-spnf-baja-14-4-octubre-2026-12",
+        "title": "El déficit del sector público de Panamá baja 14.4 % hasta octubre, pero el ahorro sigue en negativo",
+        "summary": "Entre enero y octubre de 2026, el déficit del Sector Público No Financiero fue de USD 4,154.2 millones, equivalente al 4.31 % del PIB estimado, según cifras preliminares del MEF publicadas por La Estrella de Panamá. Los ingresos aumentaron 8.7 %, hasta USD 11,964.3 millones, y el gasto total creció 1.6 %, hasta USD 16,118.4 millones. Aun así, el ahorro corriente fue de -USD 1,587.9 millones. El exministro Fernando Aramburú-Porras reconoció una mejoría, pero advirtió que el Estado continúa financiando gastos corrientes con deuda.",
+        "date": "2026-12-29",
+        "source": "La Estrella de Panamá",
+        "url": "https://www.laestrella.com.pa/economia/deficit-del-spnf-baja-144-a-octubre-pero-el-ahorro-sigue-negativo-y-el-estado-no-cubre-los-gastos-KL28230758",
+        "category": "economia",
+        "type": "noticia",
+        "country": "Panamá",
+        "lang": "es",
+        "banks": [],
+        "tags": [
+            "MEF",
+            "déficit fiscal",
+            "finanzas públicas",
+            "SPNF"
+        ]
+    },
+    {
+        "id": "sbp-reclamos-bancarios-noviembre-2026-12",
+        "title": "Las transacciones no reconocidas son el principal motivo de reclamos bancarios ante la SBP",
+        "summary": "La Superintendencia de Bancos de Panamá registró 713 reclamos de consumidores bancarios entre enero y noviembre de 2026, frente a 670 en el mismo período de 2025 y 545 en 2024, según Infobae. La comparación con 2024 equivale a un aumento de 30.8 %. Las operaciones que los clientes no reconocen o dicen no haber autorizado encabezaron las quejas, con 155 casos, seguidas de los desacuerdos sobre saldos bancarios, con 153.",
+        "date": "2026-12-28",
+        "source": "Infobae",
+        "url": "https://www.infobae.com/panama/2026/12/28/los-reclamos-bancarios-aumentan-un-308-en-panama-en-dos-anos-impulsados-por-las-transacciones-no-reconocidas/",
+        "category": "sistema",
+        "type": "noticia",
+        "country": "Panamá",
+        "lang": "es",
+        "banks": [],
+        "tags": [
+            "SBP",
+            "reclamos",
+            "fraude",
+            "consumidor",
+            "transacciones no reconocidas"
+        ]
+    },
+    {
         "id": "nexo-tasas-prestamos-personales-diciembre-2026",
         "title": "Préstamos personales: 18 de 24 bancos reportan tasas nominales de 10 % o menos en diciembre",
         "summary": "Con base en el tarifario de diciembre de 2026 de la Superintendencia de Bancos, nexo.la reporta que la tasa nominal informativa promedio para préstamos personales se mantiene en 9.7 %, igual que en julio. Pacific Bank (7 %), Banco Lafise Panamá (7.93 %), Banco Delta y Banco Prival (8 %) informan las tasas más bajas, mientras BBP Bank (13 %), Banco Nacional de Panamá y BCT Bank (12 %) las más altas; Caja de Ahorros figura en 8.75 % y Banco General en 10.5 %. Siete bancos cambiaron su tasa desde julio: Banco Delta tuvo la mayor baja (de 10.2 % a 8 %) y Banco Davivienda la mayor alza (de 8.25 % a 9.5 %). Se trata de tasas informativas, no ofertas garantizadas, por lo que conviene comparar el costo total del crédito.",

@@ -1,23 +1,39 @@
 {
- "lastRun": "2026-12-29T13:06:00.256Z",
+ "lastRun": "2026-12-30T13:02:29.472Z",
  "sources": {
   "fed": {
    "ok": true,
-   "fetchedAt": "2026-12-29T13:06:00.256Z",
+   "fetchedAt": "2026-12-30T13:02:29.472Z",
    "count": 12
   },
   "ecb": {
    "ok": true,
-   "fetchedAt": "2026-12-29T13:06:00.256Z",
+   "fetchedAt": "2026-12-30T13:02:29.472Z",
    "count": 12
   },
   "bis": {
    "ok": true,
-   "fetchedAt": "2026-12-29T13:06:00.256Z",
+   "fetchedAt": "2026-12-30T13:02:29.472Z",
    "count": 7
   }
  },
  "items": [
+  {
+   "id": "fed-iY3JlZzIwMjYxMjI5YS5odG0",
+   "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+   "summary": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+   "date": "2026-12-29",
+   "source": "Reserva Federal de EE. UU. (Fed)",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Estados Unidos",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "FED"
+   ]
+  },
   {
    "id": "boj-resumen-opiniones-diciembre-2026-yen-inflacion-2026-12",
    "title": "El Banco de Japón publica el resumen de opiniones de diciembre y destaca el impacto inflacionario de la debilidad del yen",
@@ -1006,22 +1022,6 @@
    "date": "2026-11-25",
    "source": "Reserva Federal de EE. UU. (Fed)",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Estados Unidos",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "id": "fed-iY3JlZzIwMjYxMTI1YS5odG0",
-   "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-   "summary": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-   "date": "2026-11-25",
-   "source": "Reserva Federal de EE. UU. (Fed)",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
    "category": "internacional",
    "type": "noticia",
    "country": "Estados Unidos",
