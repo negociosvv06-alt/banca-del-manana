@@ -1,0 +1,76 @@
+{
+  "id": "inflacion-implicita-breakeven-bonos-tips-tesoro-10-anos-5-07-tasa-real-2-89-minutas-fed-que-mide-mercado-panama-2026-12-30",
+  "section": "avanzadas",
+  "type": "educativo",
+  "title": "El bono del Tesoro a 10 años rinde 5.07 %, pero el mercado solo espera 2.18 % de inflación: qué es la «inflación implícita» (breakeven), cómo se calcula con los bonos TIPS, por qué casi toda la subida de tasas de 2026 fue de tasa real y qué significa para Panamá",
+  "date": "2026-12-30",
+  "author": "Vladimir Vergara, autor de Banca del Mañana",
+  "aiAssisted": true,
+  "sources": [
+    {
+      "name": "Departamento del Tesoro de EE. UU. – Daily Treasury Par Yield Curve Rates (2026)",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "Departamento del Tesoro de EE. UU. – Daily Treasury Par Real Yield Curve Rates (2026)",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "Fed de San Luis (FRED) – 10-Year Breakeven Inflation Rate (T10YIE)",
+      "url": "https://fred.stlouisfed.org/series/T10YIE",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "Fed de San Luis (FRED) – 5-Year, 5-Year Forward Inflation Expectation Rate (T5YIFR)",
+      "url": "https://fred.stlouisfed.org/series/T5YIFR",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "Reserva Federal – Declaración del FOMC del 9 de diciembre de 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "Reserva Federal – Proyecciones económicas (SEP), diciembre de 2026",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "Fed de Cleveland – Inflation Expectations",
+      "url": "https://www.clevelandfed.org/indicators-and-data/inflation-expectations",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "TreasuryDirect – Treasury Inflation-Protected Securities (TIPS)",
+      "url": "https://www.treasurydirect.gov/marketable-securities/tips/",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "Investember – Calendario de minutas del FOMC",
+      "url": "https://investember.com/calendar/us/fomc-minutes",
+      "date": "2026-12-30"
+    }
+  ],
+  "body": [
+    "Este miércoles 30 de diciembre, a las 2:00 p.m. hora de Panamá, la Reserva Federal (Fed) publica las minutas de su reunión del 8 y 9 de diciembre, en la que subió su tasa de referencia un cuarto de punto, al rango de 4 % a 4.25 %, por votación de 12 a 0. Mientras el mercado espera ese documento, los bonos del Tesoro de Estados Unidos cierran el año en niveles que no se veían en mucho tiempo: según los datos oficiales del Departamento del Tesoro, el bono a 10 años rindió 5.07 % el martes 29 de diciembre, frente a 4.19 % el 2 de enero. La pregunta de fondo es qué explica esa subida. ¿El mercado teme más inflación o exige un mayor rendimiento «real»? Hay una herramienta para responderla: la inflación implícita, conocida en inglés como «breakeven».",
+    "## Dos bonos del mismo emisor, una diferencia que lo dice todo",
+    "El Tesoro de EE. UU. emite bonos tradicionales, que pagan una tasa nominal fija, y bonos protegidos contra la inflación, llamados TIPS. Como explica TreasuryDirect, en los TIPS el principal se ajusta con la inflación: puede subir o bajar durante la vida del bono, y el interés, que se paga cada seis meses, se calcula sobre ese principal ajustado. Al vencimiento, el inversionista recibe el mayor entre el principal ajustado y el original. Por eso el rendimiento de un TIPS se lee como una tasa «real», es decir, lo que se gana por encima de la inflación.",
+    "La inflación implícita es simplemente la resta entre ambos rendimientos al mismo plazo. La Fed de San Luis la define así en su base de datos FRED: una medida de la inflación esperada que se obtiene de los bonos del Tesoro a 10 años y de los bonos indexados a la inflación del mismo plazo, y que indica cuánta inflación esperan en promedio los participantes del mercado durante los próximos 10 años.",
+    "Con los datos oficiales del 29 de diciembre: el bono nominal a 10 años rindió 5.07 % y el TIPS a 10 años, 2.89 %. La diferencia, 2.18 puntos porcentuales, es la inflación implícita a 10 años, el mismo valor que publica FRED para ese día. Se llama «breakeven», o punto de equilibrio, porque si la inflación promedio de la próxima década resultara exactamente 2.18 % anual, a un inversionista le daría igual haber comprado uno u otro bono. Si la inflación fuera mayor, habría ganado más con el TIPS; si fuera menor, con el bono tradicional.",
+    "## Lo que revela 2026: subió la tasa real, no la inflación esperada",
+    "Aquí está el dato más interesante del año. Entre el 2 de enero y el 29 de diciembre, el rendimiento nominal a 10 años subió 0.88 puntos (de 4.19 % a 5.07 %). Pero el rendimiento real del TIPS a 10 años subió aún más: 0.95 puntos, de 1.94 % a 2.89 %. Resultado: la inflación implícita bajó ligeramente, de 2.25 % a 2.18 %. A cinco años ocurrió algo parecido: el nominal pasó de 3.74 % a 4.89 % y el real de 1.46 % a 2.73 %, con lo que la inflación implícita cayó de 2.28 % a 2.16 %.",
+    "En palabras sencillas: el mercado no está pagando tasas más altas porque crea que la inflación se descontrolará en la próxima década. Está pidiendo un rendimiento real mayor, algo coherente con una Fed que sube tasas, con una economía que, según la propia Fed, se expande a un ritmo fuerte, y con proyecciones que ubican la mediana de la tasa de referencia en 4.6 % a finales de 2027. Según FRED, la inflación implícita a 10 años se movió en 2026 entre un máximo de 2.50 % (4 de mayo) y un mínimo de 2.07 % (15 de diciembre).",
+    "Otra medida que vigilan los bancos centrales es la inflación esperada «a cinco años dentro de cinco años» (5y5y), que estima la inflación promedio entre el año 5 y el año 10. Según FRED, estaba en 2.20 % el 29 de diciembre, frente a 2.22 % el 2 de enero. Que se mantenga estable cerca de 2 % suele interpretarse como señal de que el mercado confía en que la Fed cumplirá su meta a largo plazo, aunque la inflación de hoy esté alta: la mediana de las proyecciones de la Fed sitúa la inflación PCE de 2026 en 3.7 % y la de 2027 en 2.4 %.",
+    "## Los límites de la medida",
+    "La inflación implícita no es un pronóstico puro. La Fed de Cleveland, que estima la inflación esperada con un modelo que combina rendimientos del Tesoro, datos de inflación, swaps de inflación y encuestas, publicaba el 10 de diciembre una expectativa a 10 años de 2.7 %, bastante por encima del 2.18 % de los bonos. Parte de la diferencia se explica por factores que el breakeven mezcla: una prima de riesgo inflacionario (lo que los inversionistas exigen por la posibilidad de que la inflación sorprenda), una prima de riesgo de tasa real y, como señala la Fed de Cleveland, efectos de impuestos, liquidez y la opción incorporada en los TIPS, que son un mercado más pequeño y menos líquido que el de los bonos tradicionales. Por eso conviene leerla como un termómetro de tendencia, no como una cifra exacta.",
+    "## Por qué importa en Panamá",
+    "Panamá no tiene moneda propia ni banco central que fije tasas: usa el dólar. Por eso las tasas de los bonos del Tesoro son una referencia central para el costo del dinero en dólares, para el precio de los bonos que emite el país y para el rendimiento que ofrecen muchos instrumentos de renta fija. Distinguir entre tasa nominal y tasa real ayuda a tomar mejores decisiones:",
+    "- **Compare siempre contra la inflación.** Un plazo fijo o un bono que paga 5 % no rinde 5 % «de verdad»: su rendimiento real es aproximadamente esa tasa menos la inflación del período.",
+    "- **Mire qué parte de la tasa es real.** Si las tasas suben por mayor tasa real, como en 2026, el costo efectivo del crédito sube aunque la inflación esperada no cambie. Para quien tiene préstamos de tasa variable, eso cuenta.",
+    "- **Lea las minutas con este lente.** Si hoy el documento sugiere más alzas en 2027, observe si se mueve más el rendimiento del TIPS (tasa real) o la inflación implícita (expectativas). La reacción dice qué interpretó el mercado.",
+    "- **Use fuentes oficiales.** Los datos diarios del Tesoro y las series de FRED son gratuitos y públicos; no dependa de capturas de pantalla en redes sociales.",
+    "Descargo: este artículo es educativo e informativo y no constituye asesoría de inversión personalizada ni una recomendación de compra o venta de bonos, TIPS, fondos u otros valores. Los rendimientos pasados no garantizan resultados futuros. Antes de invertir, evalúe su perfil de riesgo y horizonte temporal y, si lo necesita, consulte a un asesor autorizado por la Superintendencia del Mercado de Valores (SMV) de Panamá."
+  ]
+}
