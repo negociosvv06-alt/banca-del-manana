@@ -1,5 +1,5 @@
 // Worker del portal: redirecciones, 404 reales y metadatos SEO por ruta (HTMLRewriter).
-// Los archivos de /assets/* no pasan por aquí (run_worker_first excluye /assets/*).
+// Los archivos de /assets/* pasan por aquí para devolver 404 reales si pertenecen a una versión anterior.
 // Datos generados en el build (scripts/postbuild.mjs): /routes.json, /meta-index.json y /meta/articulo/<id>.json.
 const SITE = "https://bancadelmanana.com";
 const SITE_NAME = "Banca del Mañana";
@@ -76,6 +76,23 @@ export default {
     if (request.method !== "GET" && request.method !== "HEAD") return env.ASSETS.fetch(request);
 
     let path = url.pathname;
+    // Un archivo de una versión anterior nunca debe devolver el HTML de la app ni quedar en caché.
+    if (path === "/assets" || path.startsWith("/assets/")) {
+      const res = await env.ASSETS.fetch(request);
+      if (res.status === 404 || (res.headers.get("content-type") || "").toLowerCase().startsWith("text/html")) {
+        return new Response(request.method === "HEAD" ? null : "No encontrado", {
+          status: 404,
+          headers: {
+            "content-type": "text/plain; charset=utf-8",
+            "cache-control": "no-store",
+            "x-content-type-options": "nosniff",
+            "x-frame-options": "DENY",
+            "strict-transport-security": "max-age=31536000",
+          },
+        });
+      }
+      return res;
+    }
     if (path === "/index.html") { url.pathname = "/"; return Response.redirect(url.toString(), 301); }
     // Archivos estáticos (favicon, og.png, sitemap, robots, datos del build…): directo; si no existen, 404 (no el SPA).
     if (/\.[a-z0-9]{1,8}$/i.test(path)) {
@@ -97,7 +114,9 @@ export default {
       meta = routes.has(path) ? await getMeta(env, url, path) : undefined;
     } catch (e) {
       // Si los datos del build no están disponibles, se sirve el HTML genérico (200) en lugar de fallar.
-      return shell;
+      const fallback = new Response(shell.body, shell);
+      fallback.headers.set("cache-control", "public, max-age=0, must-revalidate");
+      return fallback;
     }
     if (!meta) { meta = NOT_FOUND; status = 404; }
     const out = rewriteHead(shell, path, meta, status);
