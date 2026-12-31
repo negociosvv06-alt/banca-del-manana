@@ -1,5 +1,84 @@
 [
   {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
+    "id": "nydfs-alinea-reglas-stablecoins-ley-genius-2026-12-30",
+    "title": "Nueva York alinea sus reglas de stablecoins con la ley federal GENIUS antes de su entrada en vigor",
+    "summary": "El Departamento de Servicios Financieros de Nueva York (NYDFS) adoptó reglas que armonizan su régimen de stablecoins con la ley GENIUS: añade límites a la concentración de reservas en un solo custodio y estándares reforzados de gestión de riesgos, y permite a firmas con políticas de listado aprobadas autocertificar stablecoins que cumplan la ley. El regulador pedirá la certificación al comité federal presidido por el secretario del Tesoro; las reglas rigen desde el 18 de enero de 2027.",
+    "date": "2026-12-30",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "tags": [
+      "stablecoins",
+      "regulación",
+      "NYDFS",
+      "ley GENIUS",
+      "banca"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
+    "id": "siete-firmas-solicitan-licencia-stablecoin-occ-fidelity-sofi-2026-12-30",
+    "title": "Fidelity, SoFi y Paxos, entre las siete firmas que piden licencia de stablecoin a la OCC antes de la ley GENIUS",
+    "summary": "Siete compañías figuran en el registro de la OCC como solicitantes de licencias para emitir stablecoins de pago: Fidelity Digital Assets (la más reciente, el 28 de diciembre), SoFi, Paxos, MoonPay, Brale, Anzen y 1Money. La OCC tiene hasta 120 días para resolver una solicitud completa, por lo que algunas decisiones podrían llegar en abril; la ley, que entra en vigor el 18 de enero, no prevé un periodo de gracia automático para emisores existentes.",
+    "date": "2026-12-30",
+    "source": "PYMNTS",
+    "url": "https://www.pymnts.com/cryptocurrency/2026/7-financial-firms-seek-stablecoin-licenses-before-genius-deadline/",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "tags": [
+      "stablecoins",
+      "OCC",
+      "ley GENIUS",
+      "licencias",
+      "banca"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
+    "id": "depositos-tokenizados-57-por-ciento-bancos-the-clearing-house-2026-12-30",
+    "title": "Los depósitos tokenizados ya ocupan la agenda directiva del 57 % de los bancos, según PYMNTS Intelligence",
+    "summary": "Un informe de PYMNTS Intelligence analiza cómo The Clearing House, que liquida más de USD 2 billones por día hábil, busca conectar depósitos tokenizados con redes existentes como RTP y CHIPS mediante su iniciativa On-Chain Money, para que los bancos intercambien depósitos digitales programables y actualicen el registro de cada transacción a medida que el dinero se mueve entre instituciones.",
+    "date": "2026-12-30",
+    "source": "PYMNTS",
+    "url": "https://www.pymnts.com/news/banking/2026/tokenized-deposits-get-boardroom-attention-at-57percent-of-banks/",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "tags": [
+      "depósitos tokenizados",
+      "tokenización",
+      "pagos",
+      "The Clearing House",
+      "banca"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
+    "id": "etf-bitcoin-cortan-racha-entradas-salidas-29-dic-2026-12-30",
+    "title": "Los ETF de bitcoin al contado cortan una racha de entradas de USD 449 millones con salidas netas modestas",
+    "summary": "Los 12 ETF de bitcoin al contado en EE. UU. registraron salidas netas de USD 12,7 millones el 29 de diciembre, según datos de Farside Investors citados por crypto.news, tras tres días de entradas por USD 449,3 millones. El fondo de BlackRock encabezó los retiros (USD 14,1 millones) y el de Fidelity fue el único con entradas (USD 13,5 millones); los ETF de ether perdieron USD 29,7 millones en las dos primeras sesiones de la semana.",
+    "date": "2026-12-30",
+    "source": "crypto.news",
+    "url": "https://crypto.news/bitcoin-etfs-end-449m-inflow-streak-blackrock/",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "tags": [
+      "ETF",
+      "bitcoin",
+      "ether",
+      "mercados"
+    ]
+  },
+  {
     "id": "argentina-arca-deroga-nuevo-regimen-informacion-billeteras-criptoactivos-2026-12-30",
     "title": "Argentina deja sin efecto el nuevo régimen de información fiscal sobre billeteras virtuales y criptoactivos",
     "summary": "La Agencia de Recaudación y Control Aduanero (ARCA) de Argentina derogó, mediante la Resolución General 5944/2026, el régimen de información sobre cuentas financieras que había publicado una semana antes y que debía comenzar a aplicarse en 2027. La norma derogada exigía a bancos, fideicomisos y fondos de inversión informar sobre cuentas de clientes con residencia fiscal en el extranjero, e incluía dinero electrónico, monedas digitales de bancos centrales y algunas inversiones indirectas en criptoactivos. ARCA indicó que realizará nuevos análisis sobre el tema.",
@@ -38,6 +117,48 @@
       "stablecoins",
       "competencia",
       "pagos"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
+    "id": "panama-desconoce-tamano-mercado-criptoactivos-gafilat-2026-12-29",
+    "title": "Panamá aún no conoce el tamaño de su mercado de criptoactivos y evalúa sus riesgos antes del examen de Gafilat",
+    "summary": "Según la secretaria técnica de la Comisión Nacional contra el Blanqueo de Capitales del MEF, Isabel Vecchio, la evaluación nacional de riesgo de activos virtuales en curso permitirá estimar el tamaño del mercado y su nivel de riesgo, que aún no se ha determinado. El MEF prepara un proyecto de ley de prevención de blanqueo para activos virtuales, ligado a la Recomendación 15 del GAFI, con miras a la Quinta Ronda de Evaluaciones Mutuas de Gafilat prevista para agosto de 2027; el viceministro Fausto Fernández afirmó que el país debe empezar a regular el sector y pidió coordinar a la UAF, el MEF y las superintendencias.",
+    "date": "2026-12-29",
+    "source": "La Estrella de Panamá",
+    "url": "https://www.laestrella.com.pa/economia/panama-desconoce-el-tamano-del-mercado-de-criptoactivos-y-evalua-sus-riesgos-previo-al-examen-del-gafilat-EM28242666",
+    "country": "Panamá",
+    "lang": "es",
+    "tags": [
+      "Panamá",
+      "criptoactivos",
+      "regulación",
+      "blanqueo de capitales",
+      "Gafilat",
+      "MEF",
+      "banca"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
+    "id": "mica-plazo-8-enero-stablecoins-no-conformes-usdt-2026-12-29",
+    "title": "Las plataformas cripto de la UE tienen hasta el 8 de enero para cerrar posiciones en stablecoins no autorizadas bajo MiCA",
+    "summary": "Un dictamen supervisor de ESMA de octubre fijó un periodo de remediación de tres meses que vence el 8 de enero de 2027 para que los supervisores nacionales aseguren que los proveedores de servicios cripto resuelvan la exposición de clientes a stablecoins sin autorización MiCA. Aunque no nombra monedas concretas, USDT de Tether es la más afectada por carecer de esa autorización.",
+    "date": "2026-12-29",
+    "source": "FinanceFeeds",
+    "url": "https://financefeeds.com/mica-stablecoin-deadline-approaches-as-eu-exchanges-have-until-january-8-to-wind-down-usdt-services/",
+    "country": "Unión Europea",
+    "lang": "en",
+    "tags": [
+      "MiCA",
+      "ESMA",
+      "stablecoins",
+      "USDT",
+      "regulación"
     ]
   },
   {
@@ -3666,90 +3787,6 @@
       "mercados",
       "Fed",
       "Estados Unidos"
-    ]
-  },
-  {
-    "id": "aba-recomendaciones-implementacion-genius-act-fed-2026-11-30",
-    "title": "La ABA pide a la Fed y al comité de certificación endurecer la aplicación de la Ley GENIUS sobre stablecoins",
-    "summary": "La Asociación de Banqueros de EE. UU. (ABA) envió dos cartas sobre la implementación de la Ley GENIUS, que entra en vigor el 18 de enero de 2027. Junto al Bank Policy Institute, pidió al Comité de Revisión de Certificación de Stablecoins publicar sus decisiones, aceptar comentarios públicos, exigir pruebas de supervisión estatal efectiva y recertificaciones anuales. En la segunda carta, sobre la propuesta de la Fed para emisores que supervisa, pidió prohibir expresamente el pago directo o indirecto de intereses o rendimientos y corregir aspectos de custodia, redención, capital y protección al consumidor.",
-    "date": "2026-11-30",
-    "source": "ABA Banking Journal",
-    "url": "https://bankingjournal.aba.com/2026/11/aba-offers-recommendations-for-improving-genius-act-implementation/",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Estados Unidos",
-    "lang": "en",
-    "banks": [],
-    "tags": [
-      "stablecoins",
-      "regulación",
-      "GENIUS Act",
-      "Fed",
-      "banca",
-      "Estados Unidos"
-    ]
-  },
-  {
-    "id": "csbs-pide-flexibilidad-estados-certificacion-stablecoins-2026-11-30",
-    "title": "Los supervisores bancarios estatales de EE. UU. piden flexibilidad para certificar sus regímenes de stablecoins",
-    "summary": "La Conferencia de Supervisores Bancarios Estatales (CSBS) respaldó la regla interina del Comité de Revisión de Certificación de Stablecoins que permite a los estados presentar certificaciones condicionales mientras terminan sus marcos regulatorios. Pidió conservar ese mecanismo, permitir finalizarlo sin un plazo adicional y no exigir calendarios detallados. Recordó además que el Tesoro aún debe finalizar los principios de “similitud sustancial” y una regla de puerto seguro para que los emisores puedan operar desde la entrada en vigor de la Ley GENIUS.",
-    "date": "2026-11-30",
-    "source": "Conference of State Bank Supervisors (CSBS)",
-    "url": "https://www.csbs.org/newsroom/stablecoin-certification-review-process-should-preserve-flexibility-states",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Estados Unidos",
-    "lang": "en",
-    "banks": [],
-    "tags": [
-      "stablecoins",
-      "regulación",
-      "GENIUS Act",
-      "supervisión",
-      "banca",
-      "Estados Unidos"
-    ]
-  },
-  {
-    "id": "rusia-banco-central-registra-primeros-depositarios-digitales-y-exchanges-cripto-2026-11-30",
-    "title": "El Banco de Rusia inscribe a Sberbank y VTB entre los primeros depositarios digitales y exchanges cripto autorizados",
-    "summary": "El Banco de Rusia incorporó a sus registros a los primeros depositarios digitales —entre ellos Sberbank, VTB, Voltari, Cloud Infrastructure y Atomize— y a las primeras casas de cambio de criptomonedas, como VTB, Zephyr, Sistema-crypto y T-Invest Lab. Desde su inscripción deben aplicar las reglas para registrar y ejecutar operaciones con activos digitales y adecuarse por completo a la legislación a más tardar el 1 de septiembre de 2027. Los depositarios podrán llevar el registro y la transferencia de monedas y derechos digitales, mientras que los exchanges podrán comprar y vender criptomonedas por cuenta propia fuera de mercados organizados.",
-    "date": "2026-11-30",
-    "source": "AK&M",
-    "url": "https://www.akm.ru/eng/news/the-central-bank-has-included-the-first-digital-depositories-and-crypto-exchanges-in-the-register-of/",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Rusia",
-    "lang": "en",
-    "banks": [
-      "Sberbank",
-      "VTB"
-    ],
-    "tags": [
-      "custodia",
-      "exchanges",
-      "regulación",
-      "banca",
-      "Rusia"
-    ]
-  },
-  {
-    "id": "rusia-suspende-compras-cripto-no-residentes-paises-no-amistosos-2026-11-30",
-    "title": "Rusia suspenderá por seis meses las compras de cripto de no residentes de países considerados “no amistosos”",
-    "summary": "Desde el 1 de diciembre, el banco central ruso impedirá a no residentes de países que clasifica como no amistosos comprar criptomonedas e instrumentos financieros digitales extranjeros a través de intermediarios rusos, así como transferir activos financieros digitales al exterior. La medida, de seis meses, busca evitar que se eludan las restricciones vigentes a la salida de fondos. Quienes trabajan en Rusia podrán seguir comprando, pero solo hasta el monto de los salarios depositados en entidades de crédito rusas.",
-    "date": "2026-11-30",
-    "source": "TokenPost",
-    "url": "https://www.tokenpost.com/news/regulation/65125",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Rusia",
-    "lang": "en",
-    "banks": [],
-    "tags": [
-      "regulación",
-      "control de capitales",
-      "banca",
-      "Rusia"
     ]
   }
 ]
