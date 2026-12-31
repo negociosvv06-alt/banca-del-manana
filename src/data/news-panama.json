@@ -1,5 +1,137 @@
 [
     {
+        "id": "panama-economia-crecimiento-cierre-desafios-2026-12",
+        "title": "Panamá cerrará 2026 con crecimiento superior al 6 %, aunque persisten retos fiscales y de empleo",
+        "summary": "De acuerdo con La Estrella de Panamá, la economía del país apunta a terminar 2026 con una expansión de más de 6 %, sostenida por el comercio, la logística, la construcción, los servicios financieros y el turismo. El Índice Mensual de Actividad Económica acumuló un alza de 6.24 % entre enero y octubre. Aun así, economistas consultados advierten que quedan pendientes la creación de empleo de calidad, la productividad y el traslado de esos beneficios a los hogares, mientras el pago de intereses de la deuda pública limita los recursos del Estado.",
+        "date": "2026-12-31",
+        "source": "La Estrella de Panamá",
+        "url": "https://www.laestrella.com.pa/economia/economia-de-panama-crece-en-2026-pero-persisten-los-desafios-fiscales-y-laborales-KO28268112",
+        "category": "economia",
+        "tags": [
+            "crecimiento económico",
+            "IMAE",
+            "empleo",
+            "finanzas públicas"
+        ],
+        "type": "noticia",
+        "country": "Panamá",
+        "lang": "es",
+        "banks": []
+    },
+    {
+        "id": "sbp-nuevos-creditos-noviembre-26004-millones-2026-12",
+        "title": "La banca de Panamá desembolsó USD 26,004 millones en nuevos créditos hasta noviembre",
+        "summary": "El Informe de Actividad Bancaria de la Superintendencia de Bancos indica que los desembolsos del Sistema Bancario Nacional crecieron 8.2 % interanual de enero a noviembre de 2026, el mayor monto para ese periodo desde 2012. Los préstamos nuevos a la industria subieron 14.1 % y los de consumo personal, 8.1 %. En el Centro Bancario Internacional, los depósitos llegaron a USD 122,818.7 millones y los activos netos a USD 173,870.6 millones. La liquidez legal del sistema fue de 54.26 %, muy por encima del mínimo de 30 %.",
+        "date": "2026-12-30",
+        "source": "Superintendencia de Bancos de Panamá",
+        "url": "https://www.superbancos.gob.pa/node/1852",
+        "category": "credito",
+        "tags": [
+            "SBP",
+            "crédito",
+            "depósitos",
+            "Centro Bancario Internacional",
+            "liquidez"
+        ],
+        "type": "noticia",
+        "country": "Panamá",
+        "lang": "es",
+        "banks": []
+    },
+    {
+        "id": "smv-cnbc-resultados-prevencion-2026-12",
+        "title": "La SMV expone ante la Comisión Nacional contra el Blanqueo de Capitales sus avances de 2026",
+        "summary": "La superintendente del Mercado de Valores, Maruquel Murgas de González, participó en una reunión ampliada de la Comisión Nacional contra el Blanqueo de Capitales, organizada por la Secretaría Técnica del Ministerio de Economía y Finanzas. Allí las instituciones presentaron los resultados de 2026 en la prevención del lavado de dinero y del financiamiento del terrorismo y de la proliferación de armas. La SMV informó sobre las acciones realizadas dentro de su ámbito para reforzar la integridad del sector financiero.",
+        "date": "2026-12-30",
+        "source": "Superintendencia del Mercado de Valores",
+        "url": "https://supervalores.gob.pa/smv-presento-en-la-reunion-ampliada-del-cnbc-resultados-2026-y-proyecciones-2027/",
+        "category": "regulacion",
+        "tags": [
+            "SMV",
+            "blanqueo de capitales",
+            "MEF",
+            "prevención"
+        ],
+        "type": "noticia",
+        "country": "Panamá",
+        "lang": "es",
+        "banks": []
+    },
+    {
+        "id": "smv-tarifa-supervision-2027-enero-2026-12",
+        "title": "La SMV recuerda que la tarifa de supervisión de 2027 debe pagarse en los primeros 30 días de enero",
+        "summary": "Las personas y empresas con licencia de la Superintendencia del Mercado de Valores, entre ellas corredores, asesores y administradores de inversiones, deberán pagar la tarifa de supervisión de 2027 durante los primeros 30 días calendario de enero. El aviso también incluye a las casas de valores por el cuarto trimestre de 2026. Se aceptan pagos en línea, cheque certificado o de gerencia y tarjeta en las oficinas del regulador; para transferencias bancarias hay que comunicarse antes con Tesorería.",
+        "date": "2026-12-30",
+        "source": "Superintendencia del Mercado de Valores",
+        "url": "https://supervalores.gob.pa/fecha-de-pago-tarifa-de-supervision-2027/",
+        "category": "regulacion",
+        "tags": [
+            "SMV",
+            "mercado de valores",
+            "tarifa de supervisión"
+        ],
+        "type": "noticia",
+        "country": "Panamá",
+        "lang": "es",
+        "banks": []
+    },
+    {
+        "id": "dgi-alexandra-marotta-directora-encargada-2026-12",
+        "title": "Alexandra Marotta asumirá la dirección encargada de la DGI el 4 de enero",
+        "summary": "El Ministerio de Economía y Finanzas anunció el 30 de diciembre que Camilo Valdés deja la Dirección General de Ingresos y que Alexandra Marotta lo reemplazará de forma encargada desde el 4 de enero de 2027. El comunicado no explicó los motivos de la salida ni indicó cuánto durará el encargo. Marotta es abogada especializada en derecho corporativo, tributario y bancario, y anteriormente dirigió la oficina de intercambio de información tributaria de la misma entidad.",
+        "date": "2026-12-30",
+        "source": "La Estrella de Panamá",
+        "url": "https://www.laestrella.com.pa/economia/cambios-en-la-dgi-alexandra-marotta-asumira-como-directora-encargada-en-enero-de-2027-MN28257902",
+        "category": "economia",
+        "tags": [
+            "DGI",
+            "MEF",
+            "impuestos"
+        ],
+        "type": "noticia",
+        "country": "Panamá",
+        "lang": "es",
+        "banks": []
+    },
+    {
+        "id": "exportaciones-panama-cobre-octubre-2026-12",
+        "title": "Los envíos de cobre almacenado impulsan un alza de 47.35 % en el valor de las exportaciones de Panamá",
+        "summary": "Según datos del Ministerio de Comercio e Industrias citados por La Estrella de Panamá, el valor FOB consolidado de las exportaciones, incluidos los regímenes especiales y el cobre, sumó USD 1,618 millones entre enero y octubre de 2026. El aumento interanual fue de 47.35 %. El cobre enviado correspondía a concentrado que ya estaba almacenado y aportó USD 302.1 millones desde mediados de agosto. Sin contar ese mineral, las exportaciones registradas de bienes sumaron USD 919.7 millones, un 10.2 % más que un año antes.",
+        "date": "2026-12-30",
+        "source": "La Estrella de Panamá",
+        "url": "https://www.laestrella.com.pa/economia/el-cobre-dispara-en-47-el-valor-total-de-las-exportaciones-de-panama-a-octubre-PN28257967",
+        "category": "economia",
+        "tags": [
+            "exportaciones",
+            "cobre",
+            "MICI",
+            "comercio exterior"
+        ],
+        "type": "noticia",
+        "country": "Panamá",
+        "lang": "es",
+        "banks": []
+    },
+    {
+        "id": "mef-posibles-cambios-ley-sustancia-economica-2026-12",
+        "title": "El MEF no descarta ajustar la Ley de Sustancia Económica, que entra en vigor en enero de 2027",
+        "summary": "Isabel Vecchio, directora de Estrategia Financiera y Fiscal del Ministerio de Economía y Finanzas, dijo que Panamá podría modificar algunas disposiciones de la Ley 526 si los cambios en la economía mundial afectan su competitividad. La norma comenzará a regir el 1 de enero de 2027 y el ministerio prevé entregar las guías de implementación durante el primer trimestre. Las multinacionales presentarán su primer reporte ante la DGI en 2028.",
+        "date": "2026-12-29",
+        "source": "Panamá América",
+        "url": "https://www.panamaamerica.com.pa/economia/panorama-mundial-podria-impulsar-cambios-la-ley-de-sustancia-economica-1284050",
+        "category": "regulacion",
+        "tags": [
+            "MEF",
+            "sustancia económica",
+            "Ley 526",
+            "DGI"
+        ],
+        "type": "noticia",
+        "country": "Panamá",
+        "lang": "es",
+        "banks": []
+    },
+    {
         "id": "gobierno-nota-tesoro-aporte-css-2026-12",
         "title": "El Gobierno cubrirá con una Nota del Tesoro su aporte de USD 1,004.6 millones a las pensiones de la CSS",
         "summary": "Según una resolución publicada en la Gaceta Oficial el 29 de diciembre de 2026, el Estado entregará a la Caja de Seguro Social (CSS) una Nota del Tesoro por USD 1,004.64 millones para cubrir la totalidad de su aporte anual al fondo de pensiones. El título paga un interés anual de 5.75 % y vence el 30 de diciembre de 2028. A partir del 14 de enero de 2027, la CSS podrá solicitar su pago total o parcial, que el Estado deberá realizar en un máximo de 15 días calendario. En 2025 solo una parte del aporte se cubrió mediante este instrumento.",

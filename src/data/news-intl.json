@@ -1,23 +1,39 @@
 {
- "lastRun": "2026-12-30T13:02:29.472Z",
+ "lastRun": "2026-12-31T13:03:37.514Z",
  "sources": {
   "fed": {
    "ok": true,
-   "fetchedAt": "2026-12-30T13:02:29.472Z",
+   "fetchedAt": "2026-12-31T13:03:37.514Z",
    "count": 12
   },
   "ecb": {
    "ok": true,
-   "fetchedAt": "2026-12-30T13:02:29.472Z",
+   "fetchedAt": "2026-12-31T13:03:37.514Z",
    "count": 12
   },
   "bis": {
    "ok": true,
-   "fetchedAt": "2026-12-30T13:02:29.472Z",
+   "fetchedAt": "2026-12-31T13:03:37.514Z",
    "count": 7
   }
  },
  "items": [
+  {
+   "id": "fed-ldGFyeTIwMjYxMjMwYS5odG0",
+   "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "summary": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "date": "2026-12-30",
+   "source": "Reserva Federal de EE. UU. (Fed)",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+   "category": "internacional",
+   "type": "noticia",
+   "country": "Estados Unidos",
+   "lang": "en",
+   "banks": [],
+   "tags": [
+    "FED"
+   ]
+  },
   {
    "id": "fed-iY3JlZzIwMjYxMjI5YS5odG0",
    "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
@@ -1013,22 +1029,6 @@
    "banks": [],
    "tags": [
     "BIS"
-   ]
-  },
-  {
-   "id": "fed-iY3JlZzIwMjYxMTI1Yi5odG0",
-   "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-   "summary": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-   "date": "2026-11-25",
-   "source": "Reserva Federal de EE. UU. (Fed)",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-   "category": "internacional",
-   "type": "noticia",
-   "country": "Estados Unidos",
-   "lang": "en",
-   "banks": [],
-   "tags": [
-    "FED"
    ]
   },
   {
