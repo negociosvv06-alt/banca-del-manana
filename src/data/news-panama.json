@@ -1,5 +1,83 @@
 [
     {
+        "date": "2027-01-01",
+        "source": "La Estrella de Panamá",
+        "type": "noticia",
+        "country": "Panamá",
+        "lang": "es",
+        "banks": [],
+        "id": "smv-revision-cuentas-inversion-simplificadas-2027-01",
+        "title": "La SMV revisa las reglas de las cuentas de inversión simplificadas para abaratarlas",
+        "summary": "La Superintendencia del Mercado de Valores (SMV) está revisando, junto con participantes del sector bursátil, el acuerdo que regula las cuentas de inversión simplificadas. Según la superintendente Maruquel Murgas de González, su aplicación no ha dado todos los resultados esperados, entre otros motivos por limitaciones sobre qué clientes pueden acceder a ellas. El regulador busca disminuir los trámites y los costos de abrir y mantener estas cuentas, especialmente las de menor monto y riesgo, sin dejar de proteger a los inversionistas.",
+        "url": "https://www.laestrella.com.pa/economia/panama-busca-reducir-requisitos-y-costos-para-abrir-cuentas-de-inversion-GP28279258",
+        "category": "regulacion",
+        "tags": [
+            "SMV",
+            "cuentas de inversión",
+            "mercado de valores",
+            "protección al inversionista"
+        ]
+    },
+    {
+        "date": "2027-01-01",
+        "source": "La Estrella de Panamá",
+        "type": "noticia",
+        "country": "Panamá",
+        "lang": "es",
+        "banks": [],
+        "id": "cosip-guias-ley-sustancia-economica-2027-01",
+        "title": "COSIP pide al MEF publicar las guías de la Ley de Sustancia Económica al comenzar su vigencia",
+        "summary": "Cuando la Ley de Sustancia Económica entra en vigor este 1 de enero, el presidente del Consejo de Servicios Internacionales de Panamá (COSIP), Moisés Cohen, advierte de la incertidumbre que causa la falta de guías para aplicarla. A su juicio, muchas empresas han retrasado su preparación a la espera de esos documentos del Ministerio de Economía y Finanzas (MEF). El gremio solicita aclarar desde cuándo se exigirá el cumplimiento y quién realizará las auditorías, con el fin de preservar la competitividad del país.",
+        "url": "https://www.laestrella.com.pa/economia/ley-de-sustancia-economica-cosip-pide-reglas-claras-para-evitar-afectar-la-competitividad-de-panama-BA28280100",
+        "category": "regulacion",
+        "tags": [
+            "COSIP",
+            "sustancia económica",
+            "MEF",
+            "DGI",
+            "multinacionales"
+        ]
+    },
+    {
+        "date": "2027-01-01",
+        "source": "La Estrella de Panamá",
+        "type": "noticia",
+        "country": "Panamá",
+        "lang": "es",
+        "banks": [],
+        "id": "industria-construccion-solar-leche-primer-semestre-2027-01",
+        "title": "La construcción privada y la energía solar crecieron en el primer semestre, mientras cayó la compra de leche",
+        "summary": "Datos del Instituto Nacional de Estadística y Censo (INEC) muestran resultados desiguales en Panamá durante el primer semestre de 2026. Según los permisos otorgados, el valor de las construcciones, ampliaciones y reparaciones particulares llegó a B/. 771.8 millones, un 13.0 % más que un año antes. La generación de electricidad solar aumentó 20.0 % y la eólica, 24.4 %. En cambio, la compra de leche natural disminuyó 7.7 %, hasta 70.4 millones de litros.",
+        "url": "https://www.laestrella.com.pa/economia/industria-de-panama-se-dispara-la-construccion-y-energia-solar-pero-se-desploma-la-leche-IA28280976",
+        "category": "economia",
+        "tags": [
+            "INEC",
+            "industria",
+            "construcción",
+            "energía",
+            "leche"
+        ]
+    },
+    {
+        "date": "2027-01-01",
+        "source": "La Estrella de Panamá",
+        "type": "noticia",
+        "country": "Panamá",
+        "lang": "es",
+        "banks": [],
+        "id": "aduanas-54-operadores-economicos-autorizados-2027-01",
+        "title": "Aduanas cerró 2026 con 54 empresas certificadas para facilitar el comercio exterior",
+        "summary": "La Autoridad Nacional de Aduanas terminó 2026 con 54 empresas reconocidas como Operador Económico Autorizado (OEA), luego de certificar a 18 durante ese año, principalmente de los sectores logístico, aduanero y de carga. Las compañías que participan en el programa cumplen requisitos de seguridad y de control tributario y aduanero, y reciben a cambio procedimientos aduaneros simplificados. La entidad también avanzó en la aplicación del reconocimiento mutuo de estas certificaciones en Centroamérica.",
+        "url": "https://www.laestrella.com.pa/economia/aduanas-alcanza-54-empresas-certificadas-como-operador-economico-autorizado-en-2026-OA28280835",
+        "category": "economia",
+        "tags": [
+            "Aduanas",
+            "comercio exterior",
+            "Operador Económico Autorizado",
+            "logística"
+        ]
+    },
+    {
         "id": "panama-economia-crecimiento-cierre-desafios-2026-12",
         "title": "Panamá cerrará 2026 con crecimiento superior al 6 %, aunque persisten retos fiscales y de empleo",
         "summary": "De acuerdo con La Estrella de Panamá, la economía del país apunta a terminar 2026 con una expansión de más de 6 %, sostenida por el comercio, la logística, la construcción, los servicios financieros y el turismo. El Índice Mensual de Actividad Económica acumuló un alza de 6.24 % entre enero y octubre. Aun así, economistas consultados advierten que quedan pendientes la creación de empleo de calidad, la productividad y el traslado de esos beneficios a los hogares, mientras el pago de intereses de la deuda pública limita los recursos del Estado.",

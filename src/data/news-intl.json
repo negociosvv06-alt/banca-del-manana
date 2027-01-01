@@ -1,19 +1,19 @@
 {
- "lastRun": "2026-12-31T13:03:37.514Z",
+ "lastRun": "2027-01-01T13:08:31.963Z",
  "sources": {
   "fed": {
    "ok": true,
-   "fetchedAt": "2026-12-31T13:03:37.514Z",
+   "fetchedAt": "2027-01-01T13:08:31.963Z",
    "count": 12
   },
   "ecb": {
    "ok": true,
-   "fetchedAt": "2026-12-31T13:03:37.514Z",
+   "fetchedAt": "2027-01-01T13:08:31.963Z",
    "count": 12
   },
   "bis": {
    "ok": true,
-   "fetchedAt": "2026-12-31T13:03:37.514Z",
+   "fetchedAt": "2027-01-01T13:08:31.963Z",
    "count": 7
   }
  },
