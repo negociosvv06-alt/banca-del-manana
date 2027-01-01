@@ -3,6 +3,132 @@
     "category": "activos-digitales",
     "type": "noticia",
     "banks": [],
+    "id": "ue-dac8-autocertificacion-fiscal-plataformas-cripto-2027-01-01",
+    "title": "Vence en la UE el plazo de DAC8: las plataformas cripto deben tener la residencia fiscal de sus clientes antiguos",
+    "summary": "Desde el 1 de enero de 2027, los proveedores de servicios de criptoactivos en la Unión Europea deben contar con la autocertificación de residencia fiscal de todos los clientes que ya tenían cuenta al 31 de diciembre de 2025, según la directiva DAC8. La norma no crea un nuevo impuesto: obliga a las plataformas a reportar en 2027 los datos de operaciones de 2026 a sus autoridades tributarias, que los intercambiarán entre países. Solo tras una solicitud inicial, dos recordatorios y 60 días sin respuesta la plataforma debe impedir nuevas operaciones reportables.",
+    "date": "2027-01-01",
+    "source": "MABOnChain",
+    "url": "https://mabonchain.com/news/eu-dac8-crypto-tax-self-certification-january-1-2027-two-reminders-60-days/",
+    "country": "Unión Europea",
+    "lang": "en",
+    "tags": [
+      "DAC8",
+      "fiscalidad",
+      "regulación",
+      "exchanges"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [
+      "TD Cowen",
+      "Standard Chartered"
+    ],
+    "id": "reuters-bitcoin-2027-perspectivas-bancos-recortan-objetivos-2026-12-31",
+    "title": "Bitcoin cierra 2026 con una caída cercana al 42 % y grandes bancos recortan sus previsiones para 2027",
+    "summary": "Según Reuters, bitcoin se encamina a su peor año desde 2022, presionado por tasas de la Reserva Federal al alza, la volatilidad del sector de inteligencia artificial y el temor a que la computación cuántica amenace la criptografía que protege las billeteras. TD Cowen redujo en algo más de un tercio su estimación para finales de 2027, y Standard Chartered recortó su previsión para 2026 a 60.000 dólares y su objetivo para 2027 a 100.000 dólares.",
+    "date": "2026-12-31",
+    "source": "Reuters (vía Business Recorder)",
+    "url": "https://www.brecorder.com/news/40456203",
+    "country": "Internacional",
+    "lang": "en",
+    "tags": [
+      "bitcoin",
+      "mercado",
+      "banca",
+      "computación cuántica"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [
+      "CaixaBank",
+      "BBVA",
+      "Cecabank",
+      "Openbank",
+      "Renta 4",
+      "Kutxabank"
+    ],
+    "id": "expansion-2026-ano-institucionalizacion-cripto-bancos-espanoles-mica-2026-12-31",
+    "title": "2026, el año de la institucionalización cripto: seis bancos españoles ya tienen licencia MiCA",
+    "summary": "Expansión repasa cómo el fin del periodo transitorio de MiCA, el 1 de julio de 2026, impulsó la entrada de grandes entidades en los activos digitales. Más de 300 compañías cuentan con licencia en Europa y 205 están inscritas ante la CNMV; entre las españolas figuran CaixaBank, BBVA, Cecabank, Openbank, Renta 4 y Kutxabank. El diario también destaca que la tokenización pasó de unos 5.000 millones de dólares en 2023 a más de 25.000 millones en 2026.",
+    "date": "2026-12-31",
+    "source": "Expansión",
+    "url": "https://www.expansion.com/mercados/criptomonedas/2026/12/31/ano-institucionalizacion-criptomonedas.html",
+    "country": "España",
+    "lang": "es",
+    "tags": [
+      "MiCA",
+      "banca",
+      "tokenización",
+      "CNMV"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
+    "id": "nsa-guia-criptografia-poscuantica-bitcoin-repunta-2026-12-31",
+    "title": "Bitcoin repunta al cierre del año tras una guía de la NSA sobre la transición a criptografía poscuántica",
+    "summary": "Bitcoin llegó a 51.567 dólares, su nivel más alto en casi cuatro semanas, después de que la Agencia de Seguridad Nacional de EE. UU., junto con otras cuatro agencias federales, publicara su guía más detallada sobre qué marcos criptográficos deben reemplazarse primero ante los avances de la inteligencia artificial. Los desarrolladores de bitcoin también despejaron un obstáculo para su propuesta de actualización poscuántica, prevista para finales de enero, según Yahoo Finance.",
+    "date": "2026-12-31",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/crypto/article/bitcoin-gets-some-year-end-relief-after-a-historically-brutal-2026-162432554.html",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "tags": [
+      "bitcoin",
+      "computación cuántica",
+      "ciberseguridad",
+      "mercado"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
+    "id": "coindesk-tokenizacion-centro-cripto-nueva-york-instituciones-2026-12-31",
+    "title": "La industria cripto se desplaza a Nueva York para acercarse a bancos y gestoras interesados en la tokenización",
+    "summary": "Un análisis de CoinDesk señala que, con el interés minorista a la baja, las empresas cripto buscan crecer atendiendo a bancos, gestoras de activos y otras instituciones financieras, muchas con sede en Nueva York. El texto describe cómo firmas de tokenización y de pagos con stablecoins abren oficinas en la ciudad, en contraste con años anteriores en que polos como Dubái, Singapur, Lisboa o Miami atraían al sector.",
+    "date": "2026-12-31",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/tokenization/2026/12/30/crypto-s-center-of-gravity-moves-to-new-york",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "tags": [
+      "tokenización",
+      "banca",
+      "instituciones",
+      "stablecoins"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [
+      "SoFi Bank"
+    ],
+    "id": "corea-sur-dependencia-stablecoins-dolar-ley-genius-2026-12-30",
+    "title": "Corea del Sur teme una mayor dependencia de las stablecoins en dólares con la entrada en vigor de la ley GENIUS",
+    "summary": "Seoul Economic Daily informa que, tras el bloqueo de la fusión entre Naver y Dunamu, crece la preocupación en Corea del Sur por la falta de un actor global en activos digitales mientras las stablecoins vinculadas al dólar concentran el 99,5 % de la oferta. El diario recuerda que la ley GENIUS entra en vigor el 18 de enero de 2027 y exige respaldo del 100 % en efectivo y bonos de corto plazo, y cita a SoFi y Fidelity como ejemplos de entidades tradicionales que ya emiten sus propias stablecoins.",
+    "date": "2026-12-30",
+    "source": "Seoul Economic Daily",
+    "url": "https://en.sedaily.com/finance/2026/12/30/us-genius-act-takes-effect-next-month-accelerating-dollar",
+    "country": "Corea del Sur",
+    "lang": "en",
+    "tags": [
+      "stablecoins",
+      "ley GENIUS",
+      "banca",
+      "Corea del Sur"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
     "id": "nydfs-alinea-reglas-stablecoins-ley-genius-2026-12-30",
     "title": "Nueva York alinea sus reglas de stablecoins con la ley federal GENIUS antes de su entrada en vigor",
     "summary": "El Departamento de Servicios Financieros de Nueva York (NYDFS) adoptó reglas que armonizan su régimen de stablecoins con la ley GENIUS: añade límites a la concentración de reservas en un solo custodio y estándares reforzados de gestión de riesgos, y permite a firmas con políticas de listado aprobadas autocertificar stablecoins que cumplan la ley. El regulador pedirá la certificación al comité federal presidido por el secretario del Tesoro; las reglas rigen desde el 18 de enero de 2027.",
@@ -3591,201 +3717,6 @@
       "supervisión",
       "reservas",
       "banca",
-      "Estados Unidos"
-    ]
-  },
-  {
-    "id": "bowman-fed-reglas-stablecoins-genius-act-plazo-2026-12-01",
-    "title": "Bowman advierte que la Fed difícilmente tendrá listas sus reglas de stablecoins antes de que entre en vigor la Ley GENIUS",
-    "summary": "En una audiencia del Comité de Servicios Financieros de la Cámara de Representantes, la vicepresidenta de Supervisión de la Reserva Federal, Michelle Bowman, dijo que a la Fed le costará finalizar sus dos propuestas sobre emisores de stablecoins supervisados por ella antes del 18 de enero de 2027, ya que el periodo de comentarios acababa de cerrar. En la misma sesión, la FDIC y la NCUA se mostraron optimistas sobre cumplir el plazo y el contralor de la Moneda, Jonathan Gould, indicó que la OCC ya finalizó su regla principal de implementación.",
-    "date": "2026-12-01",
-    "source": "Cointelegraph",
-    "url": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Estados Unidos",
-    "lang": "en",
-    "banks": [],
-    "tags": [
-      "stablecoins",
-      "Ley GENIUS",
-      "Reserva Federal",
-      "OCC",
-      "FDIC",
-      "regulación",
-      "banca",
-      "Estados Unidos"
-    ]
-  },
-  {
-    "id": "azerbaiyan-se-une-plataforma-jisr-cbdc-emiratos-2026-12-01",
-    "title": "El Banco Central de Azerbaiyán se une a Jisr, la plataforma de pagos transfronterizos con CBDC de Emiratos Árabes Unidos",
-    "summary": "El Banco Central de Azerbaiyán firmó en Abu Dabi un acuerdo para incorporarse como participante principal a Jisr, la plataforma multimoneda de monedas digitales de banco central creada por el Banco Central de los EAU. La participación no implica emitir un manat digital: los bancos comerciales azerbaiyanos podrán mantener en sus billeteras CBDC de otros bancos centrales, como el dírham digital, y usarlas para liquidar pagos con otros participantes. Como primer caso, Azer-Türk Bank y Abu Dhabi Islamic Bank completaron un pago transfronterizo real a través de la plataforma.",
-    "date": "2026-12-01",
-    "source": "Banco Central de la República de Azerbaiyán",
-    "url": "https://www.cbar.az/press-release-5634/central-bank-of-azerbaijan-joins-cbuaes-jisr-platform-as-a-lead-participant",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Azerbaiyán / Emiratos Árabes Unidos",
-    "lang": "en",
-    "banks": [],
-    "tags": [
-      "CBDC",
-      "pagos transfronterizos",
-      "banco central",
-      "dírham digital",
-      "banca",
-      "Azerbaiyán",
-      "Emiratos Árabes Unidos"
-    ]
-  },
-  {
-    "id": "aci-worldwide-circle-piloto-stablecoins-colombia-2026-12-01",
-    "title": "ACI Worldwide y Circle probarán en Colombia la liquidación con USDC dentro de la infraestructura bancaria existente",
-    "summary": "ACI Worldwide y Circle anunciaron una colaboración para explorar cómo integrar la liquidación con stablecoins como USDC en los sistemas bancarios y de pagos actuales, empezando con un piloto en Colombia. El proyecto usará la plataforma de orquestación ACI Connetic junto con la infraestructura de USDC para evaluar cómo las monedas estables pueden complementar los canales existentes sin sustituirlos, manteniendo el control operativo y el cumplimiento normativo de las instituciones financieras de América Latina. Las empresas lo plantean como una demostración, no como un lanzamiento comercial.",
-    "date": "2026-12-01",
-    "source": "La República",
-    "url": "https://www.larepublica.co/finanzas/aci-worldwide-y-circle-prueban-en-colombia-la-integracion-de-pagos-con-stablecoins-4538196",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Colombia",
-    "lang": "es",
-    "banks": [],
-    "tags": [
-      "stablecoins",
-      "USDC",
-      "pagos",
-      "fintech",
-      "banca",
-      "Colombia",
-      "América Latina"
-    ]
-  },
-  {
-    "id": "jamaica-ley-stablecoins-conversion-jam-dex-2026-12-01",
-    "title": "Jamaica prepara una ley para que las stablecoins en dólares se conviertan a su moneda digital JAM-DEX antes de usarse",
-    "summary": "El gobernador del Banco de Jamaica, Brian Langrin, dijo a Reuters que el país trabaja en una norma que obligará a quienes tengan stablecoins vinculadas al dólar a convertirlas a JAM-DEX, la CBDC lanzada en 2022, si quieren usar o retirar ese dinero. Langrin considera que estos activos amenazan la política monetaria y la convertibilidad de la moneda y quiere evitar una dolarización silenciosa fuera del sistema financiero local. El anuncio llega después de que el Parlamento aprobara una ley de proveedores de servicios de activos virtuales.",
-    "date": "2026-12-01",
-    "source": "Reuters (vía StreetInsider)",
-    "url": "https://www.streetinsider.com/Reuters/Jamaica+is+preparing+new+stablecoin+%27off-ramp%27+law/27421198.html",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Jamaica",
-    "lang": "en",
-    "banks": [],
-    "tags": [
-      "stablecoins",
-      "CBDC",
-      "banco central",
-      "política monetaria",
-      "regulación",
-      "banca",
-      "Caribe"
-    ]
-  },
-  {
-    "id": "senado-eeuu-avanza-nominados-sec-johnson-levine-2026-12-01",
-    "title": "El Comité Bancario del Senado de EE. UU. aprueba a Kristin Johnson y Steven Levine para la SEC en plena agenda cripto",
-    "summary": "El comité votó por unanimidad enviar al pleno las nominaciones de la demócrata Kristin Johnson, excomisionada de la CFTC, y del republicano Steven Levine. La SEC funciona hoy solo con dos comisionados, Paul Atkins y Mark Uyeda, mientras avanza en reglas para el sector cripto y la tokenización de valores. En su audiencia, Johnson sugirió que la exención para la tokenización debería convertirse en una regla formal con comentarios públicos. Un día antes, el Comité de Agricultura había avanzado a dos nominados para la CFTC.",
-    "date": "2026-12-01",
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Estados Unidos",
-    "lang": "en",
-    "banks": [],
-    "tags": [
-      "SEC",
-      "CFTC",
-      "tokenización",
-      "regulación",
-      "Estados Unidos"
-    ]
-  },
-  {
-    "id": "malasia-bnm-documento-discusion-stablecoins-ringgit-2026-12-01",
-    "title": "Bank Negara Malaysia abre consulta sobre cómo regular las stablecoins en ringgit",
-    "summary": "El banco central de Malasia publicó un documento de discusión con su propuesta de enfoque regulatorio para stablecoins denominadas en ringgit, que analiza junto a otras formas de dinero digital como los depósitos tokenizados y una moneda digital de banco central. El texto pide opiniones sobre casos de uso, salvaguardas, aspectos operativos, consideraciones de la ley islámica (Shariah) y el tratamiento de stablecoins en moneda extranjera. Los comentarios del sector público y privado se reciben hasta el 14 de marzo de 2027.",
-    "date": "2026-12-01",
-    "source": "Bank Negara Malaysia",
-    "url": "https://www.bnm.gov.my/news-publications/all-news/discussion-paper-on-regulatory-approach-to-malaysian-ringgit-denominated-stablecoins/",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Malasia",
-    "lang": "en",
-    "banks": [],
-    "tags": [
-      "stablecoins",
-      "regulación",
-      "banco central",
-      "depósitos tokenizados",
-      "CBDC",
-      "banca",
-      "Malasia"
-    ]
-  },
-  {
-    "id": "banco-de-inglaterra-rtgs-sincronizacion-tokenizacion-2028-2026-12-01",
-    "title": "El Banco de Inglaterra apunta a 2028 para un servicio que sincronice su sistema RTGS con libros tokenizados",
-    "summary": "En su actualización anual de RTGS y CHAPS, el Banco de Inglaterra informó que su laboratorio de sincronización reunió a 18 posibles operadores y mostró cómo los movimientos en cuentas de dinero del banco central pueden coordinarse con operaciones en registros externos, como valores tokenizados, divisas y gestión de colateral. Ahora diseña un servicio de sincronización en vivo previsto para 2028 y publicará más detalles en 2027. También confirmó que desde septiembre de 2027 CHAPS empezará a liquidar a la 01:30 y que estudia avanzar hacia una liquidación casi 24/7.",
-    "date": "2026-12-01",
-    "source": "Bank of England",
-    "url": "https://www.bankofengland.co.uk/report/2026/annual-update-2026",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Reino Unido",
-    "lang": "en",
-    "banks": [],
-    "tags": [
-      "tokenización",
-      "pagos",
-      "banco central",
-      "infraestructura",
-      "banca",
-      "Reino Unido"
-    ]
-  },
-  {
-    "id": "toss-bank-zodia-markets-prueba-transferencias-usdc-entre-instituciones-2026-12-01",
-    "title": "Toss Bank y Zodia Markets prueban transferencias de USDC entre instituciones financieras en Corea del Sur",
-    "summary": "El banco digital surcoreano Toss Bank completó una prueba de concepto con Zodia Markets, plataforma de activos digitales respaldada por Standard Chartered, para enviar USDC directamente entre instituciones. El ensayo se hizo en una red de prueba de Ethereum, sin dinero real, y ambas partes vieron los mismos registros en tiempo real, lo que según el banco podría reducir la conciliación de pagos. Ocurre mientras los bancos coreanos forman consorcios ante un proyecto de ley que, por ahora, reservaría la emisión de stablecoins en wones a grupos liderados por bancos.",
-    "date": "2026-12-01",
-    "source": "Asia Fintech",
-    "url": "https://www.asiafintech.com/2026/12/01/toss-bank-zodia-markets-usdc-transfer-trial/",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Corea del Sur",
-    "lang": "en",
-    "banks": [
-      "Toss Bank",
-      "Standard Chartered"
-    ],
-    "tags": [
-      "stablecoins",
-      "pagos transfronterizos",
-      "pilotos",
-      "banca",
-      "Corea del Sur"
-    ]
-  },
-  {
-    "id": "etf-bitcoin-salidas-record-noviembre-rebote-diciembre-2026-12-01",
-    "title": "Los ETF de bitcoin al contado registran en noviembre sus mayores salidas mensuales y el mercado abre diciembre con un rebote",
-    "summary": "Según Investing.com, con material de Reuters, los ETF de bitcoin al contado en EE. UU. acumularon salidas por unos USD 6.200 millones en noviembre, el peor mes de su historia. El bitcoin volvió a superar los USD 60.000 el 1 de diciembre, tras caer por temores, luego matizados, sobre riesgos criptográficos ligados a la IA y la computación cuántica. El activo sigue más de 50 % por debajo de su máximo de octubre de 2025, en un contexto de expectativas de alza de tasas de la Fed. Información de mercado, no recomendación de inversión.",
-    "date": "2026-12-01",
-    "source": "Investing.com (con Reuters)",
-    "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rises-above-60k-after-falling-on-anthropic-cryptography-fears-5057485",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Estados Unidos",
-    "lang": "en",
-    "banks": [],
-    "tags": [
-      "ETF",
-      "bitcoin",
-      "mercados",
-      "Fed",
       "Estados Unidos"
     ]
   }
