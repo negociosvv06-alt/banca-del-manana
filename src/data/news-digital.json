@@ -3,6 +3,65 @@
     "category": "activos-digitales",
     "type": "noticia",
     "banks": [],
+    "id": "congreso-eeuu-mayor-supervision-cripto-etica-2027-01-01",
+    "title": "Se prevé que el nuevo Congreso de EE. UU. aumente la vigilancia de la industria cripto y priorice los temas éticos",
+    "summary": "Tras obtener la mayoría en ambas cámaras, los demócratas preparan un mayor escrutinio de las criptomonedas y los mercados de predicción, con atención a los intereses de Donald Trump en el sector y a las normas de las agencias federales. Varios legisladores consideran que primero deben abordarse las cuestiones éticas antes de retomar la ley CLARITY, que se estancó en el Senado, entre otras razones, por el desacuerdo entre bancos y empresas cripto sobre las recompensas de las stablecoins.",
+    "date": "2027-01-01",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "tags": [
+      "regulación",
+      "Congreso",
+      "stablecoins",
+      "banca"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
+    "id": "etf-bitcoin-eeuu-primeras-salidas-anuales-7290-millones-2027-01-01",
+    "title": "Los ETF de bitcoin al contado de EE. UU. cierran 2026 con sus primeras salidas netas anuales, de 7.290 millones de dólares",
+    "summary": "Según cálculos de Cointelegraph con datos de Farside, estos fondos registraron retiros netos por primera vez en un año calendario desde su lanzamiento en enero de 2024. Las fuertes salidas de noviembre y diciembre borraron las entradas acumuladas hasta octubre. Grayscale, BlackRock y Fidelity encabezaron los retiros anuales, aunque en la última semana del año los fondos recibieron entradas netas de unos 156 millones de dólares.",
+    "date": "2027-01-01",
+    "source": "Cointelegraph",
+    "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales",
+    "country": "Estados Unidos",
+    "lang": "en",
+    "tags": [
+      "bitcoin",
+      "ETF",
+      "mercado"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [
+      "Banco Central de Irán"
+    ],
+    "id": "iran-banco-central-licencias-exchanges-cripto-2027-01-01",
+    "title": "Irán exigirá licencia del banco central a todas las plataformas de intercambio de criptomonedas",
+    "summary": "El gabinete iraní aprobó el 30 de diciembre que tanto las plataformas existentes como las nuevas soliciten autorización al Banco Central de Irán. El marco abarca criptomonedas, stablecoins y tokens respaldados por oro, y exige separar los activos de los clientes de los fondos de las empresas. Las plataformas actuales pueden seguir operando mientras se establece el sistema; no se ha fijado un plazo para obtener la licencia.",
+    "date": "2027-01-01",
+    "source": "TokenPost",
+    "url": "https://www.tokenpost.com/news/regulation/85153",
+    "country": "Irán",
+    "lang": "en",
+    "tags": [
+      "regulación",
+      "exchanges",
+      "banca",
+      "bancos centrales",
+      "stablecoins"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
     "id": "ue-dac8-autocertificacion-fiscal-plataformas-cripto-2027-01-01",
     "title": "Vence en la UE el plazo de DAC8: las plataformas cripto deben tener la residencia fiscal de sus clientes antiguos",
     "summary": "Desde el 1 de enero de 2027, los proveedores de servicios de criptoactivos en la Unión Europea deben contar con la autocertificación de residencia fiscal de todos los clientes que ya tenían cuenta al 31 de diciembre de 2025, según la directiva DAC8. La norma no crea un nuevo impuesto: obliga a las plataformas a reportar en 2027 los datos de operaciones de 2026 a sus autoridades tributarias, que los intercambiarán entre países. Solo tras una solicitud inicial, dos recordatorios y 60 días sin respuesta la plataforma debe impedir nuevas operaciones reportables.",
@@ -16,6 +75,104 @@
       "fiscalidad",
       "regulación",
       "exchanges"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [
+      "Banco de Ghana"
+    ],
+    "id": "ghana-banco-central-sec-restringe-publicidad-cripto-2026-12-31",
+    "title": "Ghana prohíbe que los proveedores cripto prometan rendimientos garantizados en su publicidad",
+    "summary": "El Banco de Ghana y la Comisión de Valores del país emitieron directrices de conducta para los proveedores de servicios de activos virtuales que exigen informar con claridad sobre el riesgo de pérdidas. Las empresas deberán declarar qué porcentaje de sus clientes pierde dinero con los productos anunciados, identificar los contenidos publicitarios y evitar tácticas que presionen a los usuarios para invertir con urgencia.",
+    "date": "2026-12-31",
+    "source": "MyJoyOnline",
+    "url": "https://www.myjoyonline.com/sec-bog-clamp-down-on-misleading-crypto-advertisements/",
+    "country": "Ghana",
+    "lang": "en",
+    "tags": [
+      "regulación",
+      "banca",
+      "bancos centrales",
+      "protección al consumidor"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
+    "id": "capital-riesgo-cripto-cae-40-por-ciento-2026-2026-12-31",
+    "title": "La inversión de capital de riesgo en empresas cripto cayó cerca de 40 % en 2026",
+    "summary": "Según datos de The Block, estas empresas captaron más de 12.000 millones de dólares en más de 480 operaciones durante 2026, frente a unos 20.000 millones en 1.264 operaciones en 2025. Las rondas realizadas fueron, en general, de mayor tamaño, mientras que parte del interés de los inversionistas se trasladó hacia la inteligencia artificial.",
+    "date": "2026-12-31",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
+    "country": "Internacional",
+    "lang": "en",
+    "tags": [
+      "capital de riesgo",
+      "fintech",
+      "mercado"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
+    "id": "activos-tokenizados-crecimiento-2026-ethereum-pierde-volumen-2026-12-31",
+    "title": "Los activos reales tokenizados llegaron a 41.600 millones de dólares en 2026 y Ethereum perdió cuota del volumen de transferencias",
+    "summary": "The Block informa que el valor en cadena de estos activos, sin contar stablecoins, pasó de unos 25.000 millones de dólares a comienzos de 2026 a 41.600 millones a finales de noviembre, impulsado sobre todo por acciones, oro y crédito tokenizados. Ethereum sigue concentrando el mayor valor, pero su parte del volumen de transferencias bajó de alrededor de 80 % en enero a 14 % en noviembre, cuando lideraron Base y Solana.",
+    "date": "2026-12-31",
+    "source": "The Block",
+    "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979",
+    "country": "Internacional",
+    "lang": "en",
+    "tags": [
+      "tokenización",
+      "RWA",
+      "Ethereum",
+      "mercado"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [
+      "Banco de Letonia"
+    ],
+    "id": "letonia-atrae-empresas-cripto-polacas-licencias-mica-2026-12-31",
+    "title": "Letonia atrae a empresas cripto polacas que buscan licencia MiCA por el bloqueo legislativo en Polonia",
+    "summary": "Tres vetos del presidente polaco han dejado a su país sin un regulador habilitado para conceder licencias MiCA, mientras que las firmas autorizadas en otros países de la Unión Europea aún pueden atender a clientes polacos. Según el banco central de Letonia, ese país tenía 15 proveedores de criptoactivos autorizados al 17 de diciembre, entre ellos filiales de empresas polacas.",
+    "date": "2026-12-31",
+    "source": "Cointelegraph",
+    "url": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock",
+    "country": "Unión Europea",
+    "lang": "en",
+    "tags": [
+      "MiCA",
+      "regulación",
+      "licencias",
+      "exchanges"
+    ]
+  },
+  {
+    "category": "activos-digitales",
+    "type": "noticia",
+    "banks": [],
+    "id": "camboya-detiene-norcoreano-fraude-bitcoin-2026-12-31",
+    "title": "Camboya mantiene en prisión preventiva a un ciudadano norcoreano acusado de fraude y blanqueo con bitcoin",
+    "summary": "Según el Phnom Penh Post, citado por The Block, un tribunal de Nom Pen ordenó la detención preventiva de un hombre de 25 años acusado de fraude en línea, blanqueo de capitales y uso de documentos falsificados. Las autoridades le atribuyen transferencias de criptoactivos por unos 1.210 millones de dólares en 19 meses; no se ha precisado cuántas víctimas hubo ni el monto de las pérdidas.",
+    "date": "2026-12-31",
+    "source": "The Block",
+    "url": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
+    "country": "Camboya",
+    "lang": "en",
+    "tags": [
+      "bitcoin",
+      "prevención de blanqueo",
+      "fraude",
+      "seguridad"
     ]
   },
   {
@@ -3516,208 +3673,6 @@
       "DeFi",
       "regulación",
       "Unión Europea"
-    ]
-  },
-  {
-    "id": "banco-de-ghana-piloto-cbdc-minorista-giesecke-devrient-2026-12-02",
-    "title": "El Banco de Ghana pilotará una moneda digital de banco central minorista con Giesecke+Devrient",
-    "summary": "El Banco de Ghana anunció una alianza con la empresa alemana Giesecke+Devrient para probar una moneda digital de banco central de uso general. G+D aportará la tecnología y adaptará la solución a las necesidades del país, y el piloto se probará con bancos, proveedores de servicios de pago, comercios y consumidores, entre otros participantes.",
-    "date": "2026-12-02",
-    "source": "Bank of Ghana",
-    "url": "https://www.bog.gov.gh/news/press-release-bank-of-ghana-partners-with-gieseckedevrient-to-pilot-first-general-purpose-central-bank-digital-currency-in-africa/",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Ghana",
-    "lang": "en",
-    "banks": [],
-    "tags": [
-      "CBDC",
-      "banco central",
-      "pagos",
-      "banca"
-    ]
-  },
-  {
-    "id": "bankchain-alliance-134-bancos-depositos-tokenizados-2026-12-02",
-    "title": "BankChain Alliance suma 134 bancos estadounidenses para su red de depósitos tokenizados y stablecoins prevista para 2027",
-    "summary": "La BankChain Alliance, iniciativa respaldada por asociaciones bancarias de 45 estados de EE. UU., informó que 134 bancos se unieron en las ocho semanas posteriores a la apertura de su membresía. La red busca ofrecer depósitos tokenizados, stablecoins y liquidación automatizada sobre una infraestructura compartida y gobernada por la propia industria, sin depender de un único proveedor tecnológico. La mayoría de los miembros son bancos comunitarios, aunque también figuran entidades mayores como Zions Bancorporation, SoFi Bank y First National Bank of Omaha.",
-    "date": "2026-12-02",
-    "source": "Ledger Insights",
-    "url": "https://www.ledgerinsights.com/bankchain-alliance-signs-up-134-banks-for-tokenized-deposits-stablecoins/",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Estados Unidos",
-    "lang": "en",
-    "banks": [
-      "Zions Bancorporation",
-      "SoFi Bank",
-      "First National Bank of Omaha"
-    ],
-    "tags": [
-      "depósitos tokenizados",
-      "stablecoins",
-      "bancos comunitarios",
-      "infraestructura",
-      "banca"
-    ]
-  },
-  {
-    "id": "eba-dos-tercios-stablecoins-mica-sin-actividad-2026-12-02",
-    "title": "Casi dos tercios de las stablecoins autorizadas bajo MiCA no muestran actividad visible, según la EBA",
-    "summary": "Un informe de la Autoridad Bancaria Europea indica que, al 30 de septiembre, 21 entidades de dinero electrónico y cuatro bancos habían emitido 45 tokens de dinero electrónico bajo MiCA, de los cuales 29 no tenían capitalización ni actividad observable. USDC de Circle concentra alrededor del 95 % del valor de mercado observable en la UE, mientras que los tokens en euros, más de la mitad del total, apenas suman cerca del 1 %. Entre los emitidos directamente por bancos destaca EURI de Banking Circle. La EBA sugiere revisar si los tokens inactivos cumplen MiCA y reitera su pedido de reglas más estrictas para la multiemisión entre la UE y terceros países.",
-    "date": "2026-12-02",
-    "source": "CoinDesk",
-    "url": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Unión Europea",
-    "lang": "en",
-    "banks": [],
-    "tags": [
-      "stablecoins",
-      "MiCA",
-      "EMT",
-      "USDC",
-      "supervisión",
-      "banca",
-      "Unión Europea"
-    ]
-  },
-  {
-    "id": "amc-pide-sec-consentimiento-previo-acciones-tokenizadas-2026-12-02",
-    "title": "AMC pide a la SEC que las acciones tokenizadas requieran el consentimiento previo de la empresa emisora",
-    "summary": "En una carta a la SEC, el CEO de AMC, Adam Aron, propuso cambios a la exención de innovación que desde septiembre permite a ciertas plataformas basadas en blockchain negociar versiones tokenizadas de acciones estadounidenses sin registrarse como bolsas. Hoy basta con notificar a la empresa con 30 días de antelación para que pueda objetar; AMC pide que la participación sea voluntaria y con consentimiento escrito, que se impida eludir las reglas mediante plataformas en el extranjero y que los tokens tengan respaldo 1:1, custodio calificado y los mismos derechos que la acción. La carta llega tras su disputa con Robinhood por tokens que replican acciones de AMC.",
-    "date": "2026-12-02",
-    "source": "Fortune",
-    "url": "https://fortune.com/2026/12/02/tokenized-stocks-fight-amc-sec-opt-in-process/",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Estados Unidos",
-    "lang": "en",
-    "banks": [],
-    "tags": [
-      "tokenización",
-      "acciones tokenizadas",
-      "SEC",
-      "regulación",
-      "Estados Unidos"
-    ]
-  },
-  {
-    "id": "bce-informe-avance-euro-digital-piloto-2027-2026-12-02",
-    "title": "El BCE publica su primer informe de avance del euro digital y confirma el piloto para la segunda mitad de 2027",
-    "summary": "El Banco Central Europeo presentó el primer informe de progreso de la fase actual del proyecto del euro digital, que cubre de noviembre de 2025 a octubre de 2026. El piloto arrancará en la segunda mitad de 2027 con personal del Eurosistema como usuarios, en el BCE y 19 bancos centrales nacionales, junto a 36 proveedores de servicios de pago y comercios, usando una versión beta sin curso legal. El BCE también actualizó el reglamento provisional (rulebook) tras evaluar más de 4.000 comentarios del mercado y pidió concluir a tiempo el proceso legislativo para tener certeza jurídica.",
-    "date": "2026-12-02",
-    "source": "European Central Bank (ECB)",
-    "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Unión Europea",
-    "lang": "en",
-    "banks": [],
-    "tags": [
-      "euro digital",
-      "CBDC",
-      "banco central",
-      "pagos",
-      "banca",
-      "Unión Europea"
-    ]
-  },
-  {
-    "id": "banco-de-corea-aplaza-prueba-publica-tokens-deposito-han-river-2026-12-02",
-    "title": "El Banco de Corea aplaza a 2027 la prueba pública de tokens de depósito del proyecto Han River por riesgos de ciberseguridad",
-    "summary": "La fase 2 del experimento de moneda digital del Banco de Corea, en la que los bancos comerciales emiten tokens de depósito respaldados por una CBDC mayorista, no abrirá al público este año como estaba previsto. Según The Herald Business, la autoridad monetaria y nueve bancos, entre ellos KB Kookmin, Shinhan, Hana y Woori, harán este mes una prueba cerrada con sus empleados y apuntan al primer semestre de 2027 para la prueba abierta, que ampliaría la participación de 100.000 a 500.000 personas. Un funcionario atribuyó la demora a la serie de ataques informáticos en el sector financiero.",
-    "date": "2026-12-02",
-    "source": "The Herald Business",
-    "url": "https://biz.heraldcorp.com/article/10956359",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Corea del Sur",
-    "lang": "en",
-    "banks": [
-      "KB Kookmin Bank",
-      "Shinhan Bank",
-      "Hana Bank",
-      "Woori Bank",
-      "NH NongHyup Bank",
-      "Industrial Bank of Korea",
-      "Busan Bank",
-      "Kyongnam Bank",
-      "iM Bank"
-    ],
-    "tags": [
-      "CBDC",
-      "depósitos tokenizados",
-      "banco central",
-      "ciberseguridad",
-      "banca",
-      "Corea del Sur"
-    ]
-  },
-  {
-    "id": "hong-kong-proyecto-ley-servicios-activos-virtuales-legco-2026-12-02",
-    "title": "Hong Kong lleva al Consejo Legislativo la ley que exigirá licencia a intermediarios, asesores, gestores y custodios cripto",
-    "summary": "El secretario de Servicios Financieros y del Tesoro, Christopher Hui, presentó en segunda lectura el proyecto de enmienda que amplía la regulación de activos virtuales más allá de las plataformas de negociación. La norma añadiría cuatro actividades reguladas (intermediación, asesoría, gestión y custodia), que requerirán licencia o registro ante la SFC. Los bancos y emisores de valor almacenado supervisados por la HKMA deberán registrarse ante la SFC para ofrecer esos servicios y seguirán bajo supervisión directa de la autoridad monetaria.",
-    "date": "2026-12-02",
-    "source": "The Crypto Times",
-    "url": "https://www.cryptotimes.io/2026/12/02/hong-kong-crypto-bill-hits-legco-sfc-to-license-crypto-dealers-and-custodians/",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Hong Kong",
-    "lang": "en",
-    "banks": [],
-    "tags": [
-      "regulación",
-      "custodia",
-      "licencias",
-      "HKMA",
-      "banca",
-      "Hong Kong"
-    ]
-  },
-  {
-    "id": "fdic-hill-fondo-seguro-depositos-emisores-stablecoins-genius-2026-12-02",
-    "title": "El presidente de la FDIC pide que el fondo de seguro de depósitos no cubra la quiebra de bancos no asegurados emisores de stablecoins",
-    "summary": "En su testimonio escrito ante el Comité de Servicios Financieros de la Cámara de Representantes, Travis Hill advirtió que la Ley GENIUS no precisa cómo se resolvería un banco nacional no asegurado que emita stablecoins de pago ni quién asumiría el costo, y pidió al Congreso enmiendas técnicas. Hill sostuvo que el Fondo de Seguro de Depósitos, financiado por las entidades aseguradas, no debería usarse para ese fin. La FDIC, que ya propuso cuatro reglas sobre la materia, espera finalizar sus estándares prudenciales y requisitos de solicitud antes de que la ley entre en vigor en enero de 2027.",
-    "date": "2026-12-02",
-    "source": "The Block",
-    "url": "https://www.theblock.co/news/regulation/2026-12-02-fdic-chair-says-insurance-fund-should-not-cover-uninsured-stablecoin-issuing-bank-failures-449003",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Estados Unidos",
-    "lang": "en",
-    "banks": [],
-    "tags": [
-      "stablecoins",
-      "Ley GENIUS",
-      "FDIC",
-      "seguro de depósitos",
-      "regulación",
-      "banca"
-    ]
-  },
-  {
-    "id": "occ-gould-revisara-desanclaje-usd1-world-liberty-2026-12-02",
-    "title": "La OCC revisará el desanclaje de la stablecoin USD1 de World Liberty Financial, emitida mediante un banco fiduciario que supervisa",
-    "summary": "El contralor de la Moneda, Jonathan Gould, dijo ante la Cámara de Representantes que la OCC examinará lo ocurrido con USD1, que el fin de semana llegó a cotizar cerca de USD 0,94 en algunas plataformas. Gould explicó que el token funciona bajo un esquema de marca blanca con un emisor supervisado por la agencia; según The Block, se trata de BitGo Bank & Trust, banco fiduciario nacional que gestiona emisión, redenciones y reservas. El episodio coincidió con la caída del token WLFI por un préstamo garantizado con WLFI en Dolomite, que World Liberty afirmó haber cancelado.",
-    "date": "2026-12-02",
-    "source": "The Block",
-    "url": "https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986",
-    "category": "activos-digitales",
-    "type": "noticia",
-    "country": "Estados Unidos",
-    "lang": "en",
-    "banks": [
-      "BitGo Bank & Trust"
-    ],
-    "tags": [
-      "stablecoins",
-      "OCC",
-      "supervisión",
-      "reservas",
-      "banca",
-      "Estados Unidos"
     ]
   }
 ]
