@@ -1,5 +1,25 @@
 [
     {
+        "date": "2027-01-02",
+        "source": "La Estrella de Panamá",
+        "type": "noticia",
+        "country": "Panamá",
+        "lang": "es",
+        "banks": [],
+        "id": "mef-itbms-ventas-loteria-fiscal-2027-01",
+        "title": "El MEF estima que el ITBMS de ventas locales superará los USD 1,000 millones al cierre de 2026",
+        "summary": "El viceministro de Finanzas, Fausto Fernández, prevé que la recaudación del ITBMS sobre ventas locales en 2026 pase de algo más de USD 700 millones a más de USD 1,000 millones. Atribuye buena parte del aumento a la Lotería Fiscal, que incentiva a los consumidores a pedir facturas, y a la fiscalización de la Dirección General de Ingresos (DGI). Su primera edición digital, realizada el 29 de diciembre, registró 725,876 facturas y repartió 200 premios por un total de USD 440,000. En 2027 continuarán las modalidades física y digital.",
+        "url": "https://www.laestrella.com.pa/economia/mef-preve-mas-de-1000-millones-en-itbms-de-ventas-en-2026-impulsado-por-la-loteria-fiscal-EA28287650",
+        "category": "economia",
+        "tags": [
+            "MEF",
+            "ITBMS",
+            "Lotería Fiscal",
+            "DGI",
+            "recaudación"
+        ]
+    },
+    {
         "date": "2027-01-01",
         "source": "La Estrella de Panamá",
         "type": "noticia",
